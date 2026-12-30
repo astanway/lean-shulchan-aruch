@@ -15,6 +15,14 @@ MODELS = HERE / "machloket"
 ANSWERS = {"y": ".yes", "n": ".no", "?": ".unknown"}
 
 
+# Source file, published field, Lean theorem and title in chronological order.
+REVIEWS = (
+    ("open", "audit", "reviewedAnswers", "First review"),
+    ("deeper", "deeper", "furtherReview", "Further review"),
+    ("third", "third", "thirdReview", "Third review"),
+)
+
+
 def read(*names):
     items = {}
     for name in names:
@@ -123,10 +131,9 @@ def lean_case(key, case, review):
     rows = ["[" + ", ".join(ANSWERS[a] for a in row) + "]"
             for row in zip(*(r[2] for r in case["rules"]))]
     lines += ["", "def run (mask : Nat) : List Answer :=", "  [" + ",\n   ".join(calls) + "]"]
-    if "audit" in case:
-        lines += review_lean(case["audit"], case["rules"], "reviewedAnswers", "First review")
-    if "deeper" in case:
-        lines += review_lean(case["deeper"], case["rules"], "furtherReview", "Further review")
+    for _, field, theorem, title in REVIEWS:
+        if field in case:
+            lines += review_lean(case[field], case["rules"], theorem, title)
     lines += ["", f"theorem checked : certificate {width} run", "    [" + ",\n     ".join(rows) + "]",
               f"    {str(case['split']).lower()} {case['nearest']} = true := by decide",
               "", f"end {ns}", ""]
@@ -160,16 +167,17 @@ def export(survey, traces, out):
         s.get("category") == "Responsa" for s in r["sources"])}
     if selected.keys() != models.keys() or extras.keys() != missing:
         raise ValueError(f"Check models {selected.keys() ^ models.keys()} or responsa {missing ^ extras.keys()}")
-    audits = check_beyond_sources.load_answers()
-    deeper = check_beyond_sources.load_answers(name="deeper")
-    if audits.keys() - models.keys() or deeper.keys() - audits.keys():
-        raise ValueError("Orphaned open-answer review")
+    layers = {field: check_beyond_sources.load_answers(name=name) for name, field, _, _ in REVIEWS}
+    for field, layer in layers.items():
+        if layer.keys() - models.keys():
+            raise ValueError(f"Orphaned answer review in {field}")
     pins = read("evidence")
     core = (MODELS / "Engine.lean").read_text()
     payload, proofs = {}, {}
     for key, review in selected.items():
-        model = review_answers(key, models[key], audits.get(key))
-        model = review_answers(key, model, deeper.get(key), "deeper")
+        model = models[key]
+        for field, layer in layers.items():
+            model = review_answers(key, model, layer.get(key), field)
         case = analyze(key, model, review)
         extra = extras.get(key)
         if pins.get(key) != evidence_hash(model, review, extra):

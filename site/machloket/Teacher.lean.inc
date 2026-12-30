@@ -31,4 +31,13 @@ theorem ordinaryRate :
     position4 false false false = .no ∧
     position5 false false false = .yes ∧ opposition (run 0) = true := by decide
 
+/-- Test our extension of R. Yoel via Tashbetz I §64. On a continuing
+    lesson of unchanged effort, only prior knowledge changes this rate.
+    The two unresolved comparisons stay open when the risk was unknown. -/
+theorem continuingClass (prefersRest knewRisk : Bool) :
+    position5 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
+    position1 prefersRest false true = .unknown ∧
+    position4 prefersRest false true = .unknown := by
+  cases prefersRest <;> cases knewRisk <;> decide
+
 end Machloket.cm_334_4

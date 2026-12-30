@@ -30,8 +30,9 @@ function pair(value, where) {
 const layers = [
   {field:'audit', data:load(['open']), theorem:'reviewedAnswers', reviewed:0, resolved:0},
   {field:'deeper', data:load(['deeper']), theorem:'furtherReview', reviewed:0, resolved:0},
+  {field:'third', data:load(['third']), theorem:'thirdReview', reviewed:0, resolved:0},
 ]
-assert.deepEqual(layers.map(l => Object.keys(l.data).length), [20, 16])
+assert.deepEqual(layers.map(l => Object.keys(l.data).length), [20, 16, 15])
 const pending = rules => rules.flatMap(([,,r],j) =>
   Array.from(r,(c,i)=>c==='?'?j+'-'+i:null).filter(Boolean))
 let remaining = 0, openCases = 0
@@ -116,7 +117,7 @@ for (const {id, review} of selected) {
 
   // Compare each row and the mask order against the downloadable Lean certificate.
   const answersInLean = {y:'.yes', n:'.no', '?':'.unknown'}
-  // Both theorems certify current answers, including later refinements of earlier gaps.
+  // Every theorem certifies current answers, including later refinements of earlier gaps.
   for (const {field,theorem} of layers) {
     const audit = models[id][field]
     const header = 'theorem ' + theorem + ' :\n    '
@@ -154,19 +155,19 @@ for (const {id, review} of selected) {
 function row(id,i){return models[id].rules.map(r=>r[2][i]).join('')}
 assert.equal(row('eh-17-26',1),'yyn')
 assert.equal(row('eh-17-26',3),'?nn')
-assert.equal(row('cm-312-7',1),'n?y')
+assert.equal(row('cm-312-7',1),'nyy')
 assert.equal(row('cm-334-4',0),'yyyyny')
 assert.equal(row('cm-334-4',1),'n?nnnn')
 assert.ok(read('dist/machloket/cm-334-4.lean').includes(read('machloket/Teacher.lean.inc').trim()))
-assert.equal(row('cm-334-4',4),'y?yy??')
-assert.equal(row('cm-334-4',5),'y?yy??')
+assert.equal(row('cm-334-4',4),'y?yy?y')
+assert.equal(row('cm-334-4',5),'y?yy?y')
 assert.deepEqual(Array.from(ids).filter(id=>!models[id].split),[])
-assert.deepEqual(layers.map(l => [l.reviewed,l.resolved]), [[56,21],[35,5]])
-assert.equal(remaining,30)
-assert.equal(openCases,15)
+assert.deepEqual(layers.map(l => [l.reviewed,l.resolved]), [[56,21],[35,5],[30,4]])
+assert.equal(remaining,26)
+assert.equal(openCases,14)
 assert.equal(row('oc-658-9',2),'ny')
 assert.equal(row('yd-84-12',3),'nn')
-assert.equal(row('yd-87-3',4),'?y?ny')
+assert.equal(row('yd-87-3',4),'?yyny')
 assert.equal(row('yd-87-3',7),'yyyyy')
 assert.equal(row('yd-87-3',5),'?yynn')
 assert.ok(read('dist/machloket/yd-87-3.lean').includes(read('machloket/Almonds.lean.inc').trim()))
@@ -174,8 +175,9 @@ assert.equal(row('cm-333-4',0),'nn')
 assert.equal(row('cm-333-4',2),'nn')
 assert.equal(row('cm-312-7',3),'yyy')
 assert.equal(positions, 176)
-console.log('Review verified',layers[0].reviewed,'answers,',layers[0].resolved,'initial inferences,',
-  layers[1].reviewed,'revisited,',layers[1].resolved,'new inferences,',remaining,'still open')
+for (const {field,reviewed,resolved} of layers)
+  console.log(field,reviewed,'answers checked,',resolved,'inferences')
+console.log(remaining,'answers still open across',openCases,'cases')
 assert.equal(splits, 80)
 assert.equal(states, 328)
 console.log('Machloket verified', ids.length, 'models,', positions, 'positions,', states, 'states,', splits, 'opposing cases')

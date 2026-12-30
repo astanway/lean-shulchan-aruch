@@ -217,8 +217,12 @@ if __name__ == "__main__":
     parser.add_argument("--rechecks-only", action="store_true",
                         help="only the three Machloket follow-ups (pdfimages for online scans)")
     review = parser.add_mutually_exclusive_group()
-    review.add_argument("--deeper-only", action="store_true", help="only the second Machloket answer review")
-    review.add_argument("--answers-only", action="store_true", help="only the Machloket open-answer review")
+    review.add_argument("--answers-only", dest="layer", action="store_const", const="open",
+                        help="only the first Machloket answer review")
+    review.add_argument("--deeper-only", dest="layer", action="store_const", const="deeper",
+                        help="only the second Machloket answer review")
+    review.add_argument("--third-only", dest="layer", action="store_const", const="third",
+                        help="only the third Machloket answer review")
     parser.add_argument("--hebrewbooks-dir", type=Path,
                         help="optional cached BOOK-PAGE.pdf files for the open-answer scan checks")
     parser.add_argument("--teacher-only", action="store_true", help="only the CM 334:4 review")
@@ -231,15 +235,13 @@ if __name__ == "__main__":
     def load(name):
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
-    if args.answers_only or args.deeper_only or not (args.rechecks_only or args.teacher_only):
-        for name in ("open", "deeper"):
-            if (args.answers_only and name == "deeper") or (args.deeper_only and name == "open"):
-                continue
+    if args.layer or not (args.rechecks_only or args.teacher_only):
+        for name in ([args.layer] if args.layer else ("open", "deeper", "third")):
             answers = load_answers(args.online, args.scans, args.hebrewbooks_dir, name)
             print(name, len(answers), "Machloket cases,",
                   sum(len(x["sources"]) for x in answers.values()), "digital citations,",
                   sum(len(x["scans"]) for x in answers.values()), "print references")
-        if args.answers_only or args.deeper_only:
+        if args.layer:
             sys.exit(0)
 
     rechecks = load("rechecks")

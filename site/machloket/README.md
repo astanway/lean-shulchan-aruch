@@ -90,7 +90,7 @@ Run `python3 site/check_beyond_sources.py --answers-only --online --scans` for t
 
 [English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/deeper) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/deeper) · [Bilingual findings and scan links](deeper.json) · [Source ledger](deeper.tsv)
 
-We checked all 35 remaining answers against additional commentaries and responsa. Each row links to a reviewed setting. Switch facts to see the other positions and their evidence. Five answers follow conditionally, leaving **30 open in 15 cases**. These inferences are for study.
+We checked all 35 remaining answers against additional commentaries and responsa. Each row links to a reviewed setting. Switch facts to see the other positions and their evidence. Five answers followed conditionally, leaving 30 open in 15 cases before the [third review](#third-review). These inferences are for study.
 
 | Case | Reviewed | Inferred | Open | What the additional sources establish |
 | --- | ---: | ---: | ---: | --- |
@@ -118,13 +118,52 @@ The [printed Taz on CM 334:4](https://upload.wikimedia.org/wikipedia/commons/7/7
 
 At [setting 1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/1) we read R. Yoel’s reported rule through [Prisha on the Tur](https://www.sefaria.org/Prisha%2C_Choshen_Mishpat.334.6.1). Prisha explicitly excepts a teacher who prefers idleness. This is a later interpretation of the report. Chatam Sofer’s answer at this setting remains open.
 
-For CM 321:1 the two citations to Ra’anach occur in [Pitchei Teshuva on 18b](https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=416) and [the continuation on 19a](https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=417). We preserve both numbers pending comparison with Ra’anach’s own edition.
+For CM 321:1 the two citations to Ra’anach occur in [Pitchei Teshuva on 18b](https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=416) and [the continuation on 19a](https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=417). The [third review](#third-review) confirms the relevant passage under §38 in the Constantinople print. Both numbers remain visible in the earlier evidence.
 
 The ledger covers 80 digital citations, including 25 responsa citations. The 34 print excerpts link to 28 distinct pages. These are scans of the indicated printed witnesses, including later editions and reports of earlier texts. A print check applies only to the passage identified on that page.
 
 ### Reproducing the further review
 
 Run `python3 site/check_beyond_sources.py --deeper-only --online --scans` for this round. The compiler applies `deeper.json` after `open.json` and requires exactly one review for each answer still open at that point. In the standalone downloads, `reviewedAnswers` checks the current results for the original 56 entries and `furtherReview` checks the 35 revisited here. Lean checks the encoded answers. Evaluating the readings requires source review.
+
+## Third review
+
+[English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/third) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/third) · [Individual findings and printed witnesses](third.json) · [Digital source ledger](third.tsv)
+
+Each of the 30 answers has a separate bilingual note, with the text and printed passages used to evaluate that position on that combination of facts. The four new answers are conditional inferences. **26 answers remain open across 14 cases.** The three rounds together support 30 of the original 56 open answers.
+
+| Case | Reviewed | Inferred | Open | What changed or remains uncertain |
+| --- | ---: | ---: | ---: | --- |
+| [OC 587:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/oc-587-2/2) | 1 | 0 | 1 | Mishnah Berurah §§10 and 16 distinguish hearing the whole blast from hearing an echo at the end. Following the blower does not establish the interval below the rim. |
+| [YD 87:3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-87-3/4) | 3 | 1 | 2 | Taz endorses Rema and says to put almonds “there”. We count visible almonds in the milk for beef on the recognition reading. Maharshal’s two answers remain open. |
+| [YD 94:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-94-1/2) | 1 | 0 | 1 | Arukh HaShulchan and Kereti differ on transfer above the dip line. The rivet at a known depth remains untested. |
+| [YD 201:71](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-201-71/2) | 3 | 0 | 3 | Yachin and Maharsham help separate actual coverage, a prior state of impurity and the location of the deficient pool. |
+| [YD 331:89](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-331-89/2) | 3 | 0 | 3 | A permanent rung need not form a separate domain. The evidence distinguishes the picker’s position, the canopy and the height of the walls. |
+| [EH 2:11](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-2-11/2) | 1 | 0 | 1 | Beit Meir weighs the child-support concern in betrothal. Two ongoing marriages where the second wife cannot conceive pose a different question. |
+| [EH 17:26](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-17-26/3) | 1 | 0 | 1 | The printed Mas’at Binyamin juxtaposes the risk of delay and the effect of freezing. A frozen body the next morning cannot by itself date the freezing. |
+| [EH 22:8](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-22-8/1) | 1 | 0 | 1 | Fear of discovery and knowledge of location are distinct. The later discussions leave Tosafot’s requirement unsettled. |
+| [EH 64:3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-64-3/3) | 1 | 0 | 1 | Hafla’ah considers the slaughter risk even where bread was baked. The wedding feast and the subsequent meal need separate evidence. |
+| [EH 119:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3) | 1 | 0 | 1 | Yam Shel Shlomo quotes permission for distant homes. The report omits the effect of prior suspicion. |
+| [CM 67:20](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-67-20/2) | 4 | 0 | 4 | Evidence that witnesses can record a transfer does not settle whether the lender can effect it in writing, in person or at a distance. |
+| [CM 209:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-209-2/0) | 1 | 0 | 1 | Be’er Yitzchak addresses a sale already made. His position on drafting a collective description in advance remains open. |
+| [CM 312:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-312-7/1) | 1 | 1 | 0 | On the fuller Prague text, we infer that the acquired term remains transferable if full prepayment leaves it intact. No release or refund is assumed. |
+| [CM 321:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-321-1/0) | 1 | 0 | 1 | Ra’anach expressly addresses another water source when discussing the rent deduction. The scope of a silent lease remains open. |
+| [CM 334:4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/4) | 7 | 2 | 5 | On Tashbetz’s equal-effort argument, the reading of R. Yoel gives full pay in both continuing-class settings. Three answers for Chatam Sofer and two for Riva remain open. |
+| **Total** | **30** | **4** | **26** | |
+
+### Printed passages that changed the reading
+
+- **CM 321:1.** The page headed שאלה לח in [Ra’anach I, Constantinople, 68a](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_44359_147.pdf) ties the river to the field’s need and use on the right. The left column discusses a smaller spring failing while irrigation from a larger river remains possible with effort. The denial of a rent deduction does not tell us whether the tenant acquired rights in that spring. We retain the open answer.
+- **CM 312:7.** Maharam’s Prague collection in the Budapest printing gives the [widow’s case and the unstipulated lease](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43090_193.pdf) and [acquisition of the term](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43090_194.pdf). We distinguish payment as a means of acquisition from full prepayment. The latter is an inference for an acquired term in a separate home with a comparable replacement household.
+- **CM 334:4.** [Tashbetz I §64, Lemberg](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1381_54.pdf) cites R. Yoel on idleness and then compares teaching nine pupils with teaching ten. We attribute the group argument to Tashbetz. We assume unchanged effort and no replacement income. [Chatam Sofer §164, Vienna, 62b](https://iiif.nli.org.il/IIIFv21/FL83595895/full/max/0/default.jpg) distinguishes lost earnings from lost study time. The [continuingClass theorem](Teacher.lean.inc) tests how our extension depends on knowledge of the illness and keeps Riva and Chatam Sofer open when the teacher lacked that knowledge.
+- **YD 87:3.** On the [same printed page](https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=112) Taz endorses Rema and uses the word שם. The inference assumes that a recognizable sign suffices. Peri Megadim’s placement on the rim and the [different formulations in Yam Shel Shlomo](https://books.google.com/books?id=EDZnAAAAcAAJ&pg=PP149) remain available for comparison.
+- **CM 209:2.** Compare [Be’er Yitzchak OC §3, Königsberg, 8a](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1024_21.pdf) with [§6, 13b](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1024_32.pdf). Both help date the question relative to the sale. They leave the prospective drafting question unresolved.
+
+The 76 digital citations include 28 responsa citations. The 37 printed excerpts link to 30 distinct pages. They include original printings, later editions and printed reports of earlier authors. A scan check applies to the cited passage only. Digital quotations and printed readings have separate source records.
+
+### Reproducing the third review
+
+Run `python3 site/check_beyond_sources.py --third-only --online --scans` to verify the text and file digests. The publisher applies `third.json` only to answers left open by the preceding two layers. The `thirdReview` theorem checks the current result for each of these 30 answers. The earlier notes preserve the history, and all three sets of Lean checks use the current table. The proofs check the formal model. The attribution and interpretation still require scholarly review.
 
 ## Verification
 
