@@ -90,6 +90,8 @@ def check_lean(core, cases):
 
 def evidence_hash(case, review, extra):
     evidence = [case, review["views"], review["sources"], review["ahs"], extra]
+    if "recheck" in review:
+        evidence.append(review["recheck"])
     return hashlib.sha256(json.dumps(evidence, sort_keys=True).encode()).hexdigest()
 
 

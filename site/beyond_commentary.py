@@ -168,3 +168,27 @@ def attach(notes, questions):
                     or view['quote'] != sources[index]['quote']):
                 raise ValueError(f"Verify the attribution at {key}")
             review['views'].append(dict(view, source=index))
+
+    # Keep the original survey classification and source indices. Each additional
+    # position refers to a source in its own review until this merge.
+    updates = load('beyond-rechecks.json')
+    if set(updates) != {'eh-17-26', 'cm-312-7', 'cm-334-4'}:
+        raise ValueError('Check the three Machloket follow-ups')
+    for key, item in updates.items():
+        scans = item.pop('scans')
+        positions = item.pop('views')
+        if not positions or len(scans) < 2 or item['cat'] != notes[key]['review']['cat']:
+            raise ValueError(f'Incomplete further study for {key}')
+        check_beyond_sources.check_scans(scans)
+        validate(key, item, positions, scans + positions)
+        item['scans'] = scans
+    check_beyond_sources.verify(updates, {k: v['views'] for k, v in updates.items()},
+                                ledger_name='beyond-rechecks.tsv')
+    for key, item in updates.items():
+        review = notes[key]['review']
+        start = len(review['sources'])
+        review['sources'].extend(item['sources'])
+        if len({s['ref'] for s in review['sources']}) != len(review['sources']):
+            raise ValueError(f'Repeated Machloket source at {key}')
+        review['views'].extend(dict(v, source=start + v['source']) for v in item['views'])
+        review['recheck'] = dict(en=item['en'], he=item['he'], scans=item['scans'], start=start)

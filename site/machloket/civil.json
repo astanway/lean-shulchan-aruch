@@ -481,34 +481,39 @@
   },
   "cm-312-7": {
     "ask": [
-      "May a tenant leaving without notice substitute a suitable tenant?",
-      "האם שוכר היוצא בלי הודעה רשאי להעמיד שוכר הגון במקומו?"
+      "May a departing tenant who gave no notice sublet the remaining term to a suitable replacement?",
+      "האם שוכר העוזב ללא הודעה רשאי להשכיר את יתרת התקופה לשוכר חלופי הגון?"
     ],
     "facts": [
       [
-        "Rent prepaid",
-        "השכר שולם מראש"
+        "The full rent was paid in advance",
+        "כל השכר שולם מראש"
       ],
       [
-        "Express substitution clause instead of silence",
+        "An express substitution clause instead of silence",
         "היתר החלפה מפורש בחוזה במקום שתיקה"
       ]
     ],
     "rules": [
       [
-        "Mahara Sasson",
-        "מהר״א ששון",
+        "Mahara Sasson via Pitchei Teshuva",
+        "מהר״א ששון בפתחי תשובה",
         "yny?"
       ],
       [
-        "Maharam",
-        "מהר״ם",
+        "Maharam · Cremona §259",
+        "מהר״ם · קרימונה רנ״ט",
         "y?y?"
+      ],
+      [
+        "Ketzot HaChoshen",
+        "קצות החושן",
+        "yyyy"
       ]
     ],
     "limit": [
-      "Maharam permits substitution even without a clause in his case. He leaves prepayment untested. The cited restriction does not discuss an express override.",
-      "המהר״ם מתיר במקרה שלו אף בלי תנאי. אין בו בירור של תשלום מראש. בהגבלה המצוטטת לא נתבררה התנאה מפורשת."
+      "Assume a separate home, a comparable household and no extra burden. The clause strengthens permission by inference. This tests subletting only. Refunds, release from liability and the landlord’s own re-letting raise separate questions.",
+      "מדובר בדירה נפרדת ובדייר הגון שבני ביתו אינם מרובים משל הראשון ואין בו הכבדה נוספת. חיזוק ההיתר על ידי תנאי הוא הסקה. נבדקת שכירות משנה בלבד. החזר כספי, פטור מחיובים והשכרה חוזרת בידי המשכיר הם שאלות נפרדות."
     ]
   },
   "cm-321-1": {
@@ -577,8 +582,8 @@
   },
   "cm-334-4": {
     "ask": [
-      "Does the teacher receive full wages when a pupil’s recurring illness cancels lessons and the parent knew the risk?",
-      "האם מלמד מקבל שכר מלא כשהשיעורים בוטלו עקב מחלת תלמיד חוזרת שההורה הכיר?"
+      "Does the parent who knew of the recurring illness owe full pay for the absent pupil?",
+      "האם הורה שידע על המחלה החוזרת חייב בשכר מלא בעד התלמיד שנעדר?"
     ],
     "facts": [
       [
@@ -588,23 +593,37 @@
       [
         "The teacher also knew the risk when hired",
         "גם המלמד ידע על הסיכון בשעת השכירות"
+      ],
+      [
+        "The same group lesson continued at full effort instead of the teacher resting",
+        "אותו שיעור קבוצתי נמשך במלוא המאמץ במקום שהמלמד ישב בטל"
       ]
     ],
     "rules": [
       [
         "Rashba via Taz",
         "רשב״א בט״ז",
-        "ynnn"
+        "ynnn??nn"
       ],
       [
         "Chatam Sofer",
         "חתם סופר",
-        "y?nn"
+        "y?nn??nn"
+      ],
+      [
+        "Rema · CM 335:1",
+        "רמ״א · של״ה א",
+        "ynnny?nn"
+      ],
+      [
+        "Arukh HaShulchan",
+        "ערוך השולחן",
+        "ynnnyynn"
       ]
     ],
     "limit": [
-      "Shared knowledge follows the seif. Rashba allows idle-worker pay for the exception. Chatam Sofer invokes the usual preference in a circumcision case without testing that exception.",
-      "בידיעה משותפת הולכים לפי הסעיף. הרשב״א מאפשר שכר כפועל בטל בחריג. החתם סופר מסתמך בעניין מילה על ההעדפה הרגילה ואינו בוחן את החריג."
+      "Assume no special payment clause. Shared knowledge follows §334:4. Otherwise distinguish the usual preference for teaching from a proven preference for rest. A negative answer may mean reduced pay or that the teacher bears the loss.",
+      "אין תנאי תשלום מיוחד. בידיעה משותפת הולכים לפי של״ד ד. אחרת מבחינים בין ההעדפה הרגילה ללמד להעדפה מוכחת לבטלה. תשובה שלילית עשויה לציין שכר מופחת או שההפסד על המלמד."
     ]
   },
   "cm-360-5": {
@@ -673,17 +692,17 @@
   },
   "eh-17-26": {
     "ask": [
-      "Does the freezing argument by itself establish preservation for facial identification on day four?",
-      "האם טענת הקיפאון לבדה מבססת שימור לצורך זיהוי פנים ביום הרביעי?"
+      "On day four, does the cold alone overcome the time limit for facial identification?",
+      "ביום הרביעי, האם הקור לבדו מתגבר על מגבלת הזמן לזיהוי הפנים?"
     ],
     "facts": [
       [
-        "Severe freezing weather continued throughout",
-        "שרר קור מקפיא לאורך כל התקופה"
+        "Severe frost persisted and the body was found frozen solid",
+        "שרר קור עז ברציפות והגופה נמצאה קפואה כאבן"
       ],
       [
-        "The body was recovered from water and seen the next morning (otherwise on land throughout)",
-        "הגופה הוצאה מהמים ונראתה למחרת בבוקר (אחרת הייתה ביבשה כל הזמן)"
+        "Recovered from water and first examined the next morning, instead of remaining on land",
+        "הגופה הוצאה מהמים ונבדקה לראשונה למחרת בבוקר, במקום שהייה ביבשה בלבד"
       ]
     ],
     "rules": [
@@ -693,14 +712,19 @@
         "nyn?"
       ],
       [
-        "Chelkat Mechokek via Pitchei Teshuva",
-        "חלקת מחוקק בפתחי תשובה",
+        "Pitchei Teshuva · possible explanation",
+        "פתחי תשובה · הסבר אפשרי",
         "n?nn"
+      ],
+      [
+        "Land objection via Mishpetei Uziel",
+        "הקושיה ביבשה במשפטי עוזיאל",
+        "nnn?"
       ]
     ],
     "limit": [
-      "Without sustained cold no other freezing evidence is assumed. Pitchei Teshuva suggests that a body seen frozen after a delay could have frozen late. This need not contradict the land case.",
-      "בהיעדר קור רצוף אין מניחים ראיה אחרת לקיפאון. פתחי תשובה מציע שגופה שנראתה קפואה באיחור אולי קפאה רק אחר כך. אין הכרח שחלקו ביבשה."
+      "On land assume continuous freezing from death when the frost box is checked. In the water case no one verified freezing at removal. Without frost there is no other preservation evidence. No independent identifying marks are modeled.",
+      "בסימון הקור מניחים ביבשה קיפאון רצוף משעת המיתה. במקרה המים איש לא בדק אם הייתה קפואה בשעת ההוצאה. בלי קור אין ראיה אחרת לשימור. במודל אין סימני זיהוי עצמאיים."
     ]
   },
   "eh-22-8": {

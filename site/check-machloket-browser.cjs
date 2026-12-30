@@ -24,7 +24,7 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    await fits()
    assert.equal(await page.locator('.mk-grid a').count(),80)
    await page.selectOption('#mk-mode','gap')
-   assert.equal(await page.locator('.mk-grid a').count(),3)
+   assert.equal(await page.locator('.mk-grid a').count(),1)
    await page.selectOption('#mk-mode','')
    await page.fill('#mk-query','OC 12:1')
    await page.locator('.mk-grid a').first().click()
@@ -46,7 +46,14 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    await page.click('.mk-evidence>summary')
    await page.click('.mk-states>summary')
    await fits()
-   await go('machloket/cm-312-7/1','.mk-path small')
+   for(const [id,count] of [['cm-312-7',4],['eh-17-26',5],['cm-334-4',6]]){
+    await go('machloket/'+id+'/1','.mk-evidence:not([open])')
+    await page.click('#mk-sources')
+    await page.waitForSelector('.mk-evidence[open] .bx-recheck')
+    assert.equal(await page.locator('.bx-recheck a').count(),count)
+    await fits()
+   }
+   await page.waitForSelector('.mk-path small')
    assert.equal(await page.locator('.mk-positions [data-answer="?"]').count(),1)
    await go('read/oc/12/1','.reader-labs a[href*="machloket/"]')
    await page.click('.reader-labs a[href*="machloket/"]')
@@ -74,7 +81,7 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
      }
      return {errors,rows}
     })
-    assert.deepEqual(stats,{errors:[],rows:324})
+    assert.deepEqual(stats,{errors:[],rows:328})
    }
    console.log(lang,width,'passed')
    await page.close()

@@ -1,0 +1,273 @@
+{
+  "eh-17-26": {
+    "cat": "D",
+    "en": "On land, Mas’at Binyamin §104 relies on severe frost. Mishpetei Uziel reports a contrary reading of the Jerusalem Talmud through Teshuvot LaShoel §9. Rashba states a three-day land limit. Marot HaTzovot reads it to include freezing and reserves practical judgment. Uziel’s own next paragraph challenges that reading in a discussion of salting meat. After removal from water the timing is a separate problem. Chelkat Mechokek weighs cold together with identifying marks. Pitchei Teshuva proposes that freezing might have begun late. Arukh HaShulchan §198 hesitates even over a short delay.",
+    "he": "ביבשה משאת בנימין סימן קד מסתמך על קור גדול. משפטי עוזיאל מביא דרך תשובות לשואל סימן ט קריאה חולקת בירושלמי. הרשב״א קובע גבול של שלושה ימים ביבשה. מראות הצובאות מחיל זאת גם על הקור ומשאיר את הדין בצריך עיון למעשה. בפסקה הבאה עוזיאל עצמו מקשה עליה בדיון במליחת בשר. לאחר ההוצאה מהמים יש שאלה נפרדת של עיתוי. חלקת מחוקק שוקל את הקור בצירוף סימנים. פתחי תשובה מציע שאולי הקיפאון החל באיחור. ערוך השולחן סעיף קצח מסתפק אפילו בשיהוי קצר.",
+    "sources": [
+      {
+        "ref": "Mishpetei Uziel, Volume I, Yoreh De'ah 6:20",
+        "he": "משפטי עוזיאל א, יו״ד ו:כ",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_I%2C_Yoreh_De%27ah.6.20",
+        "quote": "אבל ביבשה אע\"ג דצפדתו צינה אין מעידין אחר שלשה ימים"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume I, Yoreh De'ah 6:21",
+        "he": "משפטי עוזיאל א, יו״ד ו:כא",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_I%2C_Yoreh_De%27ah.6.21",
+        "quote": "ולדעתם צינה ומיא חד דינא אית להו"
+      },
+      {
+        "ref": "Chelkat Mechokek 17:55",
+        "he": "חלקת מחוקק יז:נה",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.17.55",
+        "quote": "אך למעשה יש להסתפק הרבה"
+      },
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Even HaEzer 17:86",
+        "he": "באר היטב אה״ע יז:פו",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Even_HaEzer.17.86",
+        "quote": "אם לא שידעינן דודאי שפסק הקור והצנה"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 17:198",
+        "he": "ערוך השולחן אה״ע יז:קצח",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.17.198",
+        "quote": "אפילו אישתהי קצת מעידין עליו, וצ\"ע אם יש לסמוך ע\"ז"
+      },
+      {
+        "ref": "Rashba on Yevamot 121a:1",
+        "he": "רשב״א על יבמות קכא ע״א א",
+        "url": "https://www.sefaria.org/Rashba_on_Yevamot.121a.1",
+        "quote": "ולעולם אין מעידין עליו ביבשה אלא תוך שלשה ימים"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "reported",
+        "en": "The objection reported through Teshuvot LaShoel distinguishes the Jordan incident from dry land. Under this reading even frost on land does not extend the three days.",
+        "he": "לפי הקושיה המובאת דרך תשובות לשואל יש להבחין בין מעשה הירדן ליבשה. ביבשה אפילו הקור אינו מאריך את שלושת הימים.",
+        "quote": "אבל ביבשה אע\"ג דצפדתו צינה אין מעידין אחר שלשה ימים"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_19553_163.pdf",
+        "sha256": "5a7663de654939b8fdf74f9e191af17c02b1cd19222bf0adae018fa278fed434",
+        "en": "Mas’at Binyamin §104 · Metz, 1776, 80a, right · HebrewBooks 19553, p. 163",
+        "he": "משאת בנימין קד · מיץ תקל״ו, פ ע״א, טור ימני · היברובוקס 19553, עמ׳ 163",
+        "quote": "כי הקור הגדול מונעו ואינו מניחו"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_474_37.pdf",
+        "sha256": "55eefc2ae01f269426695982a9cf82fe28e2d5b6fd96a9b30a13dca159860ee1",
+        "en": "Teshuvot LaShoel §9 · Vilna 1929, 16a, left · HebrewBooks 474, p. 37",
+        "he": "תשובות לשואל ט · וילנה תרפ״ט, טז ע״א, משמאל · היברובוקס 474, עמ׳ 37",
+        "quote": "ביבשה לא הוי מהני אע״ג שצפדתו הצינה"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_8519_178.pdf",
+        "sha256": "6ffe2c8febb0d9f2e3b7f8692ba8487f24cf3a6d6faec706f9d328fa71278837",
+        "en": "Marot HaTzovot §102 on Rashba · Grodno 1810, 89b, left · HebrewBooks 8519, p. 178",
+        "he": "מראות הצובאות קב בדברי הרשב״א · הורודנה תק״ע, פט ע״ב, משמאל · היברובוקס 8519, עמ׳ 178",
+        "quote": "אין מעידין עליו ביבשה לאחר ג׳ ימים אפילו בזמן הצנה"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_8519_181.pdf",
+        "sha256": "266abbdd6ef4610ea710faf6893d6a6cf913e86a047257228b4365f5997f24cc",
+        "en": "Marot HaTzovot §102 · Grodno 1810, 91a, right · HebrewBooks 8519, p. 181",
+        "he": "מראות הצובאות קב · הורודנה תק״ע, צא ע״א, מימין · היברובוקס 8519, עמ׳ 181",
+        "quote": "לכן דינו של המ״ב צ״ע למעשה"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=131",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3",
+        "en": "Arukh HaShulchan EH 17:198 · p. 132, right · PDF 131",
+        "he": "ערוך השולחן אה״ע יז:קצח · עמ׳ 132, טור ימני · עמוד 131 בקובץ",
+        "quote": "אפילו אישתהי קצת מעידין עליו וצ״ע אם יש לסמוך ע״ז"
+      }
+    ],
+    "evidenceSha256": "a2dcd5fb01b8c58450336220276064b067cd57df7ec9df6daca6be20a10aee19"
+  },
+  "cm-312-7": {
+    "cat": "D",
+    "en": "Pitchei Teshuva §312:5 reports the restriction and immediately notes dissent. In the Prague responsum, Maharam lets the heirs of a tenant who paid in full sublet to someone no more burdensome than she was. Ketzot §316:2 explicitly adopts the permissive reading for prepayment. The Cremona responsum treats substitution separately. In a separate dispute Rema invokes ordinary subletting, while Maharshal distinguishes a daughter’s personal right under a will. Neither decides prepayment there. Netivot §316:2 addresses who gets the rent where subletting is already allowed.",
+    "he": "פתחי תשובה שי״ב ס״ק ה מביא את ההגבלה ומיד מציין שהדין אינו מוסכם. בתשובה בדפוס פראג מתיר מהר״ם ליורשי שוכרת ששילמה הכול להשכיר למי שדומה לה או נוח ממנה. קצות החושן שט״ז ס״ק ב מכריע במפורש להיתר גם כשהקדים שכר. התשובה בדפוס קרימונה עוסקת בנפרד בהחלפה. בדיון אחר הרמ״א משווה לשכירות רגילה ואילו המהרש״ל מבחין בזכות מגורים אישית של בת לפי צוואה. אין שם הכרעה בתשלום מראש. נתיבות המשפט שט״ז ס״ק ב דן בזכאות לדמי השכירות במקום שבו שכירות משנה מותרת.",
+    "sources": [
+      {
+        "ref": "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 316:2:2",
+        "he": "קצות החושן שט״ז ב׳:ב׳",
+        "url": "https://www.sefaria.org/Ketzot_HaChoshen_on_Shulchan_Arukh%2C_Choshen_Mishpat.316.2.2",
+        "quote": "אפי' בהקדים שכרו יכול להשכירו לאחר א\"כ כוותי' נקטינן"
+      },
+      {
+        "ref": "Teshuvot Maharam, Prague Edition 1002:1",
+        "he": "תשובות מהר״ם, דפוס פראג תתר״ב:א׳",
+        "url": "https://www.sefaria.org/Teshuvot_Maharam%2C_Prague_Edition.1002.1",
+        "quote": "ואם נתנה כבר כל השכירות יש כח ביד היורשי' להשכיר"
+      },
+      {
+        "ref": "Responsa of Rema 60:4",
+        "he": "שו״ת הרמ״א ס׳:ד׳",
+        "url": "https://www.sefaria.org/Responsa_of_Rema.60.4",
+        "quote": "נראה דיותר יש לסמוך אדברי מהר\"ם ורמב\"ם שכתבו דכח בידו להשכיר"
+      },
+      {
+        "ref": "Teshuvot Maharshal 16:6",
+        "he": "שו״ת מהרש״ל ט״ז:ו׳",
+        "url": "https://www.sefaria.org/Teshuvot_Maharshal.16.6",
+        "quote": "שאין הבת עם בעלה יכולין להשכיר כלל הדירה לאחר"
+      },
+      {
+        "ref": "Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 316:2",
+        "he": "נתיבות המשפט, ביאורים שט״ז ב׳",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Beurim_on_Shulchan_Arukh%2C_Choshen_Mishpat.316.2",
+        "quote": "ובמקום שיוכל להשכיר לאחרים השכירות להשוכר ואפי' נתן לה המעות"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "direct",
+        "en": "Ketzot applies Maharam’s precedent to the tenant who prepaid. He expressly rejects prepayment as a bar to subletting.",
+        "he": "קצות החושן מחיל את התקדים של מהר״ם על השוכר שהקדים לשלם. הוא דוחה במפורש את ההגבלה מחמת התשלום מראש.",
+        "quote": "אפי' בהקדים שכרו יכול להשכירו לאחר א\"כ כוותי' נקטינן"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=401",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd",
+        "en": "Jerusalem 5720 · CM III, Pitchei Teshuva 312:5, 11a, left · PDF 401",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, פתחי תשובה שיב ה, יא ע״א, משמאל · עמוד 401 בקובץ",
+        "quote": "אבל אין דין זה מוסכם"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=407",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd",
+        "en": "Jerusalem 5720 · CM III, CM 316:1, 14a · PDF 407",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, חו״מ שטז א, יד ע״א · עמוד 407 בקובץ",
+        "quote": "משכיר עד סוף זמנו"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=408",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd",
+        "en": "Jerusalem 5720 · CM III, Ketzot 316:2, 14b, lower left · PDF 408",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, קצות החושן שטז ב, יד ע״ב, למטה משמאל · עמוד 408 בקובץ",
+        "quote": "אפי׳ בהקדים שכרו יכול להשכירו לאחר א״כ כוותי׳ נקטינן"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=408",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd",
+        "en": "Jerusalem 5720 · CM III, Netivot 316:2, 14b, middle right · PDF 408",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, נתיבות המשפט שטז ב, יד ע״ב, באמצע מימין · עמוד 408 בקובץ",
+        "quote": "ובמקום שיוכל להשכיר לאחרים השכירות להשוכר ואפי׳ נתן לה המעות"
+      }
+    ],
+    "evidenceSha256": "791b785b49b592f66b2d4d2c61fea9e289c00f1463ff454b95148988746f1d59"
+  },
+  "cm-334-4": {
+    "cat": "D",
+    "en": "The Wilhermsdorf printing puts the rule and exception on the same page. Rema §335:1 qualifies the usual preference in §334:4. Sema explains the normal teaching routine. Radbaz discusses losing that routine after cancellation. Neither he nor Chatam Sofer expressly rejects the individual exception. Tashbetz and Arukh HaShulchan distinguish a teacher who continues the same lesson with the other pupils. The responsum attributed to Ramban also concerns a group and an express payment term.",
+    "he": "בדפוס וילהרמסדורף מופיעים הכלל והחריג באותו עמוד. הרמ״א בשל״ה א מסייג את ההעדפה הרגילה שבשל״ד ד. הסמ״ע מסביר את הרגל ההוראה, והרדב״ז דן באובדן ההרגל לאחר חזרה מהשכירות. לא הוא ולא החתם סופר דוחים במפורש את החריג האישי. התשב״ץ וערוך השולחן מבחינים במלמד שממשיך באותו שיעור עם שאר התלמידים. גם בתשובה המיוחסת לרמב״ן מדובר בקבוצה ובתנאי תשלום מפורש.",
+    "sources": [
+      {
+        "ref": "Shulchan Arukh, Choshen Mishpat 335:1",
+        "he": "רמ״א, חושן משפט של״ה:א׳",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.335.1",
+        "quote": "שנוח לו בבטול אינו נותן לו אלא כשאר פועל בטל"
+      },
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 335:4",
+        "he": "סמ״ע על חושן משפט של״ה:ד׳",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.335.4",
+        "quote": "דסתם מלמדים רגילים לעסוק במלאכת למוד הנערים כל היום"
+      },
+      {
+        "ref": "Teshuvot HaRadbaz Volume 2 750:2",
+        "he": "שו״ת הרדב״ז חלק ב תש״נ:ב׳",
+        "url": "https://www.sefaria.org/Teshuvot_HaRadbaz_Volume_2.750.2",
+        "quote": "דבזמן שהמלמד יושב ובטל נחלש כח הלימוד ודרכו"
+      },
+      {
+        "ref": "Teshuvot haRashba Meyuchas LehaRamban 1:3",
+        "he": "שו״ת הרשב״א המיוחסות לרמב״ן א׳:ג׳",
+        "url": "https://www.sefaria.org/Teshuvot_haRashba_Meyuchas_LehaRamban.1.3",
+        "quote": "ועוד דהא צריך הוא ללמוד ואינו בטל מחמת חלקו של זה"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part I 64:3",
+        "he": "שו״ת התשב״ץ א סד:ג",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_I.64.3",
+        "quote": "שהרי כל כך הוא יגע בתשעה תלמידים כמו בעשרה"
+      },
+      {
+        "ref": "Arukh HaShulchan, Choshen Mishpat 335:5",
+        "he": "ערוך השולחן חו״מ של״ה:ה",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Choshen_Mishpat.335.5",
+        "quote": "אמנם גם בזה כשיש לו עוד תלמידים הרי אינו הולך בטל"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "direct",
+        "en": "Rema tells the court to assess this teacher’s preference. The group lesson with a proven preference for rest is left open here.",
+        "he": "הרמ״א מורה לבית הדין לבחון את העדפת המלמד הזה. צירוף שיעור קבוצתי עם העדפת בטלה מוכחת נשאר כאן פתוח.",
+        "quote": "שנוח לו בבטול אינו נותן לו אלא כשאר פועל בטל"
+      },
+      {
+        "source": 5,
+        "kind": "direct",
+        "en": "Arukh HaShulchan applies the reduced rate when the teacher prefers rest and rests. With the same lesson continuing for other pupils, the teacher is still working.",
+        "he": "ערוך השולחן מפחית בשכר כשהמלמד מעדיף בטלה ובטל בפועל. כשאותו שיעור נמשך עם תלמידים אחרים המלמד עדיין עובד.",
+        "quote": "אמנם גם בזה כשיש לו עוד תלמידים הרי אינו הולך בטל"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Wilhermsdorf, 1670–71 · Rema CM 334:4 and 335:1, 280b, right column",
+        "he": "ווילהרמסדורף, תל״א · רמ״א חו״מ של״ד ד ושל״ה א, רפ ע״ב, טור ימני",
+        "quote": "שנוח לו בבטול אינו נותן לו אלא כשאר פועל בטל",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL84113759/full/max/0/default.jpg",
+        "sha256": "7b88bdc5a39d73ca32a1eb7beef844822b732c54f31b17363ed4cefa84e08878"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=433",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd",
+        "quote": "דכל לומדי תורה יותר נוח להן ללמוד מלילך בטל",
+        "en": "Jerusalem 5720 · CM III, Rema 334:4, 27a, center · PDF 433",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, רמ״א של״ד ד, כז ע״א, מרכז · עמוד 433 בקובץ"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=434",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd",
+        "quote": "שנוח לו בבטול אינו נותן לו אלא כשאר פועל בטל",
+        "en": "Jerusalem 5720 · CM III, Rema 335:1, 27b, center left · PDF 434",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, רמ״א של״ה א, כז ע״ב, מרכז משמאל · עמוד 434 בקובץ"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=434",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd",
+        "quote": "דסתם מלמדים רגילים לעסוק במלאכת למוד הנערים כל היום",
+        "en": "Jerusalem 5720 · CM III, Sema 335:4, 27b, top · PDF 434",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, סמ״ע של״ה ד, כז ע״ב, למעלה · עמוד 434 בקובץ"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AHS-HM-B-HB14241-9104.pdf#page=330",
+        "sha256": "6a9916afe2e8ac09f38a634a456d33984c83900c63144f4cf85d71b33e808905",
+        "quote": "והלך בטל או שלימודו היה קל יותר מכשלמד עם הבן",
+        "en": "Arukh HaShulchan CM 334:8, right column · PDF 330",
+        "he": "ערוך השולחן חו״מ של״ד ח, טור ימני · עמוד 330 בקובץ"
+      },
+      {
+        "en": "Vienna 5622 · Chatam Sofer CM §176, 66a, right column",
+        "he": "וינה תרכ״ב · חתם סופר חו״מ קע״ו, סו ע״א, טור ימני",
+        "quote": "דנותן לו שכרו משלם דיותר נח",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg",
+        "sha256": "63830976315f8cdec40fc1704fc756db3c3de12fe250355d0ac74a530930c3eb"
+      }
+    ],
+    "evidenceSha256": "3790877d566a90864787308f087fbae314b4da1ed35484a601d4787cd88c6863"
+  }
+}

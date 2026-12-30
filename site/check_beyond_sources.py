@@ -8,6 +8,8 @@ from pathlib import Path
 import re
 import sys
 import time
+import subprocess
+import tempfile
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 
@@ -25,6 +27,20 @@ def normalize(text):
 SCAN = "https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-final-PART3.pdf"
 
 
+HB_PAGE = re.compile(r"https://beta\.hebrewbooks\.org/pagefeed/hebrewbooks_org_[0-9]+_[0-9]+\.pdf")
+
+
+def page_image_digest(page):
+    """HebrewBooks rebuilds single-page PDF metadata. Pin the embedded page image."""
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / 'page.pdf'
+        path.write_bytes(page)
+        subprocess.run(['pdfimages', '-all', path, Path(folder) / 'scan'], check=True)
+        images = list(Path(folder).glob('scan-*'))
+        require(len(images) == 1, "Review the embedded images on this HebrewBooks page")
+        return hashlib.sha256(images[0].read_bytes()).hexdigest()
+
+
 def check_scans(scans, online=False):
     """A file digest checks identity only. Read the indicated page to check the quote."""
     files = {}
@@ -33,7 +49,8 @@ def check_scans(scans, online=False):
         require(set(scan) == {'en', 'he', 'quote', 'url', 'sha256'}
                 and re.search('[A-Za-z]', scan['en']) and re.search('[א-ת]', scan['he'])
                 and re.search('[א-ת]', scan['quote']) and re.fullmatch('[0-9a-f]{64}', scan['sha256'])
-                and (re.fullmatch(r'https://iiif\.nli\.org\.il/IIIFv21/FL[0-9]+/full/max/0/default\.jpg', url)
+                and (HB_PAGE.fullmatch(url)
+                     or re.fullmatch(r'https://iiif\.nli\.org\.il/IIIFv21/FL[0-9]+/full/max/0/default\.jpg', url)
                      or re.fullmatch(r'https://upload\.wikimedia\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%-]+\.pdf#page=[1-9][0-9]*', url)),
                 f"Invalid printed witness {url}")
         path = url.split('#')[0]
@@ -44,6 +61,9 @@ def check_scans(scans, online=False):
             request = Request(path, headers={
                 'User-Agent': 'LeanShulchanAruchResearch/1.0 (https://github.com/matanpaul/lean-shulchan-aruch)'})
             with urlopen(request, timeout=90) as response:
+                if HB_PAGE.fullmatch(path):
+                    require(page_image_digest(response.read()) == expected, f"Recheck scan at {path}")
+                    continue
                 for block in iter(lambda: response.read(1024 * 1024), b''):
                     digest.update(block)
             require(digest.hexdigest() == expected, f"Recheck the printed reference at {path}")
@@ -149,6 +169,8 @@ def verify_focus(entries, online=False, scans=False, pool_pdf=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--online", action="store_true")
+    parser.add_argument("--rechecks-only", action="store_true",
+                        help="only the three Machloket follow-ups (pdfimages for online scans)")
     parser.add_argument("--scans", action="store_true",
                         help="download and hash the additional print files (over 1.9 GB)")
     parser.add_argument("--pool-pdf", type=Path, help="Downloaded Beinenu 68396 for --scans")
@@ -157,6 +179,15 @@ if __name__ == "__main__":
 
     def load(name):
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
+
+    rechecks = load("rechecks")
+    pages = [s for r in rechecks.values() for s in r["scans"]]
+    check_scans(pages, args.scans)
+    verify(rechecks, {k: r["views"] for k, r in rechecks.items()}, args.online, "beyond-rechecks.tsv")
+    print(len(rechecks), "Machloket follow-ups,", len(pages), "print references,",
+          sum(len(r["sources"]) for r in rechecks.values()), "digital citations")
+    if args.rechecks_only:
+        sys.exit(0)
 
     followup = load("followup")
     printed = load("print-review")

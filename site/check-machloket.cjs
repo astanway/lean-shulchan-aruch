@@ -92,7 +92,15 @@ for (const {id, review} of selected) {
   assert.ok(proof.includes(theorem), id + ' certificate')
   if (split) splits++
 }
-assert.equal(positions, 170)
-assert.equal(splits, 77)
-assert.equal(states, 324)
+// Test the actual source distinctions independently of the aggregate totals.
+function row(id,i){return models[id].rules.map(r=>r[2][i]).join('')}
+assert.equal(row('eh-17-26',1),'y?n')
+assert.equal(row('eh-17-26',3),'?n?')
+assert.equal(row('cm-312-7',1),'n?y')
+assert.equal(row('cm-334-4',1),'n?nn')
+assert.equal(row('cm-334-4',5),'???y')
+assert.deepEqual(Array.from(ids).filter(id=>!models[id].split),['cm-334-4'])
+assert.equal(positions, 174)
+assert.equal(splits, 79)
+assert.equal(states, 328)
 console.log('Machloket verified', ids.length, 'models,', positions, 'positions,', states, 'states,', splits, 'opposing cases')

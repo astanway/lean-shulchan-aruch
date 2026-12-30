@@ -37,10 +37,22 @@ for(lang of ['en','he']){
  const questions=find('questions')
  assert.equal(all.filter(d=>d.review).length,213)
  assert.equal(questions.filter(d=>d.review.views.length).length,90)
- assert.equal(questions.flatMap(d=>d.review.views).length,190)
+ assert.equal(questions.flatMap(d=>d.review.views).length,194)
  const citations=questions.flatMap(d=>d.review.sources)
- assert.equal(citations.length,640)
- assert.equal(new Set(citations.map(s=>s.url)).size,636)
+ assert.equal(citations.length,657)
+ for(const [id,added,scans] of [['eh-17-26',6,5],['cm-312-7',5,4],['cm-334-4',6,6]]){
+  const d=questions.find(q=>q.id===id),r=d.review,x=r.recheck
+  assert.equal(r.sources.length-x.start,added)
+  assert.equal(x.scans.length,scans)
+  const html=beyondReview.reading(d,2)
+  assert.ok(html.includes(esc(t(x.en,x.he))))
+  for(const s of x.scans){
+   assert.ok(html.includes(esc(s.url))&&html.includes(esc(s.quote)))
+   assert.ok(!beyondReview.prompt(d).includes(s.url))
+  }
+ }
+ assert.equal(questions.find(q=>q.id==='eh-17-26').review.views[1].kind,'direct')
+ assert.equal(new Set(citations.map(s=>s.url)).size,653)
  for(const [cat,n] of Object.entries({D:42,G:166,R:5}))
   assert.equal(questions.filter(d=>d.review.beforeAhs===cat).length,n)
  for(const [cat,n] of Object.entries({D:17,G:184,R:12}))
