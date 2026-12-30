@@ -34,8 +34,9 @@ const layers = [
   {field:'fourth', data:load(['fourth']), theorem:'fourthReview', reviewed:0, resolved:0},
   {field:'fifth', data:load(['fifth']), theorem:'fifthReview', reviewed:0, resolved:0},
   {field:'sixth', data:load(['sixth']), theorem:'sixthReview', reviewed:0, resolved:0},
+  {field:'seventh', data:load(['seventh']), theorem:'seventhReview', reviewed:0, resolved:0},
 ]
-assert.deepEqual(layers.map(l => Object.keys(l.data).length), [20, 16, 15, 14, 12, 5])
+assert.deepEqual(layers.map(l => Object.keys(l.data).length), [20, 16, 15, 14, 12, 5, 1])
 const pending = rules => rules.flatMap(([,,r],j) =>
   Array.from(r,(c,i)=>c==='?'?j+'-'+i:null).filter(Boolean))
 let remaining = 0, openCases = 0
@@ -67,11 +68,11 @@ for (const {id, review} of selected) {
     assert.deepEqual(cells.sort(),open.sort(),where)
     for(const note of notes){
       pair([note.en,note.he],where)
-      if(['fifth','sixth'].includes(layer.field)){
+      if(['fifth','sixth','seventh'].includes(layer.field)){
         const categories=note.texts.map(i=>sources[i].category)
         assert(categories.includes('Commentary')&&categories.includes('Responsa'),where)
       }
-      if(['fourth','fifth','sixth'].includes(layer.field)){
+      if(['fourth','fifth','sixth','seventh'].includes(layer.field)){
         assert.equal(note.cells.length,1,where)
         pair(note.test,where)
       }
@@ -135,7 +136,7 @@ for (const {id, review} of selected) {
     assert.equal(proof.includes(header), Boolean(audit), id + ' ' + theorem)
     if (!audit) continue
     if(audit.supplement)for(const value of Object.values(audit.supplement))assert(proof.includes('-- '+value+'\n'),id)
-    if(['fourth','fifth','sixth'].includes(field))for(const note of audit.notes)
+    if(['fourth','fifth','sixth','seventh'].includes(field))for(const note of audit.notes)
       for(const part of note.test)assert(proof.includes('-- '+part+'\n'),id+' missing second test')
     const checks=audit.notes.flatMap(n=>n.cells.map(([j,i])=>
       '(run '+i+')['+j+']? = some '+answersInLean[rules[j][2][i]]))
@@ -176,11 +177,14 @@ for (const {id, review} of selected) {
 function row(id,i){return models[id].rules.map(r=>r[2][i]).join('')}
 assert.equal(row('eh-17-26',1),'yyn')
 assert.equal(row('eh-17-26',3),'nnn')
-const copy = 'beit-ephraim-1818.pdf'
-assert.deepEqual(fs.readFileSync(__dirname+'/dist/'+copy), fs.readFileSync(__dirname+'/src/'+copy))
-const label = models['eh-17-26'].fifth.notes.find(n=>n.facsimile).facsimile
-pair(label,copy)
-for (const part of label) assert(read('dist/machloket/eh-17-26.lean').includes('-- '+part+'\n'))
+for(const [id,layer,copy] of [['eh-17-26','fifth','beit-ephraim-1818.pdf'],['eh-119-7','seventh','terumat-hadeshen-venice.pdf']]){
+  assert.deepEqual(fs.readFileSync(__dirname+'/dist/'+copy), fs.readFileSync(__dirname+'/src/'+copy))
+  const label = models[id][layer].notes.find(n=>n.facsimile).facsimile
+  pair(label,copy)
+  const proof=read('dist/machloket/'+id+'.lean')
+  for(const part of label)assert(proof.includes('-- '+part+'\n'))
+  assert(proof.includes('-- https://matanpaul.github.io/lean-shulchan-aruch/'+copy+'\n'))
+}
 assert.equal(row('cm-312-7',1),'nyy')
 assert.equal(row('cm-334-4',0),'yyyyny')
 assert.equal(row('cm-334-4',1),'nnnnnn')
@@ -188,7 +192,7 @@ assert.ok(read('dist/machloket/cm-334-4.lean').includes(read('machloket/Teacher.
 assert.equal(row('cm-334-4',4),'yyyyny')
 assert.equal(row('cm-334-4',5),'yyyyny')
 assert.ok(read('dist/machloket/cm-67-20.lean').includes(read('machloket/Prozbul.lean.inc').trim()))
-// Pin current answers for all positions reviewed in rounds five and six.
+// Pin current answers for all positions reviewed in rounds five through seven.
 assert.equal(row('yd-87-3',4)[0],'n')
 assert.equal(row('yd-87-3',5)[0],'n')
 assert.equal(row('yd-94-1',2)[0],'y')
@@ -206,12 +210,14 @@ assert.equal(row('eh-2-11',2)[1],'y')
 assert.equal(row('eh-17-26',3)[0],'n')
 assert.equal(row('eh-22-8',1)[0],'n')
 assert.equal(row('eh-64-3',3)[0],'n')
-assert.equal(row('eh-119-7',3),'?n')
+assert.deepEqual([0,1,2,3].map(i=>row('eh-119-7',i)),['nn','yn','nn','yn'])
+assert.equal(models['eh-119-7'].sixth.notes[0].answer,undefined)
+assert.equal(models['eh-119-7'].seventh.notes[0].answer,'y')
 assert.ok(read('dist/machloket/eh-119-7.lean').includes(read('machloket/Residence.lean.inc').trim()))
 assert.deepEqual(Array.from(ids).filter(id=>!models[id].split),[])
-assert.deepEqual(layers.map(l => [l.reviewed,l.resolved]), [[56,21],[35,5],[30,4],[26,8],[18,13],[5,4]])
-assert.equal(remaining,1)
-assert.equal(openCases,1)
+assert.deepEqual(layers.map(l => [l.reviewed,l.resolved]), [[56,21],[35,5],[30,4],[26,8],[18,13],[5,4],[1,1]])
+assert.equal(remaining,0)
+assert.equal(openCases,0)
 assert.equal(row('cm-209-2',0),'nn')
 assert.equal(row('cm-209-2',2),'ny')
 assert.equal(row('oc-587-2',2),'ny')

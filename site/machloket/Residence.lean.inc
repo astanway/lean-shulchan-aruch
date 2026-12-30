@@ -1,20 +1,47 @@
 namespace Machloket.eh_119_7
 
-/- Two hypothetical ways to apply the visibility rationale of §243.
-   They test what the single suspicion flag leaves unspecified.
-   Neither completion is attributed to Terumat HaDeshen.
-   A negative answer means no clear permission in this test. -/
-def residenceTest (distant suspicion evidenceOfFrequentContact : Bool) : Answer :=
-  if distant && !(suspicion && evidenceOfFrequentContact) then .yes else .no
+/- The sixth review left the source of suspicion unspecified. The seventh
+   tests one narrower reading. A report adds no independent fact when it
+   concerns only §243's business visits to the second husband. -/
+inductive Basis where
+  | visitsOnly | unspecified | independentConcern | directBusiness
 
-theorem agreesWhereKnown (distant suspicion contact : Bool)
-    (known : position0 distant suspicion ≠ .unknown) :
-    residenceTest distant suspicion contact = position0 distant suspicion := by
-  cases distant <;> cases suspicion <;> cases contact <;> first | rfl | exact absurd rfl known
+/-- Clear permission for the homes alone under the proposed reading.
+    Even direct business does not by itself decide a separate housing question. -/
+def homes (distant suspicion : Bool) (basis : Basis) : Answer :=
+  if !distant then .no
+  else if !suspicion then .yes
+  else match basis with
+    | .visitsOnly => .yes
+    | _ => .unknown
 
-theorem missingDistinction (distant suspicion : Bool) :
-    (residenceTest distant suspicion false ≠ residenceTest distant suspicion true ↔
-     position0 distant suspicion = .unknown) := by
-  cases distant <;> cases suspicion <;> decide
+/-- Test the dealings separately. The reported visits are with the new husband. -/
+def dealings (basis : Basis) : Answer :=
+  match basis with
+  | .visitsOnly => .yes
+  | .directBusiness => .no
+  | _ => .unknown
+
+def sixth (distant suspicion : Bool) : Answer :=
+  if distant then (if suspicion then .unknown else .yes) else .no
+
+theorem preservesSixth (d s : Bool) :
+    homes d s .unspecified = sixth d s ∧
+    homes d s .visitsOnly = position0 d s ∧
+    (position0 d s ≠ sixth d s ↔ d = true ∧ s = true) := by
+  cases d <;> cases s <;> decide
+
+theorem scope :
+    homes true true .visitsOnly = .yes ∧
+    homes true true .independentConcern = .unknown ∧
+    homes true true .directBusiness = .unknown ∧
+    dealings .directBusiness = .no ∧ dealings .visitsOnly = .yes ∧
+    run 3 = [.yes, .no] := by decide
+
+/-- Without the new premise both possible completions are still distinguishable. -/
+theorem alternative :
+    homes true true .unspecified = .unknown ∧
+    opposition ((run 3).set 0 .yes) = true ∧
+    opposition ((run 3).set 0 .no) = false := by decide
 
 end Machloket.eh_119_7

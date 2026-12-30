@@ -4,9 +4,9 @@
 
 These are optional research interpretations, prepared with AI assistance and subject to scholarly review. They have no effect on the edition import, the baseline consistency scan or practical halakhah.
 
-[Current review and answer index](#sixth-review) · [מפתח התשובות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/sixth)
+[Seventh review](#seventh-review) · [עיון שביעי](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/seventh) · [Five-case index](#sixth-review)
 
-The first five review tables record results at the time of each review. Their links open the current playground, where you can compare the earlier findings with the latest reading.
+Each review records results at that stage. The links open the current playground with earlier findings below the latest reading.
 
 ## Selection and evidence
 
@@ -278,7 +278,7 @@ The five settings below each have a fresh commentary, a responsum, a printed wit
 | [EH 22:8 · 1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-22-8/1) | **No** on Binat Adam’s reading of Tosafot | [§27 in print](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_24603_72.pdf) cites permission and immediately questions it when the husband cannot locate his wife. | Tosafot do not specify this fact. Radbaz III §919 discusses work away from home with additional safeguards. |
 | [EH 119:7 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3) | **Open** for Terumat HaDeshen | [Venice §243](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_272.pdf) permits separated homes across a public road. [§222](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_80.pdf) and [§226](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_83.pdf) assess rumors about marital status. | The facts do not say what prompted the suspicion. Reports of permitted business visits and evidence of frequent contact could have different implications for preventive separation. |
 
-[Residence.lean.inc](Residence.lean.inc) proves that two hypothetical readings agree with every known answer for Terumat HaDeshen and differ precisely at the unresolved setting. The generated `openEffect_0_3` checks that a Yes would produce disagreement with Chelkat Mechokek and a No would leave agreement on the absence of clear permission.
+At the sixth review two hypotheses agreed on every other setting. We left the source of suspicion unspecified. The [seventh review](#seventh-review) preserves that result in `sixth` and tests what changes with a narrower premise.
 
 ### Beit Ephraim in print
 
@@ -289,6 +289,33 @@ This check adds evidence to an earlier answer. The [title page](https://beta.heb
 Both copies confirm the three passages in EH I §14 on freezing at recovery, uncertain delay and testimony about swelling. Both include אח״כ (“afterwards”) in a further comparison of doubts on 39b. The digital transcript omits that word. Beit Ephraim relies on corroboration missing from the example. The answer at setting 3 stays unchanged.
 
 Run `python3 site/check_beyond_sources.py --sixth-only --online --scans` to check the new citations and page digests. Use `--fifth-only` in place of `--sixth-only` for the Lemberg pages. That check also uses Poppler’s `pdfimages` to compare the three images in the local PDF against the source scans.
+
+## Seventh review
+
+[EH 119:7 in English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3) · [אבן העזר קיט, ז](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/eh-119-7/3) · [Venice scans](https://matanpaul.github.io/lean-shulchan-aruch/terumat-hadeshen-venice.pdf) · [Bilingual findings](seventh.json) · [Source ledger](seventh.tsv)
+
+**What did the neighbors see?** The woman has remarried. Hers and her former husband’s are the only two Jewish households in town. Their houses are distant, separated by a public road. Suppose the entire basis of the suspicion is that the former husband visits the new husband repeatedly on business.
+
+We infer **Yes** for clear permission to live in these houses on our reading of Terumat HaDeshen. Chelkat Mechokek gives **No** to clear permission, leaving room for further inquiry. Neither answer declares what to do in practice. Terumat HaDeshen never explicitly addresses prior suspicion in §243. The inference depends on the report adding no independent fact.
+
+לפי הקריאה המוצעת בתרומת הדשן, רינון שנובע רק מביקורי המסחר אצל הבעל השני אינו משנה את היתר המגורים בבתים המרוחקים שרשות הרבים מפסיקה ביניהם. החלקת מחוקק מפקפק בהיתר פשוט, בייחוד כשיש רינון. אם אין יודעים מה מקור החשד או שיש לחשד ביסוס נוסף, שאלת המגורים נשארת פתוחה. דין משא ומתן ישיר בין הגרושים נידון בנפרד.
+
+### Reading the printed responsum
+
+1. In [Venice §243, left column](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_272.pdf), the question describes repeated business visits of one or two hours. The reply says two or three. Both passages concern Reuven visiting Shimon, the new husband. No numerical limit follows. The reply first addresses the homes, the public road and the ordinary social contacts available in town. It then addresses entry and distinguishes direct dealings between the former spouses.
+2. [R. Azaria Ariel](https://www.yeshiva.org.il/ask/106029) points out that the precedent in Pesachim 110b involves daily visits. [Rashbam](https://www.sefaria.org/Rashbam_on_Pesachim.110b.7.2) locates them in a shop. That limits the analogy to a private visit. The earlier argument about the public road stands separately. Taz EH 119:16 also considers the scarcity of passersby in a small village.
+3. The end of §242 concerns a proposed analogy about a ketubah. In [§244](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_273.pdf) a specific warning was defied. Taz EH 22:8 and Chelkat Mechokek 22:13 differ over extending this concern to familiarity where a door opens to the street. The [Pesakim §209](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_69.pdf) discussion of sanctions assumes a judge has grounds to believe an accusation. Ritva on Kiddushin 81a discusses supported or persistent reports. Meiri there addresses the status of an existing marriage after seclusion. Those separate questions supply no automatic threshold for residence.
+
+### Testing the objection
+
+- In [Kraków, Chelkat Mechokek 119:21 and 25](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_208.pdf), the same page preserves caution even about slight suspicion and a charitable explanation of a payment to a former wife. [Vayikra Rabbah 34](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_37459_102.pdf) and Etz Yosef record the accusation. The Gra at 119:23 emphasizes the challenge to the contact. The gift story cannot cancel the objection in §21.
+- [Shevut Yaakov I §96, Halle, 35a](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_19534_71.pdf) distinguishes entry from seclusion in a different case. [Shoel VeNishal I EH §36](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1903_290.pdf) distinguishes attending a brit from living together or dealing directly, yet upholds the mother’s objection. [B’Mareh HaBazak IX §45](https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IX.45.7) expressly considers the appearance of necessary meetings about children. These sources caution against extending the housing inference to personal contact.
+
+### What Lean checks
+
+[Residence.lean.inc](Residence.lean.inc) preserves all four earlier housing results when the basis is unspecified. Only setting 3 changes under the business-visit assumption. The two positions then give opposing answers. An independent concern leaves the housing answer open. Direct business between the former spouses falls outside §243’s permission for visits, and the code keeps its effect on residence separate.
+
+The ledger has 15 digital citations, including the question and reply of §243 separately. We checked R. Ariel’s online responsum manually and compared 13 print excerpts on ten pages. The local PDF preserves five original images from HebrewBooks 11932 in reading order, pages 107, 272, 273, 1 and 69. Run `python3 site/check_beyond_sources.py --seventh-only --online --scans` to verify the ledger and compare the embedded page images with their source digests.
 
 ## Verification
 

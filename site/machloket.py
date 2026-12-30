@@ -23,6 +23,7 @@ REVIEWS = (
     ("fourth", "fourth", "fourthReview", "Fourth review"),
     ("fifth", "fifth", "fifthReview", "Fifth review"),
     ("sixth", "sixth", "sixthReview", "Sixth review"),
+    ("seventh", "seventh", "seventhReview", "Seventh review"),
 )
 
 
@@ -77,7 +78,7 @@ def review_answers(key, model, audit, layer="audit"):
                 and re.fullmatch(r"https://www\.sefaria\.org/[A-Za-z0-9_%.,()'-]+", s["url"])):
             raise ValueError(f"Malformed citation at {key}")
     for note in audit["notes"]:
-        if layer in ("fourth", "fifth", "sixth") and (len(note["cells"]) != 1 or not bilingual(note.get("test"))):
+        if layer in ("fourth", "fifth", "sixth", "seventh") and (len(note["cells"]) != 1 or not bilingual(note.get("test"))):
             raise ValueError(f"Expected an individual answer and bilingual test at {key}")
         answer = note.get("answer", "?")
         if not (note["cells"] and note["texts"] and note["pages"] and answer in ANSWERS
@@ -94,7 +95,7 @@ def review_answers(key, model, audit, layer="audit"):
     return dict(model, rules=rules, **{layer: audit})
 
 
-def review_lean(audit, rules, theorem, title):
+def review_lean(audit, rules, theorem, title, field):
     """Keep the source of each inference and its exact checks in the download."""
     lines = ["", f"-- {title}. Checks use current answers. Inferences for study only."]
     if supplement := audit.get("supplement"):
@@ -104,9 +105,14 @@ def review_lean(audit, rules, theorem, title):
         lines += ["-- " + note["en"], "-- " + note["he"]]
         if "facsimile" in note:
             lines += ["-- " + t for t in note["facsimile"]]
-            lines.append("-- https://matanpaul.github.io/lean-shulchan-aruch/beit-ephraim-1818.pdf")
+            filename = check_beyond_sources.FACSIMILES[field][1]
+            lines.append("-- https://matanpaul.github.io/lean-shulchan-aruch/" + filename)
         if "test" in note:
             lines += ["-- " + t for t in note["test"]]
+        for pair in note.get("comparison", []):
+            if not bilingual(pair):
+                raise ValueError("Missing bilingual scope comparison")
+            lines += ["-- " + t for t in pair]
         for field, group, label in [("texts", "sources", "ref"), ("pages", "scans", "en")]:
             lines += ["-- " + audit[group][i][label] for i in note[field]]
         for j, i in note["cells"]:
@@ -145,7 +151,7 @@ def lean_case(key, case, review):
     lines += ["", "def run (mask : Nat) : List Answer :=", "  [" + ",\n   ".join(calls) + "]"]
     for _, field, theorem, title in REVIEWS:
         if field in case:
-            lines += review_lean(case[field], case["rules"], theorem, title)
+            lines += review_lean(case[field], case["rules"], theorem, title, field)
     # Compare hypothetical completions without adding a view or changing the table.
     for j, (_, _, table) in enumerate(case["rules"]):
         for i, value in enumerate(table):

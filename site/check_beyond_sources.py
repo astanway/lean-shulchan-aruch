@@ -215,20 +215,30 @@ def verify_focus(entries, online=False, scans=False, pool_pdf=None):
     return verify(entries, {}, online, "beyond-focus-sources.tsv", types)
 
 
-def check_lemberg(entry, scans):
-    """Bind the three-page reading copy to the title page and both sides of folio 39."""
-    copy = HERE / "src" / "beit-ephraim-1818.pdf"
-    require(hashlib.sha256(copy.read_bytes()).hexdigest() ==
-            "b0643edf17aaff80d3a58a1edb699a16cec4b7ec453f75c0e45db7fb126db652",
-            "Review the local Beit Ephraim excerpt")
+# Each reading copy preserves the source images in the stated reading order.
+FACSIMILES = {
+    "fifth": ("eh-17-26", "beit-ephraim-1818.pdf", 15099, (1, 85, 86),
+              "b0643edf17aaff80d3a58a1edb699a16cec4b7ec453f75c0e45db7fb126db652"),
+    "seventh": ("eh-119-7", "terumat-hadeshen-venice.pdf", 11932, (107, 272, 273, 1, 69),
+                "69932f6ebd9fad04f90ed5a086933b92afd3f80fbba158abc8c51f90044e5f38"),
+}
+
+
+def check_facsimile(name, answers, scans):
+    key, filename, book, pages, expected = FACSIMILES[name]
+    entry = answers[key]
+    copy = HERE / "src" / filename
+    require(hashlib.sha256(copy.read_bytes()).hexdigest() == expected, f"Review {filename}")
+    labels = [n["facsimile"] for n in entry["notes"] if "facsimile" in n]
+    require(len(labels) == 1 and len(labels[0]) == 2, f"Missing bilingual link for {filename}")
     if scans:
         digests = {x["url"]: x["sha256"] for x in entry["scans"]}
         with tempfile.TemporaryDirectory() as folder:
             subprocess.run(["pdfimages", "-all", copy, Path(folder) / "page"], check=True)
             images = sorted(Path(folder).glob("page-*"))
-            require(len(images) == 3, "Check the Beit Ephraim page count")
-            for image, page in zip(images, (1, 85, 86)):
-                url = f"https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_{page}.pdf"
+            require(len(images) == len(pages), f"Check the page count in {filename}")
+            for image, page in zip(images, pages):
+                url = f"https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_{book}_{page}.pdf"
                 require(hashlib.sha256(image.read_bytes()).hexdigest() == digests[url],
                         f"Check the local copy against {url}")
 
@@ -237,8 +247,16 @@ def load_answers(online=False, scans=False, hebrewbooks_dir=None, name="open"):
     answers = json.loads((HERE / f"machloket/{name}.json").read_text())
     check_scans([s for item in answers.values() for s in item["scans"]], scans, hebrewbooks_dir)
     verify(answers, {}, online, f"machloket/{name}.tsv", print_types={})
+    if name in FACSIMILES:
+        check_facsimile(name, answers, scans)
+    if name == "seventh":
+        reading = answers["eh-119-7"]["supplement"]
+        require(set(reading) == {"en", "he", "quote", "url"}
+                and reading["url"] == "https://www.yeshiva.org.il/ask/106029"
+                and re.search("[א-ת]", reading["quote"]), "Check R. Ariel’s closing argument")
+        if online:
+            print("R. Ariel is a manual comparison:", reading["url"])
     if name == "fifth" and "cm-67-20" in answers:
-        check_lemberg(answers["eh-17-26"], scans)
         reading = answers["cm-67-20"]["supplement"]
         require(set(reading) == {"en", "he", "quote", "url"}
                 and reading["url"] == "https://www.yeshiva.org.il/Psakim/File/13815"
@@ -248,7 +266,7 @@ def load_answers(online=False, scans=False, hebrewbooks_dir=None, name="open"):
         # The evidence digest pins the reviewed wording and its attribution.
         if online:
             print("Paz §4 is a manual comparison:", reading["url"])
-    if name in ("fourth", "fifth", "sixth"):
+    if name in ("fourth", "fifth", "sixth", "seventh"):
         for key, item in answers.items():
             for note in item["notes"]:
                 require(any(not item["scans"][i]["url"].startswith(BEIT_EPHRAIM)
@@ -271,6 +289,8 @@ if __name__ == "__main__":
                         help="only the second Machloket answer review")
     review.add_argument("--third-only", dest="layer", action="store_const", const="third",
                         help="only the third Machloket answer review")
+    review.add_argument("--seventh-only", dest="layer", action="store_const", const="seventh",
+                        help="only the seventh Machloket answer review")
     review.add_argument("--sixth-only", dest="layer", action="store_const", const="sixth",
                         help="only the sixth Machloket answer review")
     review.add_argument("--fifth-only", dest="layer", action="store_const", const="fifth",
@@ -290,7 +310,7 @@ if __name__ == "__main__":
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
     if args.layer or not (args.rechecks_only or args.teacher_only):
-        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth", "sixth")):
+        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth", "sixth", "seventh")):
             answers = load_answers(args.online, args.scans, args.hebrewbooks_dir, name)
             pages = [s for a in answers.values() for s in a["scans"]]
             transcripts = sum(s["url"].startswith(BEIT_EPHRAIM) for s in pages)
