@@ -5,7 +5,10 @@ namespace Machloket.cm_334_4
    below test only what follows from the encoded constraints. Neither
    completion is an attribution or an additional vote. -/
 
-def recorded (i : Nat) := position1 (i.testBit 0) (i.testBit 1) (i.testBit 2)
+def current (i : Nat) := position1 (i.testBit 0) (i.testBit 1) (i.testBit 2)
+
+/-- Prior to the Sema cross-reference, masks 1 and 4 were also open. -/
+def recorded (i : Nat) := if i = 1 ∨ i = 4 then .unknown else current i
 
 def compatible (candidate : Nat → Answer) : Prop :=
   ∀ i, recorded i ≠ .unknown → candidate i = recorded i
@@ -33,11 +36,28 @@ theorem ordinaryRate :
 
 /-- Test our extension of R. Yoel via Tashbetz I §64. On a continuing
     lesson of unchanged effort, only prior knowledge changes this rate.
-    The two unresolved comparisons stay open when the risk was unknown. -/
+    We read Riva's assessment as following the individual pupil’s loss
+    of instruction. The amount deducted could be zero. Chatam Sofer’s
+    combined case remains open when work continues despite a wish to rest. -/
 theorem continuingClass (prefersRest knewRisk : Bool) :
     position5 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
-    position1 prefersRest false true = .unknown ∧
-    position4 prefersRest false true = .unknown := by
+    position1 prefersRest false true = (if prefersRest then .unknown else .yes) ∧
+    position4 prefersRest false true = .no := by
   cases prefersRest <;> cases knewRisk <;> decide
+
+/-- The two conditional inferences leave the combined setting undecided.
+    These are possible completions, not additional attributed positions. -/
+def groupReading (a : Answer) (i : Nat) := if i = 5 then a else current i
+
+theorem preservesCurrent (a : Answer) (i : Nat) (known : current i ≠ .unknown) :
+    groupReading a i = current i := by
+  by_cases h : i = 5
+  · subst i
+    exact (known rfl).elim
+  · simp [groupReading, h]
+
+theorem combinedPreference :
+    current 1 = .no ∧ current 4 = .yes ∧ current 5 = .unknown ∧
+    groupReading .yes 5 ≠ groupReading .no 5 := by decide
 
 end Machloket.cm_334_4

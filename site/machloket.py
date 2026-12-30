@@ -20,6 +20,7 @@ REVIEWS = (
     ("open", "audit", "reviewedAnswers", "First review"),
     ("deeper", "deeper", "furtherReview", "Further review"),
     ("third", "third", "thirdReview", "Third review"),
+    ("fourth", "fourth", "fourthReview", "Fourth review"),
 )
 
 
@@ -74,6 +75,8 @@ def review_answers(key, model, audit, layer="audit"):
                 and re.fullmatch(r"https://www\.sefaria\.org/[A-Za-z0-9_%.,()'-]+", s["url"])):
             raise ValueError(f"Malformed citation at {key}")
     for note in audit["notes"]:
+        if layer == "fourth" and (len(note["cells"]) != 1 or not bilingual(note.get("test"))):
+            raise ValueError(f"Expected an individual answer and bilingual test at {key}")
         answer = note.get("answer", "?")
         if not (note["cells"] and note["texts"] and note["pages"] and answer in ANSWERS
                 and bilingual([note["en"], note["he"]])):
@@ -95,6 +98,8 @@ def review_lean(audit, rules, theorem, title):
     checks = []
     for note in audit["notes"]:
         lines += ["-- " + note["en"], "-- " + note["he"]]
+        if "test" in note:
+            lines += ["-- " + t for t in note["test"]]
         for field, group, label in [("texts", "sources", "ref"), ("pages", "scans", "en")]:
             lines += ["-- " + audit[group][i][label] for i in note[field]]
         for j, i in note["cells"]:
@@ -138,7 +143,7 @@ def lean_case(key, case, review):
               f"    {str(case['split']).lower()} {case['nearest']} = true := by decide",
               "", f"end {ns}", ""]
     # Alternative readings stay outside the attributed position table.
-    supplement = {"cm-334-4": "Teacher", "yd-87-3": "Almonds"}.get(key)
+    supplement = {"cm-334-4": "Teacher", "yd-87-3": "Almonds", "oc-587-2": "Shofar"}.get(key)
     if supplement:
         lines.append((MODELS / (supplement + ".lean.inc")).read_text())
     return "\n".join(lines)
