@@ -84,8 +84,8 @@
     ],
     "rules": [
       [
-        "Maharshal",
-        "מהרש״ל",
+        "Maharshal via Taz",
+        "מהרש״ל בט״ז",
         "nnyy??yy"
       ],
       [
@@ -110,8 +110,8 @@
       ]
     ],
     "limit": [
-      "With no display, assume almonds are unavailable. Taz still prefers a cue. We read Be’er Sheva’s rim and LaKelal VeLaPerat’s tentative inside placement literally. Neither identifies oats as a recognizable cue.",
-      "בהיעדר סימן מניחים שאין שקדים בהישג יד. הט״ז עדיין מעדיף היכר. קראנו כפשוטן את דרישת השפה בבאר שבע ואת ההצעה בלכלל ולפרט להניח בפנים. אין בהם זיהוי של שיבולת שועל כהיכר."
+      "With no display, assume almonds are unavailable. In LaKelal VeLaPerat we use R. Nissim’s tentative reading of Rema for beef and his reading of Maharshal for poultry. The rim counts as alongside.",
+      "כשאין היכר מניחים שחסרים שקדים. בכלל ופרט אנו בודקים את הצעת ר׳ נסים ברמ״א בבשר בהמה ואת קריאתו במהרש״ל בעוף. השפה נחשבת בצד."
     ]
   },
   "yd-94-1": {
@@ -376,8 +376,8 @@
       ]
     ],
     "limit": [
-      "The leniency here concerns a light derivative impurity. Shoel uMeshiv offers competing considerations about fixed sites. We leave the effect of a majority of full pools open.",
-      "ההקלה כאן נוגעת לוולד הטומאה קל. בשואל ומשיב עולים שיקולים שונים בדין מקומות קבועים. השפעת רוב המקוואות השלמים נשארת פתוחה."
+      "The leniency concerns light derivative impurity. Majority and the status of a fixed location pose separate questions. Each inference states which premise it uses.",
+      "הקולא עוסקת בטומאה קלה. רוב ודין קבוע מעוררים שאלות שונות. בכל הסקה מפורש על איזו הנחה היא מבוססת."
     ]
   },
   "yd-216-7": {
@@ -728,8 +728,8 @@
       ]
     ],
     "limit": [
-      "Arukh HaShulchan also applies the entanglement concern to two species. We leave Tosafot Yom Tov’s position on just two single rows open. An unnamed crop requires comparable leaf growth.",
-      "ערוך השולחן מחיל את חשש ההסתבכות גם בשני מינים. דעת תוספות יום טוב בשתי שורות יחידות נשארת פתוחה. גידול שלא נזכר מצריך דמיון באופן צמיחת העלים."
+      "Where there are only two single rows, assume their leaves appear mixed despite the furrow. The extension of Tosafot Yom Tov’s reasoning to that pair is conditional.",
+      "בשתי שורות יחידות מניחים שהעלים נראים מעורבים למרות התלם. החלת טעמו של תוספות יום טוב על צמד זה היא הסקה מותנית."
     ]
   },
   "yd-297-34": {
@@ -824,8 +824,8 @@
       ]
     ],
     "limit": [
-      "The disagreement concerns wall height. HeAtid distinguishes tree and courtyard. The tithing rule for a landing reached by a fixed ladder leaves the status of the rung itself open.",
-      "המחלוקת נוגעת לגובה הכתלים. ערוך השולחן העתיד מבחין בין האילן לחצר. דין המרפסת שעולים אליה בסולם קבוע אינו מכריע בדין השלב עצמו."
+      "Assume a fixed rung at canopy height without a separate platform. The rules for a roof or landing need not apply to the rung.",
+      "מדובר בשלב קבוע בגובה הנוף ללא משטח עצמאי. אין הכרח להחיל עליו דין גג או משטח."
     ]
   },
   "yd-331-117": {

@@ -31,18 +31,24 @@ SCAN = "https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-fi
 HB_PAGE = re.compile(r"https://beta\.hebrewbooks\.org/pagefeed/hebrewbooks_org_[0-9]+_[0-9]+\.pdf")
 
 
-BERLIN = re.compile(r"https://books\.google\.com/books\?id=IKr9QJmD__wC&pg=PA(69|70)")
+BOOK_PAGES = re.compile(r"https://books\.google\.com/books\?id=([A-Za-z0-9_-]+)&pg=(P[AP]\d+)")
+PRINTS = {"IKr9QJmD__wC": {"PA69", "PA70"}, "fKXKWdZdwisC": {"PA3"}, "EDZnAAAAcAAJ": {"PP149"}}
 
 
-def berlin_page_digest(url):
+def book_page(url):
+    match = BOOK_PAGES.fullmatch(url)
+    return match and match[2] in PRINTS.get(match[1], ())
+
+
+def book_page_digest(url):
     """The public-domain book page includes a temporary URL for its scanned image."""
-    number = BERLIN.fullmatch(url)[1]
+    book, number = BOOK_PAGES.fullmatch(url).groups()
     with urlopen(url, timeout=60) as source:
         text = unescape(source.read().decode("utf-8")).replace(r"\u0026", "&")
-    key = f'"pid":"PA{number}","src":"'
+    key = f'"pid":"{number}","src":"'
     image = text.partition(key)[2].partition('"')[0]
-    prefix = f"https://books.google.com/books/content?id=IKr9QJmD__wC&pg=PA{number}&img=1&"
-    require(image.startswith(prefix), f"Review the Berlin scan link on {url}")
+    prefix = f"https://books.google.com/books/content?id={book}&pg={number}&img=1&"
+    require(image.startswith(prefix), f"Review the book scan link on {url}")
     with urlopen(image, timeout=60) as source:
         return hashlib.sha256(source.read()).hexdigest()
 
@@ -58,7 +64,7 @@ def page_image_digest(page):
         return hashlib.sha256(images[0].read_bytes()).hexdigest()
 
 
-def check_scans(scans, online=False):
+def check_scans(scans, online=False, hebrewbooks_dir=None):
     """A file digest checks identity only. Read the indicated page to check the quote."""
     files = {}
     for scan in scans:
@@ -66,7 +72,7 @@ def check_scans(scans, online=False):
         require(set(scan) == {'en', 'he', 'quote', 'url', 'sha256'}
                 and re.search('[A-Za-z]', scan['en']) and re.search('[א-ת]', scan['he'])
                 and re.search('[א-ת]', scan['quote']) and re.fullmatch('[0-9a-f]{64}', scan['sha256'])
-                and (HB_PAGE.fullmatch(url) or BERLIN.fullmatch(url)
+                and (HB_PAGE.fullmatch(url) or book_page(url)
                      or url == "https://www.ybt.org/Sources_Misc/Shas/16-Baba_Metziah-SHAS-small.pdf#page=308"
                      or re.fullmatch(r'https://iiif\.nli\.org\.il/IIIFv21/FL[0-9]+/full/max/0/default\.jpg', url)
                      or re.fullmatch(r'https://upload\.wikimedia\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%-]+\.pdf#page=[1-9][0-9]*', url)),
@@ -75,8 +81,16 @@ def check_scans(scans, online=False):
         require(files.setdefault(path, scan['sha256']) == scan['sha256'], f"Digest mismatch at {url}")
     if online:
         for path, expected in files.items():
-            if BERLIN.fullmatch(path):
-                require(berlin_page_digest(path) == expected, f"Recheck scan at {path}")
+            if hebrewbooks_dir and HB_PAGE.fullmatch(path):
+                book, page = re.findall(r"[0-9]+", path)
+                cached = hebrewbooks_dir / f"{book}-{page}.pdf"
+                if cached.is_file():
+                    require(page_image_digest(cached.read_bytes()) == expected,
+                            f"Recheck cached scan at {cached}")
+                    print("Verified cached HebrewBooks page", cached.name)
+                    continue
+            if book_page(path):
+                require(book_page_digest(path) == expected, f"Recheck scan at {path}")
                 continue
             digest = hashlib.sha256()
             request = Request(path, headers={
@@ -189,11 +203,21 @@ def verify_focus(entries, online=False, scans=False, pool_pdf=None):
     return verify(entries, {}, online, "beyond-focus-sources.tsv", types)
 
 
+def load_answers(online=False, scans=False, hebrewbooks_dir=None):
+    answers = json.loads((HERE / "machloket/open.json").read_text())
+    check_scans([s for item in answers.values() for s in item["scans"]], scans, hebrewbooks_dir)
+    verify(answers, {}, online, "machloket/open.tsv", print_types={})
+    return answers
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--online", action="store_true")
     parser.add_argument("--rechecks-only", action="store_true",
                         help="only the three Machloket follow-ups (pdfimages for online scans)")
+    parser.add_argument("--answers-only", action="store_true", help="only the Machloket open-answer review")
+    parser.add_argument("--hebrewbooks-dir", type=Path,
+                        help="optional cached BOOK-PAGE.pdf files for the open-answer scan checks")
     parser.add_argument("--teacher-only", action="store_true", help="only the CM 334:4 review")
     parser.add_argument("--scans", action="store_true",
                         help="download and hash the additional print files (over 1.9 GB)")
@@ -203,6 +227,14 @@ if __name__ == "__main__":
 
     def load(name):
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
+
+    if args.answers_only or not (args.rechecks_only or args.teacher_only):
+        answers = load_answers(args.online, args.scans, args.hebrewbooks_dir)
+        print(len(answers), "Machloket cases,",
+              sum(len(x["sources"]) for x in answers.values()), "digital citations,",
+              sum(len(x["scans"]) for x in answers.values()), "print references")
+        if args.answers_only:
+            sys.exit(0)
 
     rechecks = load("rechecks")
     if args.teacher_only:

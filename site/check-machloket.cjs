@@ -27,10 +27,37 @@ function pair(value, where) {
   assert.match(value[1], /[א-ת]/, where)
 }
 
+const audits = load(['open'])
+assert.equal(Object.keys(audits).length, 20)
+let reviewed = 0, resolved = 0
 let positions = 0, states = 0, splits = 0
 for (const {id, review} of selected) {
   const {ask, facts, limit, rules, extra, nearest, split} = models[id]
-  assert.deepEqual({ask, facts, limit, rules}, authors[id], id)
+  const original = structuredClone(authors[id])
+  const audit = models[id].audit
+  const open = original.rules.flatMap(([,,r],j)=>Array.from(r,(c,i)=>c==='?'?j+'-'+i:null).filter(Boolean))
+  assert.equal(Boolean(audit),open.length>0,id)
+  if (audit) {
+    const {sources,scans,notes}=audit
+    assert.deepEqual({sources:sources.map(({ref,he,quote,url})=>({ref,he,quote,url})),scans,notes}, audits[id])
+    assert(sources.some(s=>s.category==='Responsa') && scans.length)
+    assert(sources.every(s=>s.ref!==extra?.ref&&!review.sources.some(v=>v.ref===s.ref)))
+    const cells=notes.flatMap(n=>n.cells.map(pair=>pair.join('-')))
+    assert.deepEqual(cells.sort(),open.sort(),id)
+    for(const note of notes){
+      pair([note.en,note.he],id)
+      assert(note.texts.every(i=>sources[i])&&note.pages.every(i=>scans[i]))
+      for(const [j,i] of note.cells){
+        const r=original.rules[j]
+        reviewed++
+        if(note.answer){
+          r[2]=r[2].slice(0,i)+note.answer+r[2].slice(i+1)
+          resolved++
+        }
+      }
+    }
+  }
+  assert.deepEqual({ask, facts, limit, rules}, original, id)
   assert.ok(facts.length >= 2 && facts.length <= 4, id)
   for (const value of [ask, limit, ...facts]) pair(value, id)
   if (extras[id]) {
@@ -68,6 +95,11 @@ for (const {id, review} of selected) {
 
   // Compare each row and the mask order against the downloadable Lean certificate.
   const answersInLean = {y:'.yes', n:'.no', '?':'.unknown'}
+  if (audit) {
+    const checks=audit.notes.flatMap(n=>n.cells.map(([j,i])=>
+      '(run '+i+')['+j+']? = some '+answersInLean[rules[j][2][i]]))
+    assert.ok(proof.includes('theorem reviewedAnswers :\n    '+checks.join(' ∧\n    ')+' := by decide'),id)
+  }
   const certified = []
   const rows = Array.from({length:size}, (_, mask) => {
     const flags = facts.map((_, bit) => Boolean(mask & (1 << bit)))
@@ -94,15 +126,25 @@ for (const {id, review} of selected) {
 }
 // Test the actual source distinctions independently of the aggregate totals.
 function row(id,i){return models[id].rules.map(r=>r[2][i]).join('')}
-assert.equal(row('eh-17-26',1),'y?n')
-assert.equal(row('eh-17-26',3),'?n?')
+assert.equal(row('eh-17-26',1),'yyn')
+assert.equal(row('eh-17-26',3),'?nn')
 assert.equal(row('cm-312-7',1),'n?y')
 assert.equal(row('cm-334-4',0),'yyyyny')
-assert.equal(row('cm-334-4',1),'n?nn??')
+assert.equal(row('cm-334-4',1),'n?nnn?')
 assert.ok(read('dist/machloket/cm-334-4.lean').includes(read('machloket/Teacher.lean.inc').trim()))
-assert.equal(row('cm-334-4',5),'???y??')
+assert.equal(row('cm-334-4',5),'??yy??')
 assert.deepEqual(Array.from(ids).filter(id=>!models[id].split),[])
+assert.equal(reviewed,56)
+assert.equal(resolved,21)
+assert.equal(row('oc-658-9',2),'ny')
+assert.equal(row('yd-87-3',7),'yyyyy')
+assert.equal(row('yd-87-3',5),'?yynn')
+assert.ok(read('dist/machloket/yd-87-3.lean').includes(read('machloket/Almonds.lean.inc').trim()))
+assert.equal(row('cm-333-4',0),'nn')
+assert.equal(row('cm-333-4',2),'nn')
+assert.equal(row('cm-312-7',3),'yyy')
 assert.equal(positions, 176)
+console.log('Review verified',reviewed,'answers,',resolved,'inferences,',reviewed-resolved,'still open')
 assert.equal(splits, 80)
 assert.equal(states, 328)
 console.log('Machloket verified', ids.length, 'models,', positions, 'positions,', states, 'states,', splits, 'opposing cases')

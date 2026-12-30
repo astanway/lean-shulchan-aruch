@@ -23,11 +23,13 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    await page.waitForSelector('#mk-query')
    await fits()
    assert.equal(await page.locator('.mk-grid a').count(),80)
-   await page.selectOption('#mk-mode','open')
+   await page.selectOption('#mk-mode','review')
    assert.equal(await page.locator('.mk-grid a').count(),20)
+   await page.selectOption('#mk-mode','open')
+   assert.equal(await page.locator('.mk-grid a').count(),16)
    assert.equal(await page.locator('.mk-grid a[href*="cm-334-4"]').count(),1)
    await page.selectOption('#mk-mode','complete')
-   assert.equal(await page.locator('.mk-grid a').count(),60)
+   assert.equal(await page.locator('.mk-grid a').count(),64)
    await page.selectOption('#mk-mode','')
    await page.fill('#mk-query','OC 12:1')
    await page.locator('.mk-grid a').first().click()
@@ -60,7 +62,7 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    await page.locator('.bx-study summary').nth(4).click()
    await page.waitForSelector('.bx-study details:nth-of-type(5) blockquote')
    await fits()
-   assert.equal(await page.locator('.mk-positions [data-answer="?"]').count(),3)
+   assert.equal(await page.locator('.mk-positions [data-answer="?"]').count(),2)
    await page.waitForSelector('#mk-answer-1 [data-answer="?"]')
    await page.click('[data-teacher="0"]')
    assert(page.url().endsWith('/0'))
@@ -70,6 +72,17 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    assert(page.url().endsWith('/1'))
    await page.waitForSelector('#mk-answer-1 [data-answer="?"]')
    await page.waitForSelector('#mk-answer-2 [data-answer=n]')
+   await page.click('[data-setting="5"]')
+   await page.waitForSelector('#mk-answer-2 [data-answer=y]')
+   await page.click('.mk-findings article:first-child summary')
+   await page.waitForSelector('.mk-findings .bx-excerpts blockquote')
+   await fits()
+   await go('machloket/review','#mk-query')
+   assert.equal(await page.locator('.mk-grid a').count(),20)
+   await page.fill('#mk-query','OC 658:9')
+   await page.locator('.mk-grid a').first().click()
+   await page.waitForSelector('.mk-findings [data-answer=n]')
+   assert(page.url().endsWith('/oc-658-9/2'))
    await go('read/oc/12/1','.reader-labs a[href*="machloket/"]')
    await page.click('.reader-labs a[href*="machloket/"]')
    await page.waitForSelector('.mk-evidence')
@@ -77,7 +90,7 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    if(width===390||width===1280){
     const stats=await page.evaluate(async()=>{
      const errors=[]
-     let rows=0
+     let rows=0,reviewed=0
      for(const [id,m] of Object.entries(library.machloket)){
       await machloket.open(['machloket',id],token)
       for(const el of document.querySelectorAll('.mk>details'))el.open=true
@@ -89,14 +102,25 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
        const i=Number(b.dataset.row)
        const values=Array.from(document.querySelectorAll('.mk-positions [data-answer]'),v=>v.dataset.answer)
        if(values.join('')!==m.rules.map(r=>r[2][i]).join(''))errors.push(id+' answers '+i)
+       const findings=document.querySelectorAll('.mk-findings article')
+       const expected=m.audit?.notes.filter(n=>n.cells.some(c=>c[1]===i))||[]
+       if(findings.length!==expected.length)errors.push(id+' findings '+i)
+       findings.forEach((el,j)=>{
+        const n=expected[j]
+        reviewed+=n.cells.filter(c=>c[1]===i).length
+        el.querySelector('details').open=true
+        if(el.querySelectorAll('a').length!==n.texts.length+n.pages.length||
+           el.querySelector('[data-answer]').dataset.answer!==(n.answer||'?'))errors.push(id+' evidence '+i)
+       })
+       if(findings.length&&document.documentElement.scrollWidth>innerWidth)errors.push(id+' expanded '+i)
        const apply=document.querySelector('#mk-apply')
        if(apply)apply.click()
        if(!route.endsWith('/'+m.nearest[i]))errors.push(id+' witness '+i)
       }
      }
-     return {errors,rows}
+     return {errors,rows,reviewed}
     })
-    assert.deepEqual(stats,{errors:[],rows:328})
+    assert.deepEqual(stats,{errors:[],rows:328,reviewed:56})
    }
    console.log(lang,width,'passed')
    await page.close()

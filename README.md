@@ -24,7 +24,7 @@ In [OC 12:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/oc-12
 
 These are the 80 of 90 *Beyond the Example* questions with differing views that had neither a paired Lean test nor a Discoveries study. The ten earlier experiments retain their own scope. Each new case includes mefarshim and teshuvos, with direct statements distinguished from reports and model inferences. A responsum can illuminate just one premise. Some questions ask about the reasoning behind a ruling.
 
-**All 80 models** have at least one combination with opposing answers. The [follow-up review](site/machloket/README.md#three-cases-revisited) adds 30 digital citations and 26 print references. In 20 models, at least one position still has an open answer for some combination of facts.
+**All 80 models** have at least one combination with opposing answers. The [follow-up review](site/machloket/README.md#three-cases-revisited) adds 30 digital citations and 26 print references. A [second review](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/review) examined all 56 open answers across 20 cases. It adds 92 digital citations and 43 print excerpts. **21 answers now follow conditionally and 35 remain open across 16 cases.** [See the case index](site/machloket/README.md#open-answers-revisited) or compare the heading and body of [Yam Shel Shlomo on almond milk](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-87-3/5).
 
 - [EH 17:26](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-17-26/1) compares readings of the three-day limit when a body remained frozen on land. Delayed examination after recovery from water remains a separate question.
 - [CM 312:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-312-7/1) contrasts the reported restriction with Ketzot’s express permission to sublet after prepayment.
@@ -33,6 +33,8 @@ These are the 80 of 90 *Beyond the Example* questions with differing views that 
 Lean checks the finite results and shortest changes under the encoded assumptions. The interpretations are AI-assisted research proposals awaiting scholarly review. These experiments are for study only. The imported edition, baseline rules and five outstanding requests for sources remain unchanged.
 
 ב[אורח חיים י״ב א׳](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/oc-12-1/0) נפסקו שני ראשים מסומנים מחוטים שונים. סמנו שגם השלישי נפסק ובדקו מדוע השיטות שמביא ערוך השולחן מניבות כעת תשובות שונות. המנוע מציג את השינוי המזערי, את לשון המקורות ואת גבולות ההסקה.
+
+[בעיון חוזר](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/review) נבדקו כל 56 התשובות שנותרו פתוחות ב־20 מקרים. התקבלו 21 מסקנות מותנות ונותרו 35 תשובות פתוחות ב־16 מקרים.
 
 ב־80 ניסויים חדשים נבדקו 176 עמדות ב־328 צירופי עובדות. בכל ניסוי נמצא לפחות צירוף אחד שבו התשובות מנוגדות, כולל זיהוי ביבשה בקור עז באבן העזר י״ז כ״ו ושכירות משנה לאחר תשלום מראש בחושן משפט שי״ב ז׳. בחושן משפט של״ד ד׳ רבנו יואל מחייב בשכר מלא וריב״א מצריך שומת פועל בטל במקרה הרגיל. לא התברר מה דעת החתם סופר כשידוע שהמלמד מעדיף בטלה. כל ניסוי כולל מפרשים ותשובות, לעיתים בדרך ההשוואה בלבד. Lean בודק את תוצאות ההנחות שבמודל. הפירושים הוכנו בסיוע בינה מלאכותית וטעונים ביקורת תורנית. ללימוד בלבד.
 

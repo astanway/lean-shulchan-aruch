@@ -22,7 +22,11 @@ Search by topic, seif or authority. Each checkbox states a fact. Clearing it mea
 
 חפשו לפי נושא, סעיף או פוסק. סמנו אילו פרטים מתקיימים ובדקו מהו השינוי הקטן ביותר המבדיל בין הקריאות. הקישור שומר את הבחירה במעבר בין השפות. בכל מקרה אפשר לקרוא את המקורות, לבחון את כל הצירופים ולהוריד את קובץ ההוכחה. היעדר הכרעה אינו תשובה שלילית.
 
-The [three-case follow-up](machloket/README.md#three-cases-revisited) adds sources, scanned witnesses and six positions to both the reveal and the engine. In [CM 334:4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/0), switch between the usual preference and a proven preference for rest, then compare the seven groups of texts and scans. The gallery filter “Includes open answers” lists cases where at least one position lacks a conclusion on some combination of facts. The gallery still counts the original 90 questions with differing views. The separate five requests for evidence remain open.
+The [three-case follow-up](machloket/README.md#three-cases-revisited) adds sources, scanned witnesses and six positions to both the reveal and the engine. In [CM 334:4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/0), switch between the usual preference and a proven preference for rest, then compare the seven groups of texts and scans. [Open answers revisited](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/review) lists all 20 reviewed cases and loads a reviewed setting. “Includes open answers” opens the 16 cases that still have gaps at a setting where at least one answer remains open. Each study links the selected facts to the relevant commentary, responsa and print excerpts.
+
+[עיון חוזר בתשובות פתוחות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/review) מציג את 20 המקרים שנבדקו. בחרו צירוף עובדות ועיינו בנימוק, במפרשים, בתשובות ובדפוסים. המסנן ״יש תשובות פתוחות״ מוביל ל־16 המקרים שבהם נותרו שאלות.
+
+The gallery still counts the original 90 questions with differing views. The separate five requests for evidence remain open.
 
 ### Discoveries · תגליות
 

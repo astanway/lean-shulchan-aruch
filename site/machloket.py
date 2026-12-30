@@ -1,4 +1,5 @@
 """Compile the optional bilingual Machloket cases and check every state in Lean."""
+import check_beyond_sources
 import hashlib
 import json
 from pathlib import Path
@@ -48,6 +49,53 @@ def analyze(key, case, review):
     return dict(case, nearest=nearest, split=bool(opposite))
 
 
+def review_answers(key, model, audit):
+    """Apply only documented inferences to the previously open cells."""
+    pending = {(j, i) for j, rule in enumerate(model["rules"]) for i, v in enumerate(rule[2]) if v == "?"}
+    if not pending and audit is None:
+        return model
+    if not pending or not audit or not audit["scans"]:
+        raise ValueError(f"Review coverage changed at {key}")
+    rules = [r.copy() for r in model["rules"]]
+    for field, group in [("texts", "sources"), ("pages", "scans")]:
+        indices = [i for n in audit["notes"] for i in n[field]]
+        if any(type(i) is not int for i in indices) or set(indices) != set(range(len(audit[group]))):
+            raise ValueError(f"Unlinked {group} at {key}")
+    for s in audit["sources"]:
+        if not (bilingual([s["ref"], s["he"]]) and re.search("[א-ת]", s["quote"])
+                and re.fullmatch(r"https://www\.sefaria\.org/[A-Za-z0-9_%.,()'-]+", s["url"])):
+            raise ValueError(f"Malformed citation at {key}")
+    for note in audit["notes"]:
+        answer = note.get("answer", "?")
+        if not (note["cells"] and note["texts"] and note["pages"] and answer in ANSWERS
+                and bilingual([note["en"], note["he"]])):
+            raise ValueError(f"Malformed answer review at {key}")
+        for j, i in note["cells"]:
+            if type(j) is not int or type(i) is not int or (j, i) not in pending:
+                raise ValueError(f"Duplicate or previously determined answer at {key} {j} {i}")
+            pending.remove((j, i))
+            table = rules[j][2]
+            rules[j][2] = table[:i] + answer + table[i+1:]
+    if pending:
+        raise ValueError(f"Unreviewed answers at {key} {pending}")
+    return dict(model, rules=rules, audit=audit)
+
+
+def review_lean(audit):
+    """Keep the source of each inference and its exact checks in the download."""
+    lines = ["", "-- Follow-up on previously open answers. Inferences for study only."]
+    checks = []
+    for note in audit["notes"]:
+        lines += ["-- " + note["en"], "-- " + note["he"]]
+        for field, group, label in [("texts", "sources", "ref"), ("pages", "scans", "en")]:
+            lines += ["-- " + audit[group][i][label] for i in note[field]]
+        answer = ANSWERS[note.get("answer", "?")]
+        for j, i in note["cells"]:
+            checks.append(f"(run {i})[{j}]? = some {answer}")
+    lines += ["theorem reviewedAnswers :", "    " + " ∧\n    ".join(checks) + " := by decide"]
+    return lines
+
+
 def formula(table, first=0):
     """Compile the author table to a decision tree, eliminating invariant branches."""
     if len(set(table)) == 1:
@@ -74,13 +122,16 @@ def lean_case(key, case, review):
         calls.append(f"position{i} {args}")
     rows = ["[" + ", ".join(ANSWERS[a] for a in row) + "]"
             for row in zip(*(r[2] for r in case["rules"]))]
-    lines += ["", "def run (mask : Nat) : List Answer :=", "  [" + ",\n   ".join(calls) + "]",
-              "", f"theorem checked : certificate {width} run", "    [" + ",\n     ".join(rows) + "]",
+    lines += ["", "def run (mask : Nat) : List Answer :=", "  [" + ",\n   ".join(calls) + "]"]
+    if "audit" in case:
+        lines += review_lean(case["audit"])
+    lines += ["", f"theorem checked : certificate {width} run", "    [" + ",\n     ".join(rows) + "]",
               f"    {str(case['split']).lower()} {case['nearest']} = true := by decide",
               "", f"end {ns}", ""]
-    if key == "cm-334-4":
-        # Keep the hypothetical answers outside the attributed position table.
-        lines.append((MODELS / "Teacher.lean.inc").read_text())
+    # Alternative readings stay outside the attributed position table.
+    supplement = {"cm-334-4": "Teacher", "yd-87-3": "Almonds"}.get(key)
+    if supplement:
+        lines.append((MODELS / (supplement + ".lean.inc")).read_text())
     return "\n".join(lines)
 
 
@@ -107,13 +158,17 @@ def export(survey, traces, out):
         s.get("category") == "Responsa" for s in r["sources"])}
     if selected.keys() != models.keys() or extras.keys() != missing:
         raise ValueError(f"Check models {selected.keys() ^ models.keys()} or responsa {missing ^ extras.keys()}")
+    audits = check_beyond_sources.load_answers()
+    if audits.keys() - models.keys():
+        raise ValueError("Orphaned open-answer review")
     pins = read("evidence")
     core = (MODELS / "Engine.lean").read_text()
     payload, proofs = {}, {}
     for key, review in selected.items():
-        case = analyze(key, models[key], review)
+        model = review_answers(key, models[key], audits.get(key))
+        case = analyze(key, model, review)
         extra = extras.get(key)
-        if pins.get(key) != evidence_hash(models[key], review, extra):
+        if pins.get(key) != evidence_hash(model, review, extra):
             raise ValueError(f"Recheck model and ordered attributions for {key}")
         if extra:
             if not (bilingual([extra["ref"], extra["he"]]) and bilingual(extra["note"]) and 3 <= len(extra["quote"].split()) <= 12

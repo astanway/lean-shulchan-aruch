@@ -42,6 +42,50 @@ The second CM 334:4 review added 13 digital citations and 11 print references. T
 
 Run `python3 site/check_beyond_sources.py --rechecks-only --online --scans` to retrieve these digital texts and printed witnesses. The optional scan check requires Poppler’s `pdfimages`. For HebrewBooks single-page PDFs the digest covers the embedded scan image because the service regenerates PDF metadata. For Maharam’s Berlin volume the digest covers the scan image linked by the Google Books page. Other digests cover the whole file. A digest verifies identity. Reading and attributing the passage requires visual review.
 
+## Open answers revisited
+
+[English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/review) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/review) · [Review notes and scans](open.json) · [Digital source ledger](open.tsv)
+
+An answer is one position at one combination of facts. We followed up all 56 previously open answers in 20 cases. The 21 new answers are conditional inferences. A further 35 answers remain open in 16 cases. A question can still have opposing answers on one combination and incomplete evidence on another.
+
+| Case | Reviewed | Inferred | Still open | Scope of the reading |
+| --- | ---: | ---: | ---: | --- |
+| [OC 587:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/oc-587-2/2) | 2 | 1 | 1 | Bach’s direction of sound supports the follower who never gets ahead. Mishnah Berurah’s precaution during an uncertain exit remains open. |
+| [OC 607:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/oc-607-2/3) | 1 | 1 | 0 | Torah Temimah’s objection to the formula argument extends to another fixed list by analogy. |
+| [OC 658:9](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/oc-658-9/2) | 1 | 1 | 0 | Rashba discusses co-owners buying for the mitzvah. The model applies that reasoning to two families. |
+| [YD 84:12](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-84-12/2) | 4 | 3 | 1 | The detached-fragment distinction changes the honey cases. The broad opinion on water still needs evidence. |
+| [YD 87:3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-87-3/5) | 8 | 4 | 4 | The Fürth heading and body differ. R. Nissim’s conjunctive reading yields four poultry answers. |
+| [YD 94:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-94-1/2) | 1 | 0 | 1 | A riveted joint tests transmission of flavor. The whole-spoon view lacks a specific statement on this dip. |
+| [YD 201:71](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-201-71/3) | 4 | 1 | 3 | For Mishneh LaMelekh’s light impurity, both ways of treating the majority lead to the same outcome. |
+| [YD 297:26](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-297-26/0) | 1 | 1 | 0 | On the assumption of apparent mixture, the two single rows fail the field test. |
+| [YD 331:89](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-331-89/3) | 4 | 1 | 3 | Under Sirilio a rung within high walls supplies no exemption. Other ladder combinations remain open. |
+| [EH 2:11](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-2-11/2) | 1 | 0 | 1 | Beit Meir discusses divorce without deciding the effect of childbearing age. |
+| [EH 17:26](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-17-26/1) | 3 | 2 | 1 | The timing hypothesis on land and the reported water-only objection give two conditional answers. |
+| [EH 22:8](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-22-8/1) | 1 | 0 | 1 | The usual visit leaves deterrence at an undisclosed address unanswered for Tosafot. |
+| [EH 64:3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-64-3/3) | 1 | 0 | 1 | A finished meal and one prepared but still to be served are distinct scenarios. |
+| [EH 119:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3) | 1 | 0 | 1 | The sources distinguish living nearby from occasional entry. Prior suspicion remains a separate issue. |
+| [CM 67:20](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-67-20/2) | 4 | 0 | 4 | Place, delivery and speaking are different requirements. The letter alone remains untested for both earlier views. |
+| [CM 209:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-209-2/0) | 1 | 0 | 1 | Be’er Yitzchak expressly discusses the completed sale. Advance approval remains open. |
+| [CM 312:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-312-7/3) | 3 | 2 | 1 | A binding substitution clause supports permission even after prepayment. Maharam’s silence case remains open. |
+| [CM 321:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-321-1/0) | 1 | 0 | 1 | The necessity of a spring can justify including it. An alternative water source need not imply exclusion. |
+| [CM 333:4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-333-4/0) | 2 | 2 | 0 | Two ceilings exclude a four-dinar award for a uniform quarter without fixing the amount payable. |
+| [CM 334:4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/5) | 12 | 2 | 10 | The continuing lesson and the warning clause give separate inferences for Rema and Riva. Chatam Sofer’s preference question remains open. |
+| **Total** | **56** | **21** | **35** | |
+
+### Reading the witnesses
+
+In [Yam Shel Shlomo, Chullin 8:52, Fürth, 73a](https://books.google.com/books?id=EDZnAAAAcAAJ&pg=PP149), the heading uses בתוכן או בצידן and the body uses בתוכן ובצידן. [Lean](Almonds.lean.inc) checks that the inclusive and conjunctive readings differ precisely when just one location is used. The heading’s authorship and the intended scope of Taz’s abbreviated report stay open.
+
+In CM 333:4, the printed Shakh gives six dinars in the cited passage. The digital Tosefta and Yerushalmi give five and three respectively. [Penei Moshe](https://www.sefaria.org/Penei_Moshe_on_Jerusalem_Talmud_Bava_Metzia.6.1.3.7) explicitly corrects the figure to six. The model uses the agreed price of the work and the amount left after completion costs as upper bounds. It leaves the textual variants visible.
+
+The 92 digital citations include 33 responsa citations. The 43 printed excerpts point to 31 distinct page links. Some pages are later printings or reproduce a quoted position. Only the passages listed with page references were inspected in facsimile. For Teshuvot LaShoel §9, 16b, we inspected the archived HebrewBooks scan and checked its embedded image digest. HebrewBooks rate-limited a fresh request.
+
+### Reproducing the review
+
+The authored tables retain the original question marks. In each note, `cells` lists zero-based pairs of position index and fact mask. `texts` and `pages` index that case’s sources and scans. The compiler applies an optional `answer` only to these cells, rejects overlap or omissions, and preserves uncertainty otherwise. The evidence hashes include the review. The standalone `reviewedAnswers` theorems check every studied entry. The Node test independently compares all outputs against the previous tables and notes.
+
+Run `python3 site/check_beyond_sources.py --answers-only --online --scans` for the additional texts and scans. Add `--hebrewbooks-dir PATH` to reuse a local `474-38.pdf` if needed. Google Books links pin the returned image. Multiple excerpts can share a digest. The checks verify file identity and text matches. The attribution and the inference still require human judgment.
+
 ## Verification
 
 Run from the repository root with the pinned Lean toolchain and the usual site build inputs.
