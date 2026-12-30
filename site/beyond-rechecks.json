@@ -168,8 +168,8 @@
   },
   "cm-334-4": {
     "cat": "D",
-    "en": "The Wilhermsdorf printing puts the rule and exception on the same page. Rema §335:1 qualifies the usual preference in §334:4. Sema explains the normal teaching routine. Radbaz discusses losing that routine after cancellation. Neither he nor Chatam Sofer expressly rejects the individual exception. Tashbetz and Arukh HaShulchan distinguish a teacher who continues the same lesson with the other pupils. The responsum attributed to Ramban also concerns a group and an express payment term.",
-    "he": "בדפוס וילהרמסדורף מופיעים הכלל והחריג באותו עמוד. הרמ״א בשל״ה א מסייג את ההעדפה הרגילה שבשל״ד ד. הסמ״ע מסביר את הרגל ההוראה, והרדב״ז דן באובדן ההרגל לאחר חזרה מהשכירות. לא הוא ולא החתם סופר דוחים במפורש את החריג האישי. התשב״ץ וערוך השולחן מבחינים במלמד שממשיך באותו שיעור עם שאר התלמידים. גם בתשובה המיוחסת לרמב״ן מדובר בקבוצה ובתנאי תשלום מפורש.",
+    "en": "Two different questions emerge. R. Yoel and Riva give different ways to value lost teaching time in the ordinary case. What if this teacher actually prefers rest? Rema answers that question. The Chatam Sofer passages examined here leave it open.",
+    "he": "יש כאן שתי שאלות. רבנו יואל וריב״א מציעים דרכים שונות לשום את השכר במקרה הרגיל. ומה אם ידוע שהמלמד הזה מעדיף בטלה? הרמ״א עונה על כך. בקטעי החתם סופר שנבדקו כאן השאלה נשארת פתוחה.",
     "sources": [
       {
         "ref": "Shulchan Arukh, Choshen Mishpat 335:1",
@@ -206,6 +206,84 @@
         "he": "ערוך השולחן חו״מ של״ה:ה",
         "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Choshen_Mishpat.335.5",
         "quote": "אמנם גם בזה כשיש לו עוד תלמידים הרי אינו הולך בטל"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 176:2",
+        "he": "שו״ת חתם סופר, חושן משפט קע״ו:ב׳",
+        "quote": "כי הנכבד ר' מיכאל מהדר מאוד על מצוה זו",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.176.2"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 176:5",
+        "he": "שו״ת חתם סופר, חושן משפט קע״ו:ה׳",
+        "quote": "אך בזה\"ז אין גובי' כמבואר שם",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.176.5"
+      },
+      {
+        "ref": "Shulchan Arukh, Choshen Mishpat 333:1",
+        "he": "שולחן ערוך, חושן משפט של״ג א׳",
+        "quote": "כמה היה רוצה לפחות משכרו ולישב בטל",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.333.1"
+      },
+      {
+        "ref": "Shulchan Arukh, Choshen Mishpat 382:1",
+        "he": "שולחן ערוך, חושן משפט שפ״ב א׳",
+        "quote": "ויש מי שהורה שהוא נותן קנס קצוב",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.382.1"
+      },
+      {
+        "ref": "Teshuvot Maharam, Lemberg Edition 470:1",
+        "he": "תשובות מהר״ם דפוס לבוב תע:א",
+        "quote": "שהיה יכול אביו להודיע למלמד שכן דרכו יתן לו כפועל בטל",
+        "url": "https://www.sefaria.org/Teshuvot_Maharam%2C_Lemberg_Edition.470.1"
+      },
+      {
+        "ref": "Teshuvot Maharam, Berlin Edition, Part I 521:1",
+        "he": "תשובות מהר״ם דפוס ברלין א תקכ״א:א",
+        "quote": "אמנם מצאתי בתשו' ריב\"א שפסק",
+        "url": "https://www.sefaria.org/Teshuvot_Maharam%2C_Berlin_Edition%2C_Part_I.521.1"
+      },
+      {
+        "ref": "Teshuvot Maharam, Cremona Edition 191:1",
+        "he": "תשובות מהר״ם דפוס קרימונה קצא:א",
+        "quote": "דנותן לו שכרו משלם",
+        "url": "https://www.sefaria.org/Teshuvot_Maharam%2C_Cremona_Edition.191.1"
+      },
+      {
+        "ref": "Rosh on Bava Metzia 6:3:1",
+        "he": "רא״ש בבא מציעא ו:ג",
+        "quote": "ויהיב ליה שכרו משלם ולא כפועל בטל",
+        "url": "https://www.sefaria.org/Rosh_on_Bava_Metzia.6.3.1"
+      },
+      {
+        "ref": "Pilpula Charifta on Bava Metzia 6:11",
+        "he": "פלפולא חריפתא בבא מציעא ו:יא",
+        "quote": "דאינו דומה ללומד עם תלמיד שצריך עמל ויגיעה רבה",
+        "url": "https://www.sefaria.org/Pilpula_Charifta_on_Bava_Metzia.6.11"
+      },
+      {
+        "ref": "Chidushei Chatam Sofer on Bava Metzia 77b:3",
+        "he": "חידושי חתם סופר בבא מציעא עז ע״ב, ג",
+        "quote": "לא שייך שפיר הדמיון לאוכלסי דמחוזא",
+        "url": "https://www.sefaria.org/Chidushei_Chatam_Sofer_on_Bava_Metzia.77b.3"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 161:6",
+        "he": "שו״ת חתם סופר חו״מ קסא:ו",
+        "quote": "ועוד כ' שם הר\"ן ד\"ה ולענין הלכה וכו' דנוטלי' שכר בטלה",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.161.6"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 161:8",
+        "he": "שו״ת חתם סופר חו״מ קסא:ח",
+        "quote": "גם המלמד אינו מוצא מקום להשכיר עצמו",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.161.8"
+      },
+      {
+        "ref": "Ran on Nedarim 37a:5",
+        "he": "ר״ן נדרים לז ע״א, ה",
+        "quote": "שכר לימוד אבל אגר בטלה שרי",
+        "url": "https://www.sefaria.org/Ran_on_Nedarim.37a.5"
       }
     ],
     "views": [
@@ -222,6 +300,20 @@
         "en": "Arukh HaShulchan applies the reduced rate when the teacher prefers rest and rests. With the same lesson continuing for other pupils, the teacher is still working.",
         "he": "ערוך השולחן מפחית בשכר כשהמלמד מעדיף בטלה ובטל בפועל. כשאותו שיעור נמשך עם תלמידים אחרים המלמד עדיין עובד.",
         "quote": "אמנם גם בזה כשיש לו עוד תלמידים הרי אינו הולך בטל"
+      },
+      {
+        "source": 10,
+        "kind": "reported",
+        "en": "Riva, quoted in Maharam, uses an idle-worker assessment once teaching has begun and the father could have warned the teacher. The report does not single out a teacher who prefers rest.",
+        "he": "בתשובת ריב״א המובאת במהר״ם שמים כפועל בטל כשהלימוד כבר התחיל והאב יכול היה להזהיר. אין דיון נפרד במלמד המעדיף בטלה.",
+        "quote": "שהיה יכול אביו להודיע למלמד שכן דרכו יתן לו כפועל בטל"
+      },
+      {
+        "source": 13,
+        "kind": "reported",
+        "en": "R. Yoel, as reported by Rosh, awards full pay when illness recurs and the teacher is unfamiliar with the pupil. He invokes the harm of idleness.",
+        "he": "רבנו יואל המובא ברא״ש מחייב שכר מלא כשהמחלה רגילה והמלמד אינו מכיר את התלמיד. טעמו הוא הנזק שבבטלה.",
+        "quote": "ויהיב ליה שכרו משלם ולא כפועל בטל"
       }
     ],
     "scans": [
@@ -266,8 +358,207 @@
         "quote": "דנותן לו שכרו משלם דיותר נח",
         "url": "https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg",
         "sha256": "63830976315f8cdec40fc1704fc756db3c3de12fe250355d0ac74a530930c3eb"
+      },
+      {
+        "en": "Vienna 5622 · Chatam Sofer CM §176, 66a, upper right",
+        "he": "וינה תרכ״ב · חתם סופר חו״מ קע״ו, סו ע״א, מימין למעלה",
+        "quote": "כי הנכבד ר׳ מיכאל מהדר מאוד על מצוה זו",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg",
+        "sha256": "63830976315f8cdec40fc1704fc756db3c3de12fe250355d0ac74a530930c3eb"
+      },
+      {
+        "en": "Vienna 5622 · Chatam Sofer CM §176, 66a, lower right",
+        "he": "וינה תרכ״ב · חתם סופר חו״מ קע״ו, סו ע״א, מימין למטה",
+        "quote": "אך בזה״ז אין גובי׳ כמבואר שם",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg",
+        "sha256": "63830976315f8cdec40fc1704fc756db3c3de12fe250355d0ac74a530930c3eb"
+      },
+      {
+        "en": "Jerusalem 5720 · CM III, 333:1, 22b, center · PDF 424",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, של״ג א, כב ע״ב, מרכז · עמוד 424 בקובץ",
+        "quote": "כמה היה רוצה לפחות משכרו ולישב בטל",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=424",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd"
+      },
+      {
+        "en": "Jerusalem 5720 · CM III, 382:1, 58b, center · PDF 496",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, שפ״ב א, נח ע״ב, מרכז · עמוד 496 בקובץ",
+        "quote": "ויש מי שהורה שהוא נותן קנס קצוב",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=496",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd"
+      },
+      {
+        "en": "Jerusalem 5720 · CM III, 382:1, 59a, upper center · PDF 497",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, שפ״ב א, נט ע״א, למעלה במרכז · עמוד 497 בקובץ",
+        "quote": "ובזמן הזה אין מגבין אותו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=497",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd"
+      },
+      {
+        "en": "Jerusalem 5720 · CM III, Taz 334:4, 27a, left margin · PDF 433",
+        "he": "ירושלים תש״ך · חו״מ חלק ג, ט״ז של״ד ד, כז ע״א, משמאל · עמוד 433 בקובץ",
+        "quote": "ואם לאו נותן לו שכרו כפועל בטל",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=433",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd"
+      },
+      {
+        "url": "https://books.google.com/books?id=IKr9QJmD__wC&pg=PA69",
+        "sha256": "40138481b68885701975df139e995b016e2d161c9564e29ef50c810a38596230",
+        "en": "Maharam · Berlin 1891, I §521, p. 69, bottom · R. Yechiel",
+        "he": "מהר״ם · ברלין תרנ״א א תקכא, עמ׳ 69 למטה · ר׳ יחיאל",
+        "quote": "והשיב דודאי חייב לתת לו כל השכירות"
+      },
+      {
+        "url": "https://books.google.com/books?id=IKr9QJmD__wC&pg=PA70",
+        "sha256": "3a609998ff3e12df8fd1cfdb59e7f2a5aa885aa5d16f26c17020373e82e846fe",
+        "en": "Maharam · Berlin 1891, I §521, p. 70, middle · Riva",
+        "he": "מהר״ם · ברלין תרנ״א א תקכא, עמ׳ 70 באמצע · ריב״א",
+        "quote": "יתן לו כפועל בטל אפי׳ לא שכרו לשנה"
+      },
+      {
+        "url": "https://www.ybt.org/Sources_Misc/Shas/16-Baba_Metziah-SHAS-small.pdf#page=308",
+        "sha256": "b6297e0704bd4d44bd9bd62f6c433ce2d555b6c13414c6c1ba52c445fc3bd517",
+        "en": "Rosh · Bava Metzia 6:3, Nehardea edition, p. 55, lower left · PDF 308",
+        "he": "רא״ש בבא מציעא ו ג · דפוס נהרדעא עמ׳ נה, משמאל למטה · עמוד 308 בקובץ",
+        "quote": "שהבטלה גורם להם שכחה וכובד איברים"
+      },
+      {
+        "url": "https://www.ybt.org/Sources_Misc/Shas/16-Baba_Metziah-SHAS-small.pdf#page=308",
+        "sha256": "b6297e0704bd4d44bd9bd62f6c433ce2d555b6c13414c6c1ba52c445fc3bd517",
+        "en": "Hagahot Ashri · alongside Rosh 6:3, lower gloss · PDF 308",
+        "he": "הגהות אשרי · לצד הרא״ש ו ג, הגהה למטה · עמוד 308 בקובץ",
+        "quote": "והלא אפשר לו ללמוד בעצמו או ללמוד אחרים בחנם"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595893/full/max/0/default.jpg",
+        "sha256": "bb42ed3221f0509f4bb8df162cf8b801f0dfd4426bd87b59811b66503fdd8780",
+        "en": "Vienna 5622 · Chatam Sofer CM §161, 61b, right",
+        "he": "וינה תרכ״ב · חתם סופר חו״מ קסא, סא ע״ב, מימין",
+        "quote": "גם המלמד אינו מוצא מקום להשכיר עצמו"
       }
     ],
-    "evidenceSha256": "3790877d566a90864787308f087fbae314b4da1ed35484a601d4787cd88c6863"
+    "evidenceSha256": "00e62d4cd2ccd55a885d58521b3ceb131a0df1b48be4a99f1d2b1936ded577ad",
+    "sections": [
+      {
+        "title": {
+          "en": "What did Chatam Sofer know about the mohel?",
+          "he": "מה ידע החתם סופר על המוהל?"
+        },
+        "en": "A shochet sent a man on a needless journey by inviting him to perform a circumcision. He knew the man especially valued this mitzvah. In CM 176 Chatam Sofer compares that eagerness to a teacher’s usual preference for learning. The story gives no example of the opposite preference.",
+        "he": "שוחט שלח אדם לדרך לשווא כשהזמין אותו למול. הוא ידע שאותו אדם מהדר במיוחד במצווה זו. בחו״מ קעו החתם סופר משווה את רצונו של המוהל להעדפת הלימוד הרגילה של מלמד. אין במעשה דוגמה להעדפה הפוכה.",
+        "texts": [
+          6
+        ],
+        "pages": [
+          6,
+          5
+        ]
+      },
+      {
+        "title": {
+          "en": "What are the judges valuing?",
+          "he": "מה הדיינים שמים?"
+        },
+        "en": "CM 333 asks how much pay a worker would give up for rest. Later in §176 the fixed sum or judicial estimate concerns a lost mitzvah under CM 382. The closing paragraph limits collection. Neither point determines the wage of a teacher who enjoys the break.",
+        "he": "בחו״מ שלג בודקים על כמה שכר יוותר פועל תמורת המנוחה. בהמשך סימן קעו הסכום הקצוב או אומדן הדיינים נוגעים להפסד מצווה בחו״מ שפב. הסיום מסייג את הגבייה. אין מכאן הכרעה בשכר מלמד הנהנה מן הבטלה.",
+        "texts": [
+          8,
+          9,
+          7
+        ],
+        "pages": [
+          8,
+          9,
+          10,
+          7
+        ]
+      },
+      {
+        "title": {
+          "en": "Can the teacher study alone?",
+          "he": "האם המלמד יכול ללמוד לבדו?"
+        },
+        "en": "Hagahot Ashri asks why private study or teaching without charge cannot prevent the harm of idleness. Pilpula Charifta replies that private study takes different effort. In his Bava Metzia commentary Chatam Sofer first raises a difficulty, then questions the comparison to the laborers of Mehoza because the teacher is paid for other work forgone. This is a challenge to the reasoning. He gives no new rate for the exceptional teacher.",
+        "he": "הגהות אשרי שואל מדוע לימוד עצמי או הוראה בחינם אינם מונעים את נזקי הבטלה. פלפולא חריפתא משיב שהמאמץ בלימוד עצמי שונה. בחידושיו לבבא מציעא החתם סופר מקשה תחילה ואחר כך מערער על ההשוואה לאוכלוסי מחוזא, משום שהתשלום הוא על מלאכה אחרת שהמלמד ויתר עליה. זו קושיה על הטעם. אין שם שיעור שכר חדש למלמד החריג.",
+        "texts": [
+          14,
+          15
+        ],
+        "pages": [
+          15
+        ]
+      },
+      {
+        "title": {
+          "en": "Two uses of the word battalah",
+          "he": "שני מובנים של בטלה"
+        },
+        "en": "In CM 161, a government ban interrupts an annual teaching contract. Chatam Sofer cites Ran on compensation for other work forgone and considers how hard it is to find another post midyear. That explains a basis for paying a teacher. The idle-worker assessment in CM 333 instead asks how much the worker saves in effort. These calculations answer different questions.",
+        "he": "בחו״מ קסא גזרת השלטון קוטעת שכירות שנתית. החתם סופר מביא את הר״ן על שכר בטלה בגין ויתור על מלאכה אחרת ודן בקושי למצוא משרה באמצע השנה. זהו יסוד לתשלום למלמד. בשומת פועל בטל בחו״מ שלג בוחנים כמה טורח נחסך מן הפועל. אלו שאלות שונות.",
+        "texts": [
+          16,
+          18,
+          17
+        ],
+        "pages": [
+          16
+        ]
+      },
+      {
+        "title": {
+          "en": "Two answers in the printed Maharam",
+          "he": "שתי תשובות בדפוס מהר״ם"
+        },
+        "en": "The Berlin printing opens with R. Yechiel’s full-pay answer on p. 69. On p. 70 it introduces a separate answer by Riva. Compare the parallel Lemberg text. We apply its warning clause to predictable recurring illness after lessons began. Rosh reports R. Yoel’s full-pay rule for that risk. The Cremona text also reports full pay. An idle-worker assessment need not imply a fixed discount.",
+        "he": "בדפוס ברלין מופיעה תחילה תשובת ר׳ יחיאל לשלם את כל השכר בעמ׳ 69. בעמ׳ 70 מובאת בנפרד תשובת ריב״א. השוו לנוסח המקביל בדפוס לבוב. אנו מחילים את דין האפשרות להודיע על מחלה חוזרת צפויה לאחר תחילת הלימוד. הרא״ש מביא את חיוב השכר המלא של רבנו יואל בסיכון כזה. גם בדפוס קרימונה מובא חיוב מלא. בשומת פועל בטל אין הפחתה קצובה.",
+        "texts": [
+          11,
+          10,
+          13,
+          12
+        ],
+        "pages": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "title": {
+          "en": "Whose preference counts?",
+          "he": "בהעדפה של מי מתחשבים?"
+        },
+        "en": "The Wilhermsdorf printing puts the Rema’s presumption and individual exception on one page. Taz quotes Rashba on the rate. Sema explains the usual routine, and Radbaz discusses losing teaching practice after cancellation. Neither supplies a contrary ruling about a proven preference for rest.",
+        "he": "בדפוס וילהרמסדורף מופיעים באותו עמוד הכלל של הרמ״א והחריג האישי. הט״ז מצטט את הרשב״א על שיעור השכר. הסמ״ע מסביר את הרגל ההוראה, והרדב״ז דן באובדן ההרגל בעקבות ביטול. אין בדבריהם הכרעה מנוגדת במקרה של העדפה מוכחת לבטלה.",
+        "texts": [
+          0,
+          1,
+          2
+        ],
+        "pages": [
+          0,
+          1,
+          2,
+          3,
+          11
+        ]
+      },
+      {
+        "title": {
+          "en": "Did the class continue?",
+          "he": "האם השיעור נמשך?"
+        },
+        "en": "Tashbetz compares teaching nine pupils with teaching ten. Arukh HaShulchan distinguishes actual rest or easier study from an unchanged lesson with the others. The responsum attributed to Ramban also involves a group and an express payment clause.",
+        "he": "התשב״ץ משווה בין הוראת תשעה תלמידים להוראת עשרה. ערוך השולחן מבחין בין בטלה בפועל או לימוד קל יותר לבין שיעור שנמשך כרגיל עם האחרים. גם בתשובה המיוחסת לרמב״ן מדובר בקבוצה ובתנאי תשלום מפורש.",
+        "texts": [
+          4,
+          5,
+          3
+        ],
+        "pages": [
+          4
+        ]
+      }
+    ]
   }
 }

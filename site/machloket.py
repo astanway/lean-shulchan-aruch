@@ -78,6 +78,9 @@ def lean_case(key, case, review):
               "", f"theorem checked : certificate {width} run", "    [" + ",\n     ".join(rows) + "]",
               f"    {str(case['split']).lower()} {case['nearest']} = true := by decide",
               "", f"end {ns}", ""]
+    if key == "cm-334-4":
+        # Keep the hypothetical answers outside the attributed position table.
+        lines.append((MODELS / "Teacher.lean.inc").read_text())
     return "\n".join(lines)
 
 

@@ -8,7 +8,7 @@ The edition and its import remain independent of every hypothesis below. Keep th
 
 ### 1. Machloket Engine · מנוע המחלוקות
 
-[Open the playground](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket) or inspect [the models](site/machloket). Each of the 80 remaining questions has a bilingual proposition, facts, cited positions, scope limits and a downloadable Lean check. The engine finds a smallest change from every one of 328 settings. After the [three-case review](site/machloket/README.md#three-cases-revisited), 79 models contain opposing answers. In CM 334:4, look for a source that explicitly addresses a teacher’s proven preference for rest within Chatam Sofer’s reasoning.
+[Open the playground](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket) or inspect [the models](site/machloket). Each of the 80 remaining questions has a bilingual proposition, facts, cited positions, scope limits and a downloadable Lean check. The engine finds a smallest change from every one of 328 settings. All 80 models now contain opposing answers under at least one set of assumptions. In [CM 334:4](site/machloket/README.md#the-teachers-pay-in-cm-3344), Riva and R. Yoel differ over the ordinary measure of pay. Two research tasks remain for this case. Locate a standalone print witness for Chatam Sofer’s Bava Metzia commentary and seek an explicit ruling from him on a teacher known to prefer rest.
 
 ### 2. Compare principles across books · עקרונות משותפים
 

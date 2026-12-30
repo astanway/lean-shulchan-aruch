@@ -582,8 +582,8 @@
   },
   "cm-334-4": {
     "ask": [
-      "Does the parent who knew of the recurring illness owe full pay for the absent pupil?",
-      "האם הורה שידע על המחלה החוזרת חייב בשכר מלא בעד התלמיד שנעדר?"
+      "Must the parent pay the full teaching rate without an idle-worker assessment for the sick pupil’s absence?",
+      "האם על ההורה לשלם שכר לימוד מלא ללא שומת פועל בטל על היעדרות התלמיד החולה?"
     ],
     "facts": [
       [
@@ -606,8 +606,8 @@
         "ynnn??nn"
       ],
       [
-        "Chatam Sofer",
-        "חתם סופר",
+        "Chatam Sofer · CM 176",
+        "חתם סופר · חו״מ קעו",
         "y?nn??nn"
       ],
       [
@@ -619,11 +619,21 @@
         "Arukh HaShulchan",
         "ערוך השולחן",
         "ynnnyynn"
+      ],
+      [
+        "Riva via Maharam",
+        "ריב״א במהר״ם",
+        "n?nn??nn"
+      ],
+      [
+        "R. Yoel via Rosh",
+        "רבנו יואל ברא״ש",
+        "y?nn??nn"
       ]
     ],
     "limit": [
-      "Assume no special payment clause. Shared knowledge follows §334:4. Otherwise distinguish the usual preference for teaching from a proven preference for rest. A negative answer may mean reduced pay or that the teacher bears the loss.",
-      "אין תנאי תשלום מיוחד. בידיעה משותפת הולכים לפי של״ד ד. אחרת מבחינים בין ההעדפה הרגילה ללמד להעדפה מוכחת לבטלה. תשובה שלילית עשויה לציין שכר מופחת או שההפסד על המלמד."
+      "Teaching has begun. The parent knew about the recurring illness and could have warned the teacher. No special contract term applies. Shared knowledge follows CM 334:4. A “No” may mean assessing the value of rest or leaving the loss with the teacher.",
+      "הלימוד כבר התחיל. ההורה ידע על המחלה החוזרת ויכול היה להודיע למלמד. אין תנאי מיוחד. בידיעה משותפת הולכים לפי חו״מ של״ד ד. ״לא״ עשוי לציין שומת פועל בטל או הפסד למלמד."
     ]
   },
   "cm-360-5": {

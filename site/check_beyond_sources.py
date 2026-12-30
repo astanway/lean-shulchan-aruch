@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 from pathlib import Path
+from html import unescape
 import re
 import sys
 import time
@@ -30,6 +31,22 @@ SCAN = "https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-fi
 HB_PAGE = re.compile(r"https://beta\.hebrewbooks\.org/pagefeed/hebrewbooks_org_[0-9]+_[0-9]+\.pdf")
 
 
+BERLIN = re.compile(r"https://books\.google\.com/books\?id=IKr9QJmD__wC&pg=PA(69|70)")
+
+
+def berlin_page_digest(url):
+    """The public-domain book page includes a temporary URL for its scanned image."""
+    number = BERLIN.fullmatch(url)[1]
+    with urlopen(url, timeout=60) as source:
+        text = unescape(source.read().decode("utf-8")).replace(r"\u0026", "&")
+    key = f'"pid":"PA{number}","src":"'
+    image = text.partition(key)[2].partition('"')[0]
+    prefix = f"https://books.google.com/books/content?id=IKr9QJmD__wC&pg=PA{number}&img=1&"
+    require(image.startswith(prefix), f"Review the Berlin scan link on {url}")
+    with urlopen(image, timeout=60) as source:
+        return hashlib.sha256(source.read()).hexdigest()
+
+
 def page_image_digest(page):
     """HebrewBooks rebuilds single-page PDF metadata. Pin the embedded page image."""
     with tempfile.TemporaryDirectory() as folder:
@@ -49,7 +66,8 @@ def check_scans(scans, online=False):
         require(set(scan) == {'en', 'he', 'quote', 'url', 'sha256'}
                 and re.search('[A-Za-z]', scan['en']) and re.search('[א-ת]', scan['he'])
                 and re.search('[א-ת]', scan['quote']) and re.fullmatch('[0-9a-f]{64}', scan['sha256'])
-                and (HB_PAGE.fullmatch(url)
+                and (HB_PAGE.fullmatch(url) or BERLIN.fullmatch(url)
+                     or url == "https://www.ybt.org/Sources_Misc/Shas/16-Baba_Metziah-SHAS-small.pdf#page=308"
                      or re.fullmatch(r'https://iiif\.nli\.org\.il/IIIFv21/FL[0-9]+/full/max/0/default\.jpg', url)
                      or re.fullmatch(r'https://upload\.wikimedia\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%-]+\.pdf#page=[1-9][0-9]*', url)),
                 f"Invalid printed witness {url}")
@@ -57,6 +75,9 @@ def check_scans(scans, online=False):
         require(files.setdefault(path, scan['sha256']) == scan['sha256'], f"Digest mismatch at {url}")
     if online:
         for path, expected in files.items():
+            if BERLIN.fullmatch(path):
+                require(berlin_page_digest(path) == expected, f"Recheck scan at {path}")
+                continue
             digest = hashlib.sha256()
             request = Request(path, headers={
                 'User-Agent': 'LeanShulchanAruchResearch/1.0 (https://github.com/matanpaul/lean-shulchan-aruch)'})
@@ -81,9 +102,11 @@ def matches_paragraph(row, hebrew):
             and sha(text.replace("מודה רבי אליא דילבש", "מודה רבי חליא דילבש", 1)) == row["sha256"])
 
 
-def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv", print_types=None):
+def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv", print_types=None, subset=False):
     ledger = {}
     for row in table(HERE / ledger_name, FIELDS):
+        if subset and row["id"] not in reviews:
+            continue
         key = row["id"], int(row["position"])
         require(key not in ledger and re.fullmatch("[0-9a-f]{64}", row["sha256"]),
                 f"Duplicate or invalid evidence at {key}")
@@ -171,6 +194,7 @@ if __name__ == "__main__":
     parser.add_argument("--online", action="store_true")
     parser.add_argument("--rechecks-only", action="store_true",
                         help="only the three Machloket follow-ups (pdfimages for online scans)")
+    parser.add_argument("--teacher-only", action="store_true", help="only the CM 334:4 review")
     parser.add_argument("--scans", action="store_true",
                         help="download and hash the additional print files (over 1.9 GB)")
     parser.add_argument("--pool-pdf", type=Path, help="Downloaded Beinenu 68396 for --scans")
@@ -181,12 +205,14 @@ if __name__ == "__main__":
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
     rechecks = load("rechecks")
+    if args.teacher_only:
+        rechecks = {"cm-334-4": rechecks["cm-334-4"]}
     pages = [s for r in rechecks.values() for s in r["scans"]]
     check_scans(pages, args.scans)
-    verify(rechecks, {k: r["views"] for k, r in rechecks.items()}, args.online, "beyond-rechecks.tsv")
+    verify(rechecks, {k: r["views"] for k, r in rechecks.items()}, args.online, "beyond-rechecks.tsv", subset=args.teacher_only)
     print(len(rechecks), "Machloket follow-ups,", len(pages), "print references,",
           sum(len(r["sources"]) for r in rechecks.values()), "digital citations")
-    if args.rechecks_only:
+    if args.rechecks_only or args.teacher_only:
         sys.exit(0)
 
     followup = load("followup")

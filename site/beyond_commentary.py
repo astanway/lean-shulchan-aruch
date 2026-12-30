@@ -180,8 +180,18 @@ def attach(notes, questions):
         if not positions or len(scans) < 2 or item['cat'] != notes[key]['review']['cat']:
             raise ValueError(f'Incomplete further study for {key}')
         check_beyond_sources.check_scans(scans)
-        validate(key, item, positions, scans + positions)
+        sections = item.pop('sections', [])
+        if sections:
+            # Indices are local to the follow-up. Every excerpt is shown once.
+            for field, size in [('texts', len(item['sources'])), ('pages', len(scans))]:
+                refs = [i for section in sections for i in section[field]]
+                if not all(type(i) is int for i in refs) or sorted(refs) != list(range(size)):
+                    raise ValueError(f'Unassigned or repeated {field} at {key}')
+            if not all(bilingual(s) and bilingual(s['title']) for s in sections):
+                raise ValueError(f'Missing translation at {key}')
+        validate(key, item, positions, scans + positions + sections)
         item['scans'] = scans
+        item['sections'] = sections
     check_beyond_sources.verify(updates, {k: v['views'] for k, v in updates.items()},
                                 ledger_name='beyond-rechecks.tsv')
     for key, item in updates.items():
@@ -192,3 +202,5 @@ def attach(notes, questions):
             raise ValueError(f'Repeated Machloket source at {key}')
         review['views'].extend(dict(v, source=start + v['source']) for v in item['views'])
         review['recheck'] = dict(en=item['en'], he=item['he'], scans=item['scans'], start=start)
+        if item['sections']:
+            review['recheck']['sections'] = item['sections']
