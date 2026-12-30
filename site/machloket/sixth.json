@@ -1,0 +1,401 @@
+{
+  "yd-87-3": {
+    "sources": [
+      {
+        "ref": "Yad Ephraim on Shulchan Arukh, Yoreh De'ah 87:23",
+        "he": "יד אפרים על שלחן ערוך יורה דעה פ״ז:כ״ג",
+        "quote": "ויש מחמירין אפילו בבשר עוף להניח שקדים בשפת הקערה למעלה",
+        "url": "https://www.sefaria.org/Yad_Ephraim_on_Shulchan_Arukh%2C_Yoreh_De%27ah.87.23"
+      },
+      {
+        "ref": "Mishneh LaMelech on Mishneh Torah, Forbidden Foods 6:1:1",
+        "he": "משנה למלך על משנה תורה, הלכות מאכלות אסורות ו׳:א׳:א׳",
+        "quote": "וכ\"ש בשר בהמה בחלב שקדים אם לא שמניח השקדים בשפת הקערה למעלה",
+        "url": "https://www.sefaria.org/Mishneh_LaMelech_on_Mishneh_Torah%2C_Forbidden_Foods.6.1.1"
+      },
+      {
+        "ref": "Be'er Sheva 17:4",
+        "he": "שו״ת באר שבע יז ד",
+        "quote": "בשר עוף בחלב דגזרו ביה העלאה אינו דין שיש לחוש גביה",
+        "url": "https://www.sefaria.org/Be%27er_Sheva.17.4"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Jerusalem 5718 · YD II, Shakh 87:6, right, addendum after Maharshal · PDF 112",
+        "he": "ירושלים תשי״ח · יו״ד ב, ש״ך פז ו, מימין, התוספת אחרי המהרש״ל · עמ׳ 112 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=112",
+        "quote": "שוב בא לידי ס׳ באר שבע ומצאתי שפסק נמי הכי",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      },
+      {
+        "url": "https://books.google.com/books?id=EDZnAAAAcAAJ&pg=PP171",
+        "en": "Yam Shel Shlomo, Fürth · Chullin 8:100, 84a, lower left, heading",
+        "he": "ים של שלמה, פיורדא · חולין ח ק, פד ע״א, משמאל למטה, כותרת הסימן",
+        "quote": "ועוף בחלב דאורייתא",
+        "sha256": "3709d9fc53398126fcad51855c369782a08cbd5f9bb51f645d766a9185f890fc"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            4
+          ]
+        ],
+        "en": "Shakh reports Maharshal’s display, then adds in print that Be’er Sheva ruled likewise. Be’er Sheva §17 argues separately for caution with poultry, yet as Mishneh LaMelech quotes him, the same rim requirement applies all the more to beef. Yad Ephraim describes the stricter practice as using the rim “even for poultry”. Reading Shakh’s comparison as covering placement, we apply Maharshal’s §102 rim rule to beef too. Visible almonds in the milk alone fall short.",
+        "he": "הש״ך מביא את תיאור ההיכר של המהרש״ל ומוסיף בדפוס שכך פסק גם באר שבע. באר שבע בסימן יז מנמק בנפרד את החשש בעוף, ובכל זאת, כפי שמצטטו המשנה למלך, אותה דרישה להניח בשפה חלה כל שכן בבהמה. יד אפרים מתאר את מנהג המחמירים להניח בשפה ״אפילו בבשר עוף״. בקריאה שלפיה השוואת הש״ך כוללת את מקום ההנחה, אנו מחילים את דין השפה של המהרש״ל בסימן קב גם על בהמה. שקדים גלויים בחלב לבדם אינם מספיקים.",
+        "texts": [
+          0,
+          1,
+          2
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "test": [
+          "Shakh could mean only that both require a sign. Maharshal counts poultry too as a Torah prohibition in §100, yet §52 singles it out for special concern. He never expressly places almonds for beef.",
+          "ייתכן שהש״ך משווה רק בעצם הצורך בהיכר. בסימן ק המהרש״ל רואה גם בעוף איסור תורה, אך בסימן נב הוא מייחד לעוף חשש נוסף. אין בדבריו הוראת מיקום מפורשת בבהמה."
+        ],
+        "answer": "n"
+      }
+    ]
+  },
+  "yd-94-1": {
+    "sources": [
+      {
+        "ref": "Arukh HaShulchan, Orach Chaim 451:22",
+        "he": "ערוך השולחן אורח חיים תנא כב",
+        "quote": "דאם מוליך – כבולעו כך פולטו",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Orach_Chaim.451.22"
+      },
+      {
+        "ref": "Arukh HaShulchan, Orach Chaim 451:26",
+        "he": "ערוך השולחן אורח חיים תנא כו",
+        "quote": "כשידות הכלים דבוקים במסמרים כמו המחתות",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Orach_Chaim.451.26"
+      },
+      {
+        "ref": "Arukh HaShulchan, Yoreh De'ah 120:16",
+        "he": "ערוך השולחן יורה דעה קכ טז",
+        "quote": "מ\"מ יד הכלי ככלי דמי",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Yoreh_De%27ah.120.16"
+      },
+      {
+        "ref": "Mishnah Berurah 451:69",
+        "he": "משנה ברורה תנא סט",
+        "quote": "דכשם שנבלע החמץ בהיד ע\"י גוף הכלי",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.451.69"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Yoreh De'ah 82:9",
+        "he": "שו״ת חתם סופר יורה דעה פב ט",
+        "quote": "דצריכים ס' נגד חלק הכף שבהבל הקדירה שחוץ לרוטב מסברא נ\"ל דליתא",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Yoreh_De%27ah.82.9"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/AHS-OH-C-HB9102.pdf#page=55",
+        "en": "Arukh HaShulchan · OC III, 451:22, p. 57, lower left · PDF 55",
+        "he": "ערוך השולחן · או״ח ג, תנא כב, עמ׳ 57, משמאל למטה · עמ׳ 55 בקובץ",
+        "quote": "דאם מוליך כבולעו כך פולטו",
+        "sha256": "3839937a82be23bb7e9c7f9cd28a601deb7088b901778b64ce152ed5a689ff02"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/AHS-OH-C-HB9102.pdf#page=56",
+        "en": "Arukh HaShulchan · OC III, 451:26, p. 58, upper left · PDF 56",
+        "he": "ערוך השולחן · או״ח ג, תנא כו, עמ׳ 58, משמאל למעלה · עמ׳ 56 בקובץ",
+        "quote": "כשידות הכלים דבוקים במסמרים כמו המחתות",
+        "sha256": "3839937a82be23bb7e9c7f9cd28a601deb7088b901778b64ce152ed5a689ff02"
+      },
+      {
+        "en": "Arukh HaShulchan · YD I, 120:16, p. 152, upper left · PDF 606",
+        "he": "ערוך השולחן · יו״ד א, קכ טז, עמ׳ 152, משמאל למעלה · עמ׳ 606 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/AHS-YD-A-HB14242-9106.pdf#page=606",
+        "quote": "יד הכלי ככלי דמי",
+        "sha256": "11a5125150eef15ef3333920d6d79f9b4fdbbf6b9ab5e5dba209da9b0c1875b0"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            2
+          ]
+        ],
+        "en": "We count a permanently riveted metal handle, assuming the whole spoon gets hot. Arukh HaShulchan calls riveted handles “handles of the utensils” in OC 451:26 and treats a fixed handle as part of the utensil for immersion. In §22 he asks what follows if taste travels to a handle. It returns by the same route, as Mishnah Berurah explains for purging. We apply that reasoning to the strict view he reports in YD 94:6. Chatam Sofer rejects counting steam exposure alone.",
+        "he": "אנו מצרפים יד מתכת הקבועה במסמרים, בהנחה שכל הכף מתחממת. ערוך השולחן מכנה גם ידות המחוברות במסמרים ״ידות הכלים״ באו״ח תנא כו, ולעניין טבילה דן ביד קבועה כחלק מהכלי. בסעיף כב הוא שואל מה הדין אם הבליעה עוברת ליד. היא חוזרת באותה דרך, כפי שמבאר המשנה ברורה לעניין הגעלה. אנו מיישמים נימוק זה בשיטה המחמירה שהוא מביא ביו״ד צד ו. החתם סופר דוחה צירוף מחמת ההבל בלבד.",
+        "texts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pages": [
+          0,
+          1,
+          2
+        ],
+        "test": [
+          "Even wood counts for immersion, and the rivet passage concerns cleaning crevices. Neither proves transfer. If the joint separates two utensils as R. Akiva Eiger suggests, heat alone cannot bridge it. R. Peretz does not address rivets expressly.",
+          "גם יד עץ נחשבת לעניין טבילה והדיון במסמרים עוסק בניקוי גומות. אין בכך הוכחה למעבר טעם. אם החיבור מפריד בין שני כלים כהצעת רבי עקיבא איגר, אין די בחום. רבנו פרץ אינו מזכיר מסמרים במפורש."
+        ],
+        "answer": "y"
+      }
+    ]
+  },
+  "eh-2-11": {
+    "sources": [
+      {
+        "ref": "Beit Meir on Shulchan Arukh, Even HaEzer 13:12",
+        "he": "בית מאיר אה״ע יג יב",
+        "quote": "ועל המיעוט לא חשו חכמים",
+        "url": "https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh%2C_Even_HaEzer.13.12"
+      },
+      {
+        "ref": "Beit Meir on Shulchan Arukh, Even HaEzer 55:1",
+        "he": "בית מאיר אה״ע נה א",
+        "quote": "לא חלקו חכמים בין נשואה לנשואה",
+        "url": "https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh%2C_Even_HaEzer.55.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume VII, Even HaEzer 21:20",
+        "he": "משפטי עוזיאל ז, אה״ע כא כ",
+        "quote": "שהרי בקטנה או זקנה או עקרה או איילונית",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_VII%2C_Even_HaEzer.21.20"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume IX 44:5",
+        "he": "במראה הבזק ט מד ה",
+        "quote": "גם אם יש ודאות שהיא אינה מעוברת",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IX.44.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Beit Meir · Lemberg 1860, EH 2:11, left, before §3 · HebrewBooks 36279, p. 5",
+        "he": "בית מאיר · לבוב תר״ך, אה״ע ב יא, משמאל לפני סימן ג · היברובוקס 36279, עמ׳ 5",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_36279_5.pdf",
+        "quote": "ומשום מילתא דל״ש שמניחם אצל הגרושה או קרובי האם לא גזרו",
+        "sha256": "559a5a927e2618f5a235410e25dcef51b86bdf4446b504682a1050803bbfa8e5"
+      },
+      {
+        "en": "Beit Meir · Lemberg 1860, EH 13, on a pregnant woman, right · HebrewBooks 36279, p. 26",
+        "he": "בית מאיר · לבוב תר״ך, אה״ע יג, ד״ה מעוברת חבירו, מימין · היברובוקס 36279, עמ׳ 26",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_36279_26.pdf",
+        "quote": "לא נקראת מניקה ואינה בכלל הגזירה אבל מעוברת פשיטא דנקראת",
+        "sha256": "dd11b38abd97ac58ef89f6fb5d47680294e32da2aae46450330500db47655b24"
+      },
+      {
+        "en": "Beit Meir · Lemberg 1860, EH 55, right, below center · HebrewBooks 36279, p. 74",
+        "he": "בית מאיר · לבוב תר״ך, אה״ע נה, מימין מתחת לאמצע · היברובוקס 36279, עמ׳ 74",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_36279_74.pdf",
+        "quote": "לא חלקו חכמים בין נשואה לנשואה",
+        "sha256": "5e4665c89e0e53dedc8b5dded403ad1338d85880737cfc6132233c89dae7fdb6"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            1,
+            2
+          ]
+        ],
+        "en": "Yes, by inference from Beit Meir’s proposal. He excludes divorce even when children actually stay behind, since that is atypical. His nursing discussion likewise follows usual practice. A woman unable to nurse falls outside the nursing restriction, yet while pregnant she still counts as pregnant. In the ketubah case he keeps married women in one class despite contrary evidence about consummation. Here age leaves both marriages in force. The model therefore keeps this couple within his proposed class. He never rules on this age case.",
+        "he": "כן, כהיסק מהצעת בית מאיר. הוא מוציא גירושין מכלל הגזרה גם כשהילדים נשארו בפועל אצל האם, מפני שאין זה שכיח. גם בדיון על מסירה למינקת הוא הולך אחר הרוב. אישה שצמקו דדיה אינה בכלל מיניקה, אך בהריונה היא עדיין בכלל מעוברת. לעניין כתובה הוא כולל את הנשואות בדין אחד גם כשיש עדים שלא נבעלה. כאן גיל האישה אינו משנה את קיומם של שני הנישואין במקביל. המודל כולל אפוא את המקרה בגזרה לפי הצעתו. בית מאיר לא פסק במפורש במקרה של זקנה.",
+        "texts": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "pages": [
+          0,
+          1,
+          2
+        ],
+        "test": [
+          "Past childbearing, the sibling risk disappears entirely. The Tashbetz would exclude her. Beit Meir also considers whether an exception is visible during pregnancy. Mishpetei Uziel includes an elderly woman and B’Mareh HaBazak requires waiting even with certainty, but both address the separate three-month waiting period.",
+          "משפסקה מללדת חשש נישואי אחים בטל לגמרי, ולתשב״ץ היא מותרת. בית מאיר גם שוקל אם החריג ניכר בזמן ההיריון. משפטי עוזיאל כולל זקנה ובמראה הבזק מחייבים המתנה אף בוודאות, אך שניהם דנים בגזרת שלושת חודשי ההבחנה."
+        ],
+        "answer": "y"
+      }
+    ]
+  },
+  "eh-22-8": {
+    "sources": [
+      {
+        "ref": "Binat Adam, Shaar Beit haNashim 27:2",
+        "he": "בינת אדם שער בית הנשים כז ב",
+        "quote": "דדעת רוב המחברים כתוס' ורמב\"ם וסמ\"ג דאף לכתחלה מותר",
+        "url": "https://www.sefaria.org/Binat_Adam%2C_Shaar_Beit_haNashim.27.2"
+      },
+      {
+        "ref": "Binat Adam, Shaar Beit haNashim 27:3",
+        "he": "בינת אדם שער בית הנשים כז ג",
+        "quote": "כיון דאינו יודע היכן היא",
+        "url": "https://www.sefaria.org/Binat_Adam%2C_Shaar_Beit_haNashim.27.3"
+      },
+      {
+        "ref": "Yam shel Shelomoh on Kiddushin 4:22:2",
+        "he": "ים של שלמה קידושין ד כב",
+        "quote": "לכן פירשו אין חוששין כלל משום יחוד ואפילו איסורא ליכא",
+        "url": "https://www.sefaria.org/Yam_shel_Shelomoh_on_Kiddushin.4.22.2"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part I 244:2",
+        "he": "תרומת הדשן א רמד",
+        "quote": "ונראה דכ\"ש לעניין בעלה בעיר",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_I.244.2"
+      },
+      {
+        "ref": "Teshuvot HaRadbaz Volume 3 919:1",
+        "he": "רדב״ז ג תתקיט",
+        "quote": "שהולכות הנשים לעשות מלאכה בבית העכו\"ם",
+        "url": "https://www.sefaria.org/Teshuvot_HaRadbaz_Volume_3.919.1"
+      },
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Even HaEzer 22:18",
+        "he": "ביאור הגר״א אה״ע כב יח",
+        "quote": "עתוס' שם ד\"ה בעלה כו'",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Even_HaEzer.22.18"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Binat Adam · Vilna and Grodno 1828, Shaar Beit HaNashim §27, lower left · HebrewBooks 24603, p. 72",
+        "he": "בינת אדם · וילנה והורודנה תקפ״ח, שער בית הנשים כז, למטה משמאל · היברובוקס 24603, עמ׳ 72",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_24603_72.pdf",
+        "quote": "דדעת רוב המחברים כתוס׳ ורמב״ם וסמ״ג דאף לכתחלה מותר … כיון דאינו יודע היכן היא",
+        "sha256": "c8995dc554862888b7baa115313c46b824a9898044b8f7ee99c919b55e608f26"
+      },
+      {
+        "en": "Binat Adam · Vilna and Grodno 1828, end of §27 before §28, upper right · HebrewBooks 24603, p. 73",
+        "he": "בינת אדם · וילנה והורודנה תקפ״ח, סוף כז לפני כח, למעלה מימין · היברובוקס 24603, עמ׳ 73",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_24603_73.pdf",
+        "quote": "דאין כונת רש״י באמת להלקותו",
+        "sha256": "e76d4f01b71ca9b4d2bede391e4ebc34f88cd26a6dbf612f3ab981cc8b81c194"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            1
+          ]
+        ],
+        "en": "No, on Binat Adam’s reading of the permission. In the same printed column he cites Yam Shel Shelomoh for Tosafot’s permission in advance, then limits it to her home. At another house her husband does not know where to find her. What deters her is the prospect of his discovering the seclusion and asking questions. His separate defense of Rashi follows. This applies Binat Adam’s qualification to the permissive view. Tosafot and Beit Shmuel do not address the unknown location expressly.",
+        "he": "לא, לפי הבנת בינת אדם בהיתר. באותו טור בדפוס הוא מביא בשם ים של שלמה את היתר התוספות לכתחילה ומיד מגבילו לביתה. בבית אחר בעלה אינו יודע היכן למצוא אותה. היא חוששת שיגלה את הייחוד ויחקור אותה. רק אחר כך בא יישוב שיטת רש״י. המודל מחיל את הסייג של בינת אדם על שיטת המתירים. תוספות ובית שמואל לא דנו במפורש במקום שאינו ידוע לבעל.",
+        "texts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "test": [
+          "Binat Adam himself hesitates about one man and one woman. Radbaz invokes Tosafot for women working away from home, but with groups and an open entrance, without saying their whereabouts were unknown. Terumat HaDeshen limits the permission after a warning, a different exception.",
+          "בינת אדם עצמו חושש לשיטת רש״י באיש ואישה לבדם. הרדב״ז מביא את התוספות בנשים העובדות מחוץ לביתן, אך שם היו רבים ופתח פתוח ולא נאמר שמקומן נעלם מבעליהן. תרומת הדשן מסייג לאחר קינוי, חריג אחר."
+        ],
+        "answer": "n"
+      }
+    ]
+  },
+  "eh-119-7": {
+    "sources": [
+      {
+        "ref": "Shulchan Arukh, Even HaEzer 119:7",
+        "he": "רמ״א אה״ע קיט ז",
+        "quote": "אפי' אין בכל העיר שום יהודי רק הם לבדם שרי",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Even_HaEzer.119.7"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 119:28",
+        "he": "ערוך השולחן אה״ע קיט כח",
+        "quote": "ירגישו בזה גם האינם יהודים שבתוך העיר",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.119.28"
+      },
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Even HaEzer 119:20",
+        "he": "ביאור הגר״א אה״ע קיט כ",
+        "quote": "וב\"י חלק עליו וכ' שאין ראיתו מוכרחת",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Even_HaEzer.119.20"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part II 226:1",
+        "he": "תרומת הדשן פסקים וכתבים רכו א",
+        "quote": "לא שישמעו קול הברה אלא נרות דולקות ומטות מוצעות",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_II.226.1"
+      },
+      {
+        "ref": "Responsa of Rema 12:4",
+        "he": "שו״ת הרמ״א יב ד",
+        "quote": "ומאחר שאין העדיות כלום מבטלין קול כזה",
+        "url": "https://www.sefaria.org/Responsa_of_Rema.12.4"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Terumat HaDeshen · Venice 1519, §243, left column · HebrewBooks 11932, p. 272",
+        "he": "תרומת הדשן · ונציה רע״ט, רמג, טור שמאל · היברובוקס 11932, עמ׳ 272",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_272.pdf",
+        "quote": "אם ר״ה מפסיק בין הבתים שרי",
+        "sha256": "aadc7ddf5ee98f333284dfa5b02ed969a415d258893ed0542d125bafd63e6029"
+      },
+      {
+        "en": "Pesakim u-Ketavim · Venice 1519, §222, right column · HebrewBooks 11932, p. 80",
+        "he": "פסקים וכתבים · ונציה רע״ט, רכב, טור ימין · היברובוקס 11932, עמ׳ 80",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_80.pdf",
+        "quote": "קלא דבתר נישואין לא חיישינן ליה … אבל אם מהר״א לא יורה להדיא להתיר … דלעלמא דלא גמירי דינא איתחזק באיסורא",
+        "sha256": "aae93136aeadc21f01b1df68e1941396a30c62f61c55d6cc1231fad96441cb2a"
+      },
+      {
+        "en": "Pesakim u-Ketavim · Venice 1519, §226, right column · HebrewBooks 11932, p. 83",
+        "he": "פסקים וכתבים · ונציה רע״ט, רכו, טור ימין · היברובוקס 11932, עמ׳ 83",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_83.pdf",
+        "quote": "לא שישמעו קול הברה אלא נרות דולקות ומטות מוצעות",
+        "sha256": "a25f983c8b927cb94a245080cad6bc0ea0845a8bc1fce85f80d8ca5596ce908a"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            3
+          ]
+        ],
+        "en": "The Venice text of §243 permits residence across a public road. Arukh HaShulchan explains Rema’s rule by the visibility of crossing it. In §222 Terumat HaDeshen discounts a rumor after marriage when deciding whether she may remain married. Yet because the public took the prohibition for granted, he withholds permission unless another authority expressly agrees. In §226 he rejects mere hearsay about betrothal. Neither sets the threshold for keeping former spouses apart.",
+        "he": "בדפוס ונציה בסימן רמג מותר לגור משני צדי רשות הרבים. ערוך השולחן מסביר את דברי הרמ״א בכך שהחצייה ניכרת לעוברים ושבים. בפסקים וכתבים רכב תרומת הדשן דוחה קול שלאחר הנישואין לעניין איסורה על בעלה. מאחר שבעיני הציבור כבר הוחזקה באיסור הוא מתנה את ההיתר בהסכמה מפורשת של חכם נוסף. ברכו אינו חושש לקול הברה על קידושין. אין בדבריו שיעור לחשד המחייב הרחקה בין גרושים.",
+        "texts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pages": [
+          0,
+          1,
+          2
+        ],
+        "test": [
+          "If the suspicion arose solely from permitted business visits to the new husband, Rema’s treatment of discredited testimony favors permission by analogy. The Gra reports a challenge to the proof for visits. If the report instead indicates frequent contact, distance may offer little protection. The Lean download tests both readings. They agree on every other setting.",
+          "אם החשד נבע רק מביקורי מסחר מותרים אצל הבעל השני, יש מקום להקל בהיקש לדברי הרמ״א על קול שמקורו בעדויות חסרות תוקף. הגר״א מביא פקפוק אף בראיה להיתר הביקורים. אם החשד מעיד על קשר תכוף, ייתכן שאין די במרחק. בקובץ Lean נבדקות שתי הקריאות. הן מסכימות בכל שאר המצבים."
+        ]
+      }
+    ]
+  }
+}

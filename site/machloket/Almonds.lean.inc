@@ -17,7 +17,7 @@ theorem onePlacementSeparates (rim inside : Bool) :
   cases rim <;> cases inside <;> decide
 
 /-- In 8:102 Maharshal revisits the chicken example of 8:52 and names
-    the rim. We use that location for poultry only. With almonds only
+    the rim. That reference directly concerns poultry. With almonds only
     at the rim this reading also differs from requiring both places. -/
 theorem rimReading (rim inside : Bool) :
     position0 true rim inside = (if rim then .yes else .no) ∧
@@ -25,8 +25,14 @@ theorem rimReading (rim inside : Bool) :
     (position0 true rim inside ≠ conjunction rim inside ↔ rim = true ∧ inside = false) := by
   cases rim <;> cases inside <;> decide
 
+/-- Conditional on reading Shakh’s comparison to Be’er Sheva as including
+    placement, the rim determines the result for both meats. -/
+theorem sharedRim (poultry rim inside : Bool) :
+    position0 poultry rim inside = (if rim then .yes else .no) := by
+  cases poultry <;> cases rim <;> cases inside <;> decide
+
 theorem insideOnly :
-    position0 true false true = .no ∧ position0 false false true = .unknown ∧
+    position0 true false true = .no ∧ position0 false false true = .no ∧
     heading false true = .yes ∧ conjunction false true = .no := by decide
 
 end Machloket.yd_87_3

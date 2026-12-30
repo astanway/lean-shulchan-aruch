@@ -43,7 +43,7 @@ OHALEI_PAGES = {
 
 BOOK_PAGES = re.compile(r"https://books\.google\.com/books\?id=([A-Za-z0-9_-]+)&pg=(P[APT]\d+)")
 PRINTS = {"mqusNKmryn0C": {"PT31", "PT98", "PT120", "PT134"},
-          "IKr9QJmD__wC": {"PA69", "PA70"}, "fKXKWdZdwisC": {"PA3"}, "EDZnAAAAcAAJ": {"PP149", "PP172"}}
+          "IKr9QJmD__wC": {"PA69", "PA70"}, "fKXKWdZdwisC": {"PA3"}, "EDZnAAAAcAAJ": {"PP149", "PP171", "PP172"}}
 
 
 def book_page(url):
@@ -215,11 +215,30 @@ def verify_focus(entries, online=False, scans=False, pool_pdf=None):
     return verify(entries, {}, online, "beyond-focus-sources.tsv", types)
 
 
+def check_lemberg(entry, scans):
+    """Bind the three-page reading copy to the title page and both sides of folio 39."""
+    copy = HERE / "src" / "beit-ephraim-1818.pdf"
+    require(hashlib.sha256(copy.read_bytes()).hexdigest() ==
+            "b0643edf17aaff80d3a58a1edb699a16cec4b7ec453f75c0e45db7fb126db652",
+            "Review the local Beit Ephraim excerpt")
+    if scans:
+        digests = {x["url"]: x["sha256"] for x in entry["scans"]}
+        with tempfile.TemporaryDirectory() as folder:
+            subprocess.run(["pdfimages", "-all", copy, Path(folder) / "page"], check=True)
+            images = sorted(Path(folder).glob("page-*"))
+            require(len(images) == 3, "Check the Beit Ephraim page count")
+            for image, page in zip(images, (1, 85, 86)):
+                url = f"https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_{page}.pdf"
+                require(hashlib.sha256(image.read_bytes()).hexdigest() == digests[url],
+                        f"Check the local copy against {url}")
+
+
 def load_answers(online=False, scans=False, hebrewbooks_dir=None, name="open"):
     answers = json.loads((HERE / f"machloket/{name}.json").read_text())
     check_scans([s for item in answers.values() for s in item["scans"]], scans, hebrewbooks_dir)
     verify(answers, {}, online, f"machloket/{name}.tsv", print_types={})
     if name == "fifth" and "cm-67-20" in answers:
+        check_lemberg(answers["eh-17-26"], scans)
         reading = answers["cm-67-20"]["supplement"]
         require(set(reading) == {"en", "he", "quote", "url"}
                 and reading["url"] == "https://www.yeshiva.org.il/Psakim/File/13815"
@@ -229,7 +248,7 @@ def load_answers(online=False, scans=False, hebrewbooks_dir=None, name="open"):
         # The evidence digest pins the reviewed wording and its attribution.
         if online:
             print("Paz §4 is a manual comparison:", reading["url"])
-    if name in ("fourth", "fifth"):
+    if name in ("fourth", "fifth", "sixth"):
         for key, item in answers.items():
             for note in item["notes"]:
                 require(any(not item["scans"][i]["url"].startswith(BEIT_EPHRAIM)
@@ -252,6 +271,8 @@ if __name__ == "__main__":
                         help="only the second Machloket answer review")
     review.add_argument("--third-only", dest="layer", action="store_const", const="third",
                         help="only the third Machloket answer review")
+    review.add_argument("--sixth-only", dest="layer", action="store_const", const="sixth",
+                        help="only the sixth Machloket answer review")
     review.add_argument("--fifth-only", dest="layer", action="store_const", const="fifth",
                         help="only the fifth Machloket answer review")
     review.add_argument("--fourth-only", dest="layer", action="store_const", const="fourth",
@@ -269,7 +290,7 @@ if __name__ == "__main__":
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
     if args.layer or not (args.rechecks_only or args.teacher_only):
-        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth")):
+        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth", "sixth")):
             answers = load_answers(args.online, args.scans, args.hebrewbooks_dir, name)
             pages = [s for a in answers.values() for s in a["scans"]]
             transcripts = sum(s["url"].startswith(BEIT_EPHRAIM) for s in pages)

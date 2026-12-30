@@ -22,6 +22,7 @@ REVIEWS = (
     ("third", "third", "thirdReview", "Third review"),
     ("fourth", "fourth", "fourthReview", "Fourth review"),
     ("fifth", "fifth", "fifthReview", "Fifth review"),
+    ("sixth", "sixth", "sixthReview", "Sixth review"),
 )
 
 
@@ -76,7 +77,7 @@ def review_answers(key, model, audit, layer="audit"):
                 and re.fullmatch(r"https://www\.sefaria\.org/[A-Za-z0-9_%.,()'-]+", s["url"])):
             raise ValueError(f"Malformed citation at {key}")
     for note in audit["notes"]:
-        if layer in ("fourth", "fifth") and (len(note["cells"]) != 1 or not bilingual(note.get("test"))):
+        if layer in ("fourth", "fifth", "sixth") and (len(note["cells"]) != 1 or not bilingual(note.get("test"))):
             raise ValueError(f"Expected an individual answer and bilingual test at {key}")
         answer = note.get("answer", "?")
         if not (note["cells"] and note["texts"] and note["pages"] and answer in ANSWERS
@@ -101,6 +102,9 @@ def review_lean(audit, rules, theorem, title):
     checks = []
     for note in audit["notes"]:
         lines += ["-- " + note["en"], "-- " + note["he"]]
+        if "facsimile" in note:
+            lines += ["-- " + t for t in note["facsimile"]]
+            lines.append("-- https://matanpaul.github.io/lean-shulchan-aruch/beit-ephraim-1818.pdf")
         if "test" in note:
             lines += ["-- " + t for t in note["test"]]
         for field, group, label in [("texts", "sources", "ref"), ("pages", "scans", "en")]:
@@ -157,7 +161,8 @@ def lean_case(key, case, review):
               f"    {str(case['split']).lower()} {case['nearest']} = true := by decide",
               "", f"end {ns}", ""]
     # Alternative readings stay outside the attributed position table.
-    supplement = {"cm-334-4": "Teacher", "cm-67-20": "Prozbul", "yd-87-3": "Almonds", "oc-587-2": "Shofar"}.get(key)
+    supplement = {"cm-334-4": "Teacher", "cm-67-20": "Prozbul", "yd-87-3": "Almonds", "oc-587-2": "Shofar",
+                  "eh-119-7": "Residence"}.get(key)
     if supplement:
         lines.append((MODELS / (supplement + ".lean.inc")).read_text())
     return "\n".join(lines)

@@ -4,9 +4,9 @@
 
 These are optional research interpretations, prepared with AI assistance and subject to scholarly review. They have no effect on the edition import, the baseline consistency scan or practical halakhah.
 
-[Current review and answer index](#fifth-review) · [מפתח התשובות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/fifth)
+[Current review and answer index](#sixth-review) · [מפתח התשובות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/sixth)
 
-The first four review tables record results at the time of each review. Their links open the current playground, where you can compare the earlier findings with the latest reading.
+The first five review tables record results at the time of each review. Their links open the current playground, where you can compare the earlier findings with the latest reading.
 
 ## Selection and evidence
 
@@ -221,9 +221,9 @@ Run `python3 site/check_beyond_sources.py --fourth-only --online --scans` to che
 
 [English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/fifth) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/fifth) · [Bilingual findings and witnesses](fifth.json) · [Digital source ledger](fifth.tsv)
 
-All 18 answers across 12 cases received individual readings and a second test. **Thirteen conditional results leave five open answers in five cases.** Across the five reviews, 51 of the original 56 gaps now have conditional answers. Each row links to the facts used. The result answers the question displayed there. For instance, a “No” on a particular description of a transaction need not invalidate the transaction.
+All 18 answers across 12 cases received individual readings and a second test. Thirteen conditional results left five answers open at that stage. The [sixth review](#sixth-review) revisits those five. Each row links to the facts used. The result answers the question displayed there. For instance, a “No” on a particular description of a transaction need not invalidate the transaction.
 
-נבדקו בנפרד 18 תשובות ב־12 מקרים. נוספו 13 מסקנות מותנות. נותרו שתי שאלות ביורה דעה ושלוש באבן העזר. בכל אחת מהן אפשר לראות מה ישתנה אם נניח שהתשובה חיובית או שלילית. השוו גם את התעתיק של בית אפרים לעד הדפוס של בית שמואל באבן העזר יז כו.
+נבדקו בנפרד 18 תשובות ב־12 מקרים. נוספו 13 מסקנות מותנות. נותרו שתי שאלות ביורה דעה ושלוש באבן העזר. חמשתן נבדקו מחדש בעיון השישי. השוו גם את התעתיק של בית אפרים לעד הדפוס של בית שמואל באבן העזר יז כו.
 
 | Case and setting | Position | Result | Evidence and limits |
 |---|---|---|---|
@@ -256,11 +256,39 @@ All 18 answers across 12 cases received individual readings and a second test. *
 
 ### Verification and remaining gaps
 
-The ledger has 60 citations, including 17 responsa. We also read the Paz article manually. The 26 printed excerpts cover 22 distinct pages, including original printings, reprints and later reports. Three other excerpts come from a digital transcription of Beit Ephraim EH I §14. We could not verify the Lemberg printing of that responsum. The accompanying printed pages in EH 17:26 are Beit Shmuel.
+The ledger has 60 citations, including 17 responsa. We also read the Paz article manually. The initial 26 printed excerpts covered 22 distinct pages, including original printings, reprints and later reports. In EH 17:26 we initially compared Beit Shmuel in print with three passages from a transcription of Beit Ephraim. [Five further print excerpts](#beit-ephraim-in-print) now document the Lemberg check alongside the transcription.
 
 Run `python3 site/check_beyond_sources.py --fifth-only --online --scans` to verify the ledger and file digests. Paz’s article blocks automated retrieval. The evidence digest pins the manually reviewed reference and wording. Each note must include a commentary, a responsum and print evidence. The new `fifthReview` theorems check the individual results.
 
-For each open position, `openEffect` checks both hypothetical replacements in its row. The two YD rows already contain opposing answers. In each of the three EH rows, Yes would produce opposition and No would leave agreement. The actual table retains all five unknowns.
+At this stage, the two YD rows already contained opposing answers. In each of the three EH rows, Yes would produce opposition and No would leave agreement. The historical filter preserves the five gaps.
+
+## Sixth review
+
+[English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/sixth) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/sixth) · [Bilingual findings and print excerpts](sixth.json) · [Source ledger](sixth.tsv)
+
+The five settings below each have a fresh commentary, a responsum, a printed witness and a competing reading. The 23 digital references include eight responsa. The 13 printed excerpts include early editions and later printings. Four conditional inferences bring the total to 55 of 56. Each answer applies to the question and position in its row. The Lean checks verify the consequences of these interpretations.
+
+נבדקו חמש התשובות הנותרות בעזרת 23 הפניות דיגיטליות, מהן שמונה לשו״ת, ו־13 קטעי דפוס. נוספו ארבע הסקות מותנות. באבן העזר קיט, ז נותרה שאלה אחת פתוחה. האם החשד נובע מביקורים מותרים בלבד או שהוא מעיד על קשר תכוף בין הגרושים? שתי האפשרויות נבדקות בקובץ Lean.
+
+| Setting | Conditional result | What supports it | What could change it |
+|---|---|---|---|
+| [YD 87:3 · 4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-87-3/4) | **No** for beef with almonds in the milk alone | We take Shakh’s comparison to Be’er Sheva §17 to include placement on the rim. Compare Mishneh LaMelekh 6:1 and Yad Ephraim 87:23. | Shakh could mean only the need for a sign. Maharshal names poultry in §102. The [sharedRim theorem](Almonds.lean.inc) checks our extension to beef. |
+| [YD 94:1 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-94-1/2) | **Yes** for the strict view reported by Arukh HaShulchan | We treat a permanently riveted metal handle as part of one spoon, hot throughout. Compare OC 451:22, 26 and YD 120:16. | Immersion and cleaning rules alone cannot establish taste transfer. R. Akiva Eiger suggests two vessels. Chatam Sofer YD §82 discounts steam alone. |
+| [EH 2:11 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-2-11/2) | **Yes** under Beit Meir’s proposed restriction on concurrent marriages | The Lemberg 1860 discussions in EH 2, 13 and 55 support a rule defined by marital status. We tentatively keep the second marriage within that class even past childbearing. | The sibling risk disappears entirely. Tashbetz excludes this case. Mishpetei Uziel and B’Mareh HaBazak address a different waiting period. |
+| [EH 22:8 · 1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-22-8/1) | **No** on Binat Adam’s reading of Tosafot | [§27 in print](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_24603_72.pdf) cites permission and immediately questions it when the husband cannot locate his wife. | Tosafot do not specify this fact. Radbaz III §919 discusses work away from home with additional safeguards. |
+| [EH 119:7 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3) | **Open** for Terumat HaDeshen | [Venice §243](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_272.pdf) permits separated homes across a public road. [§222](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_80.pdf) and [§226](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_83.pdf) assess rumors about marital status. | The facts do not say what prompted the suspicion. Reports of permitted business visits and evidence of frequent contact could have different implications for preventive separation. |
+
+[Residence.lean.inc](Residence.lean.inc) proves that two hypothetical readings agree with every known answer for Terumat HaDeshen and differ precisely at the unresolved setting. The generated `openEffect_0_3` checks that a Yes would produce disagreement with Chelkat Mechokek and a No would leave agreement on the absence of clear permission.
+
+### Beit Ephraim in print
+
+[Read the title page and folio 39](https://matanpaul.github.io/lean-shulchan-aruch/beit-ephraim-1818.pdf) · [EH 17:26 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-17-26/3) · [בעברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/eh-17-26/3)
+
+This check adds evidence to an earlier answer. The [title page](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_1.pdf), [39a](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_85.pdf) and [39b](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_86.pdf) come from HebrewBooks 15099. We compared a second copy of the same Lemberg 1818 printing, HebrewBooks 19558, [39a](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_19558_84.pdf) and [39b](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_19558_85.pdf).
+
+Both copies confirm the three passages in EH I §14 on freezing at recovery, uncertain delay and testimony about swelling. Both include אח״כ (“afterwards”) in a further comparison of doubts on 39b. The digital transcript omits that word. Beit Ephraim relies on corroboration missing from the example. The answer at setting 3 stays unchanged.
+
+Run `python3 site/check_beyond_sources.py --sixth-only --online --scans` to check the new citations and page digests. Use `--fifth-only` in place of `--sixth-only` for the Lemberg pages. That check also uses Poppler’s `pdfimages` to compare the three images in the local PDF against the source scans.
 
 ## Verification
 

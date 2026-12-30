@@ -899,6 +899,41 @@
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=89",
         "quote": "מודים כאן דאזלינן לחומר׳ משום אחר השעה מתקלקל",
         "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_1.pdf",
+        "en": "Beit Ephraim · Lemberg 1818, title page · HebrewBooks 15099, PDF 1",
+        "he": "בית אפרים · לבוב תקע״ח, שער · היברובוקס 15099, עמ׳ 1",
+        "quote": "שאלות ותשובות בית אפרים חלק אבן העזר",
+        "sha256": "c7a63df0f638c7b5476bf18543ad4e0ea4c13ab539ae7fbeae221d70118a66c2"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_85.pdf",
+        "en": "Beit Ephraim · Lemberg 1818, EH §14, 39a, left, ice after transport · HebrewBooks 15099, PDF 85",
+        "he": "בית אפרים · לבוב תקע״ח, אה״ע יד, לט ע״א, משמאל, קפיאה לאחר ההעברה · היברובוקס 15099, עמ׳ 85",
+        "quote": "לא נתברר לנו שהי׳ קרוש בשעה שעלה מן המים",
+        "sha256": "8c05f1585675434aaaf0277e49db653e6b74c67b7ffd5d270e063a1d611087ed"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_86.pdf",
+        "en": "Beit Ephraim · Lemberg 1818, EH §14, 39b, left, uncertain delay · HebrewBooks 15099, PDF 86",
+        "he": "בית אפרים · לבוב תקע״ח, אה״ע יד, לט ע״ב, משמאל, ספק שהייה · היברובוקס 15099, עמ׳ 86",
+        "quote": "דאז הו״ל כספק אשתהי",
+        "sha256": "5fb73eecc647e076465121234895604623416196bccc747c4aef412ab1a07143"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_15099_86.pdf",
+        "en": "Beit Ephraim · Lemberg 1818, EH §14, 39b, left, supporting testimony · HebrewBooks 15099, PDF 86",
+        "he": "בית אפרים · לבוב תקע״ח, אה״ע יד, לט ע״ב, משמאל, עדות מסייעת · היברובוקס 15099, עמ׳ 86",
+        "quote": "שהעידו בבירור שלא היה נפוח",
+        "sha256": "5fb73eecc647e076465121234895604623416196bccc747c4aef412ab1a07143"
+      },
+      {
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_19558_85.pdf",
+        "en": "Beit Ephraim · Lemberg 1818, EH §14, 39b, left, second copy, further comparison · HebrewBooks 19558, PDF 85",
+        "he": "בית אפרים · לבוב תקע״ח, אה״ע יד, לט ע״ב, משמאל, עותק שני, המשך ההשוואה · היברובוקס 19558, עמ׳ 85",
+        "quote": "וגם ספק אשתהי אח״כ גרע מספק אם",
+        "sha256": "c49e4907fbdf1c1014654abbac21a348c8fa0c3f2c21b9c19d9788b5fd6b659e"
       }
     ],
     "notes": [
@@ -919,15 +954,24 @@
         "pages": [
           0,
           4,
+          5,
+          6,
+          7,
+          8,
+          9,
           1,
           2,
           3
         ],
         "test": [
-          "Beit Ephraim ultimately allows reliance with corroboration, including explicit testimony of no swelling. The hypothetical offers only cold and later ice. The timing extension is ours.",
-          "בית אפרים מצרף לבסוף ראיות נוספות, ובהן עדות מפורשת שלא הייתה נפיחות. כאן נתונים רק הקור והקרח שנראה למחרת. החלת מבחן הזמן היא הסקה שלנו."
+          "The Lemberg text confirms all three passages. The author permits reliance here with additional testimony and identifying signs. On 39b both copies also read אח״כ (“afterwards”) in the later comparison of doubts. The transcript omits that word. Uncertain freezing and uncertain delay are compared, but differ in weight. Our example lacks that corroboration.",
+          "דפוס לבוב מאשר את שלוש המובאות. המחבר מתיר במקרה שלו בצירוף עדות נוספת וסימנים. בשני העותקים בדף לט ע״ב מופיעה גם המילה ״אח״כ״ בהמשך ההשוואה בין הספקות. המילה חסרה בתעתיק. המחבר מדמה ספק קפיאה לספק שהייה אך מבחין בין משקלם. בדוגמה שלנו חסרות הראיות המסייעות."
         ],
-        "answer": "n"
+        "answer": "n",
+        "facsimile": [
+          "Lemberg 1818 · Title page and folios 39a–b (PDF)",
+          "לבוב תקע״ח · השער ודף לט משני צדדיו (PDF)"
+        ]
       }
     ]
   },
