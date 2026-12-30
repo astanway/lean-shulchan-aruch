@@ -14,6 +14,16 @@ The sixteen illustrated cases use the inputs defined in `build.py`. Each engravi
 
 [Compare the two courtyard readings](https://matanpaul.github.io/lean-shulchan-aruch/#en/play/courts/5/readings) · [השוואת הקריאות בשתי החצרות](https://matanpaul.github.io/lean-shulchan-aruch/#he/play/courts/5/readings). אוהב בן ינאי ([@ohavben](https://github.com/matanpaul/lean-shulchan-aruch/issues/1)) proposed the comparison and supplied the first Lean checks. The [bounded Lean model](../ShulchanAruch/External/Courtyards.lean) checks all nine positive splits of ten in the given layout. Arukh HaShulchan 55:22 addresses six and four directly. Reading “individual” as a strict numerical limit in Mishnah Berurah 55:55 and Levushei Serad 55:17 is a hypothesis. Compare is opt-in and never changes the score or the three printed examples.
 
+### Across books · בין החלקים
+
+[Compare the four books](http://127.0.0.1:8741/#en/cross) · [השוואה בין ארבעת החלקים](http://127.0.0.1:8741/#he/cross) · [Model inventory](cross)
+
+Open **When must intent be spoken?** and change the facts. Each answer addresses the act in its column. **Find agreement** and **Try the counterexample** make a smallest change when one exists. Expand **Try every setting** to select any combination directly. Copy the URL to share the selected facts, or switch languages without losing them.
+
+Select a book pair to narrow the experiments and both indexes. **Shared conditions** compares indexed Hebrew conditions and preserves the role and layer of each reading. Filter by **Opposing terms** to see the six individual reviews. **Cross-references** shows the cited phrase in context. A whole-siman reference opens at its first seif. The Explorer links back to the experiments that quote each passage.
+
+The build verifies the quotations against the local edition and runs Lean. Run `node site/check-cross-browser.cjs` with Playwright and Chromium installed to exercise both languages offline. Set `CROSS_BASE` to a hosted site URL ending in `#` for a deployment check.
+
 ### Machloket Engine · מנוע המחלוקות
 
 [English](http://127.0.0.1:8741/#en/machloket) · [עברית](http://127.0.0.1:8741/#he/machloket) · [Model format and verification](machloket/README.md)
@@ -262,6 +272,7 @@ node site/check.cjs
 node site/check-preview.cjs
 node site/check-beyond.cjs
 node site/check-machloket.cjs
+node site/check-cross.cjs
 node site/check-traces.cjs
 node site/check-community.cjs
 node site/check-studies.cjs

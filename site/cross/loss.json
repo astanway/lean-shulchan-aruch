@@ -1,0 +1,79 @@
+[
+  {
+    "id": "preventing-loss",
+    "title": [
+      "Who can save the crop?",
+      "מי רשאי להציל את היבול?"
+    ],
+    "question": [
+      "May the proposed worker irrigate this field now?",
+      "האם מותר לעובד המוצע להשקות עכשיו את השדה?"
+    ],
+    "principle": [
+      "Test whether the permission to prevent loss travels with the work, whoever does it.",
+      "האם ההיתר למנוע הפסד חל על המלאכה בלי קשר לזהות העושה?"
+    ],
+    "facts": [
+      [
+        "An irrigated field already being watered will deteriorate without water. Otherwise watering a rain-fed field would only improve the yield.",
+        "זהו בית השלחין שהחלו להשקותו והוא ייפסד בלי מים. אחרת מדובר בבית הבעל שההשקיה רק תשביח אותו."
+      ],
+      [
+        "An independent helper will do the work instead of the owner.",
+        "אדם אחר שאינו תלוי בבעל השדה יעשה את המלאכה במקומו."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "oc-537-1",
+        "quote": "בית השלחין (פי' הארץ הצמאה) שהתחיל להשקותה קודם המועד מותר להשקותה",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "During Chol HaMoed the owner is not in mourning. Assume a permitted water supply, no excessive effort and no independent issue of wages.",
+          "בחול המועד הבעלים אינו אבל. מניחים שמקור המים מותר, שאין טרחה יתרה ושאין שאלה נפרדת של שכר."
+        ],
+        "reason": [
+          "The seif distinguishes preventing deterioration from improving yield. We apply that distinction to either worker.",
+          "הסעיף מבחין בין מניעת הפסד להשבחה בלבד. אנו מחילים את ההבחנה על שני העובדים."
+        ],
+        "answers": "nyny",
+        "also": [
+          {
+            "ref": "oc-537-1",
+            "quote": "אבל שדה הבעל שאין משקין אותו אלא להשביחה יותר אסור"
+          }
+        ]
+      },
+      {
+        "ref": "yd-380-4",
+        "quote": "אפי' דבר האבד אסור האבל לעשות בין הוא בין עבדיו ושפחותיו ובניו ובנותיו שמעשה ידיהם שלו",
+        "voice": [
+          "Main text, §§4–5",
+          "גוף הסעיפים ד–ה"
+        ],
+        "setting": [
+          "The owner is in the first three days of mourning outside a festival. An independent helper is available throughout.",
+          "בעל השדה בשלושת הימים הראשונים לאבלו שלא בזמן המועד. בכל המקרים זמין אדם אחר שיכול להשקות."
+        ],
+        "reason": [
+          "The owner may not do the work personally. Section 5 allows another person to do it to prevent loss.",
+          "האבל אינו רשאי לעשות את המלאכה בעצמו. סעיף ה מתיר לעשותה על ידי אחרים למניעת הפסד."
+        ],
+        "answers": "nnny",
+        "also": [
+          {
+            "ref": "yd-380-5",
+            "quote": "אלא אם כן הוא דבר האבד שדבר האבד מותר לאבל לעשות ע\"י אחרים"
+          }
+        ]
+      }
+    ],
+    "limit": [
+      "The owner’s status changes the answer even when the work prevents the same loss. Rema records a further leniency when nobody else can help. That situation is outside this test.",
+      "מעמדו של הבעלים משנה את התשובה גם כשהמלאכה מונעת אותו הפסד. הרמ״א מביא קולא נוספת כשאין מי שיוכל לעזור. מקרה זה מחוץ להשוואה."
+    ]
+  }
+]

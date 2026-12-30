@@ -8,6 +8,20 @@
 
 [ערוך השולחן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/ahs) נבדק בנפרד בכל 213 השאלות. לכל שאלה מצורפים מובאה וקישור לסריקה. מצאנו 17 דיונים מפורשים, 184 מקרים שבהם היישום הוא הסקה שלנו ו־12 דיונים קרובים בלבד. ב[חמש השאלות שחזרנו לעיין בהן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/focus) מוצגים מקורות נוספים, [סריקות ערוך השולחן העתיד, זרעים ג](site/src/heatid-zeraim-iii.pdf) והספקות שנותרו.
 
+## Across books · בין החלקים
+
+[Open the experiments](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross) · [לניסויים בעברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/cross) · [Sources and Lean checks](site/cross) · [Roadmap](ROADMAP.md)
+
+[When must intent be spoken?](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross/words-and-intent/0) Start with an intention kept private. In the selected readings, it can establish tomorrow’s fast during Mincha. Now switch on compelling evidence of the seller’s purpose. Only the land sale changes. Compare the fast, the vow, the betrothal and the sale side by side, then follow each answer back to its Hebrew source.
+
+**14 experiments cover all six book pairings and one four-way comparison.** Across 40 combinations of facts, five analogies hold throughout their stated scope and nine have counterexamples. Lean checks the consequences of the proposed readings and the smallest changes between agreement and disagreement. The interpretations still require scholarly judgment.
+
+Explore [747 pairs with a shared condition](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross/matches) or [189 detected cross-references](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross/refs). The six pairs with opposing terms have individual reviews. A shared phrase alone cannot establish that the acts, people and circumstances coincide.
+
+[מתי צריך לבטא את הכוונה?](https://matanpaul.github.io/lean-shulchan-aruch/#he/cross/words-and-intent/0) השוו קבלת תענית, נדר, קידושין ומכר. סמנו שיש אומדנא דמוכח לכוונת המוכר ובדקו איזו תשובה משתנה. ב־14 ניסויים נבדקו 40 צירופי עובדות. בחמש השוואות נמצאה התאמה בכל המצבים שנבדקו ובתשע נמצאה דוגמה נגדית. לכל ניסוי מצורפים המקורות, גבולות ההשוואה וקובץ Lean.
+
+[Version 1.0](https://github.com/matanpaul/lean-shulchan-aruch/releases/tag/v1.0) preserves the source, the deployed site and a downloadable offline copy at the close of the Machloket Engine review. Across books is the first addition after that snapshot.
+
 ## Machloket Engine · מנוע המחלוקות
 
 [Try the engine](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket) · [למנוע המחלוקות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket) · [Five research phases](ROADMAP.md) · [Models and verification](site/machloket)

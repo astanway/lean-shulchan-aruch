@@ -26,6 +26,7 @@ import study_translations
 import beyond
 import source_traces
 import machloket
+import cross_book
 
 OUT = HERE / "dist"
 TRI = [True, False, None]
@@ -225,6 +226,8 @@ def export():
         (OUT/"data"/(name+".js")).write_text(f"window.library.{name}={payload};\n", encoding="utf8")
     survey, questions = beyond.export(books)
     models = machloket.export(survey, source_traces.ORDER, OUT)
+    cross, cross_index = cross_book.export(books, OUT)
+    emit("cross", cross)
     emit("machloket", models)
     emit("traces", source_traces.export(books, questions))
     emit("beyond", survey)
@@ -238,7 +241,9 @@ def export():
                 group["differing"] += 1
     rules = generate_rules.catalog(books)
     emit("reviews", pair_reviews.export(books, info))
-    emit("meta", dict(beyond=questions, machloket=list(models), traces=source_traces.ORDER, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
+    emit("meta", dict(cross=dict(count=len(cross["tests"]), byRef=cross_index,
+                                titles={k: v["title"] for k, v in cross["tests"].items()}),
+                      beyond=questions, machloket=list(models), traces=source_traces.ORDER, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
                       rules=rules, comparisons=compare_data.export(books),
                       ocStudies=oc_studies.export(), externalStudies=external_studies.export(),
                       ydStudies=yd_studies.export()))

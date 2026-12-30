@@ -1,0 +1,260 @@
+[
+  {
+    "id": "personal-distress",
+    "title": [
+      "Whose discomfort counts?",
+      "בצערו של מי מתחשבים?"
+    ],
+    "question": [
+      "Does the distress meet the stated test for an exception?",
+      "האם הצער עומד בתנאי ההקלה שבסעיף?"
+    ],
+    "principle": [
+      "Known personal sensitivity can take the place of a shared standard of distress.",
+      "רגישות אישית מוכרת יכולה להחליף את המבחן של צער שרבים חשים בו."
+    ],
+    "facts": [
+      [
+        "People ordinarily suffer under these conditions.",
+        "דרך בני אדם להצטער בתנאים האלה."
+      ],
+      [
+        "This person is known to be unusually sensitive.",
+        "ידוע שאדם זה איסטניס."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "oc-640-4",
+        "quote": "ולא יוכל אדם לומר מצטער אני אלא בדבר שדרך בני אדם להצטער בו [טור] ואין המצטער פטור אלא אם ינצל עצמו מן הצער",
+        "voice": [
+          "Rema’s gloss",
+          "הגהת הרמ״א"
+        ],
+        "setting": [
+          "A new smell keeps someone from sleeping in a sukkah built in a suitable place. Sleeping indoors would bring relief.",
+          "ריח שהופיע לאחר הקמת הסוכה במקום ראוי מונע מאדם לישון בה. בבית יוכל לישון בלי צער."
+        ],
+        "reason": [
+          "The gloss asks whether people ordinarily suffer from this cause. On a strict reading of that test, personal sensitivity alone falls short.",
+          "ההגהה בוחנת אם דרך בני אדם להצטער מסיבה זו. בקריאה מצמצמת של תנאי זה אין די ברגישות אישית."
+        ],
+        "answers": "nyny"
+      },
+      {
+        "ref": "yd-381-3",
+        "quote": "ולא כל מי שאומר אסטניס אני מתירין לו אלא דוקא שהוא ידוע שהוא אסטניס ומתנהג בנקיות ואם לא ירחץ יצטער הרבה ויבא לידי מיחוש",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "A mourner accustomed to keeping clean seeks to bathe during the first week. Going without a bath would cause severe distress and physical discomfort.",
+          "אבל המקפיד על ניקיונו מבקש לרחוץ את כל גופו בשבעה. בלי רחיצה יצטער הרבה ויבוא לידי מיחוש."
+        ],
+        "reason": [
+          "The exception for an unusually sensitive mourner requires that sensitivity to be known. A claim or a common reaction alone falls short.",
+          "להיתר של אסטניס דרוש שיהיה ידוע כאסטניס. אמירה בלבד או צער המשותף לרבים אינם ממלאים תנאי זה."
+        ],
+        "answers": "nnyy"
+      }
+    ],
+    "limit": [
+      "Try a known sensitivity that others do not share. We test only these two grounds for relief and set aside illness and other exemptions.",
+      "נסו רגישות מוכרת שאינה נחלת הרבים. ההשוואה מוגבלת לשני הנימוקים הללו ואינה עוסקת בחולי או בפטורים אחרים."
+    ]
+  },
+  {
+    "id": "habit-and-aversion",
+    "title": [
+      "Usually or always?",
+      "בדרך כלל או תמיד?"
+    ],
+    "question": [
+      "Does the person's sensitivity change the usual result?",
+      "האם רגישותו של האדם משנה את הדין הרגיל?"
+    ],
+    "principle": [
+      "A settled habit suffices even when the person occasionally departs from it.",
+      "די בהרגל קבוע גם אם האדם חורג ממנו לפעמים."
+    ],
+    "facts": [
+      [
+        "The person occasionally makes an exception to the habit.",
+        "האדם חורג מדי פעם מהרגלו."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "oc-181-10",
+        "quote": "אדם שהוא אסטניס ורגיל ליטול ידיו אחר הסעודה לדידיה הוו ידים מזוהמות וצריך ליטול ידיו קודם ברכת המזון",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "In a community where some omit the final handwashing, a sensitive diner habitually washes after eating. An exception means sometimes skipping that wash.",
+          "במקום שיש הנוהגים שלא ליטול מים אחרונים, סועד אסטניס רגיל ליטול ידיו אחרי האוכל. החריגה היא ויתור על הנטילה לפעמים."
+        ],
+        "reason": [
+          "The text treats the diner's hands as soiled and requires washing before grace. We read “habitually” as compatible with an occasional lapse.",
+          "ידיו נחשבות מזוהמות לגביו, ולכן עליו ליטול אותן לפני ברכת המזון. לפי קריאתנו גם מי שמדלג לעיתים עדיין נקרא רגיל."
+        ],
+        "answers": "yy"
+      },
+      {
+        "ref": "cm-233-1",
+        "quote": "המקח קיים ומחזיר לו אונאתו אא\"כ ידוע שהלוקח איסטניס שאינו אוכל כלל בשר איל שאינו מסורס",
+        "voice": [
+          "Rema’s gloss",
+          "הגהת הרמ״א"
+        ],
+        "setting": [
+          "A buyer known to avoid meat from uncastrated rams receives it in place of meat from a castrated ram. An exception means sometimes eating the unwanted kind.",
+          "קונה הידוע כמי שנמנע מבשר איל שאינו מסורס קיבל בשר כזה בחזקת בשר איל מסורס. החריגה היא שהקונה אוכל לפעמים גם בשר איל שאינו מסורס."
+        ],
+        "reason": [
+          "The sale normally stands with repayment of the overcharge. The stated exception requires a buyer known never to eat this meat.",
+          "בדרך כלל המקח קיים ומחזירים לקונה את האונאה. החריג המפורש דורש שיהיה ידוע שאין הקונה אוכל בשר זה כלל."
+        ],
+        "answers": "yn"
+      }
+    ],
+    "limit": [
+      "The two passages use different measures of sensitivity. The sale comparison asks only whether the stated exception applies and leaves the precise remedy aside.",
+      "הסעיפים מודדים רגישות בדרכים שונות. במכר נבדקת רק תחולת החריג, בלי לקבוע את הסעד המדויק."
+    ]
+  },
+  {
+    "id": "wedding-quorum",
+    "title": [
+      "A tenth at the wedding meal",
+      "עשירי בסעודת חתונה"
+    ],
+    "question": [
+      "Does the group have the required ten?",
+      "האם יש כאן מניין של עשרה?"
+    ],
+    "principle": [
+      "Anyone who completes ten for the invitation to grace also completes ten for the wedding blessings.",
+      "מי שמשלים לעשרה בזימון משלים לעשרה גם בברכת חתנים."
+    ],
+    "facts": [
+      [
+        "A boy below thirteen who understands whom they bless joins the meal.",
+        "מצטרף לסעודה ילד מתחת לגיל שלוש עשרה היודע למי מברכים."
+      ],
+      [
+        "Another eligible adult man joins the meal.",
+        "מצטרף לסעודה עוד איש גדול הכשר למניין."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "oc-199-10",
+        "quote": "קטן שהגיע לעונת הפעוטות ויודע למי מברכין מזמנין עליו ומצטרף בין לשלשה בין לעשרה",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "Nine eligible adult men including the groom eat bread together, as do any who join. The boy has reached the age of practical understanding called pe’utot.",
+          "תשעה גברים גדולים הכשרים למניין ובהם החתן אוכלים פת יחד, וכך עושים גם המצטרפים. הילד הגיע לעונת הפעוטות."
+        ],
+        "reason": [
+          "For zimun the main text counts this boy toward ten. Rema records a custom excluding him, which would change the result when only the boy joins.",
+          "לזימון גוף הסעיף מצרף ילד כזה לעשרה. הרמ״א מביא מנהג שלא לצרפו, ולפיו התוצאה משתנה כשהילד לבדו מצטרף."
+        ],
+        "answers": "nyyy",
+        "also": [
+          {
+            "ref": "oc-199-10",
+            "quote": "הגה וי\"א דאין מצרפין אותו כלל עד שיהא בן שלש עשרה שנה"
+          }
+        ]
+      },
+      {
+        "ref": "eh-62-4",
+        "quote": "אין מברכים ברכת חתנים אלא בעשרה גדולים ובני חורין וחתן מן המנין בין כשאומרים אותה בשעת נשואין בין כשאומרים אותה אחר ברכת המזון",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "The same diners consider the full wedding blessings after grace. Assume all other requirements are met.",
+          "אותם סועדים מבקשים לברך את כל שבע הברכות לאחר ברכת המזון. מניחים שכל שאר התנאים מתקיימים."
+        ],
+        "reason": [
+          "The groom counts among the nine. A tenth adult is needed for the full blessings, regardless of the boy's understanding.",
+          "החתן נמנה עם התשעה. לכל הברכות נדרש עשירי גדול, גם אם הילד יודע למי מברכים."
+        ],
+        "answers": "nnyy"
+      }
+    ],
+    "limit": [
+      "The same meal can support a zimun of ten under the main reading while falling short for the full wedding blessings. Asher Bara alone has a separate threshold.",
+      "באותה סעודה ייתכן זימון בעשרה לפי גוף הסעיף בלי מניין לשבע ברכות. לברכת אשר ברא לבדה דין נפרד."
+    ]
+  },
+  {
+    "id": "washing-for-cleanliness",
+    "title": [
+      "Washing away dirt",
+      "רחיצה להסרת לכלוך"
+    ],
+    "question": [
+      "May the person wash their hands with hot water?",
+      "האם מותר לרחוץ את הידיים בחמין?"
+    ],
+    "principle": [
+      "Removing dirt can permit a wash that would otherwise be forbidden for pleasure.",
+      "הסרת לכלוך יכולה להתיר רחיצה שאסורה לשם תענוג."
+    ],
+    "facts": [
+      [
+        "The hands are soiled and the person washes only to remove the dirt.",
+        "הידיים מלוכלכות והרחיצה נועדה רק להסרת הלכלוך."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "oc-613-1",
+        "quote": "ואם היו ידיו או רגליו או שאר גופו מלוכלכי' בטיט או בצואה או שנטף דם מחוטמו מותר לרחצם שלא אסרו אלא רחיצה של תענוג",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "On Yom Kippur a person wants to wash for pleasure unless there is mud and filth to remove.",
+          "ביום הכיפורים אדם רוצה לרחוץ לתענוג, אלא אם כן עליו להסיר טיט וצואה מידיו."
+        ],
+        "reason": [
+          "Even dipping a finger for pleasure is forbidden. The passage permits washing the soiled areas.",
+          "אפילו הושטת אצבע למים לשם תענוג אסורה. הסעיף מתיר לרחוץ את המקומות המלוכלכים."
+        ],
+        "answers": "ny"
+      },
+      {
+        "ref": "yd-381-1",
+        "quote": "אבל פניו ידיו ורגליו בחמין אסור בצונן מותר ואם היה מלוכלך בטיט וצואה רוחץ כדרכו ואינו חושש",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "During the first week of mourning the same choice arises between washing for pleasure and removing mud and filth.",
+          "בימי השבעה עולה אותה בחירה בין רחיצה לתענוג ובין הסרת טיט וצואה."
+        ],
+        "reason": [
+          "The main text bars washing clean hands in hot water for pleasure and allows ordinary washing to remove the dirt.",
+          "גוף הסעיף אוסר לרחוץ ידיים נקיות בחמין לתענוג ומתיר רחיצה כרגיל להסרת הלכלוך."
+        ],
+        "answers": "ny"
+      }
+    ],
+    "limit": [
+      "The parallel depends on hot water. For clean hands the main text on mourning permits cold water, while Yom Kippur still bars washing for pleasure.",
+      "ההקבלה תלויה בחום המים. בידיים נקיות גוף הסעיף באבלות מתיר צונן, וביום הכיפורים גם רחיצה בצונן לתענוג אסורה."
+    ]
+  }
+]

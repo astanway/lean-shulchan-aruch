@@ -1,0 +1,24 @@
+{
+  "id": "words-and-intent",
+  "title": ["When must intent be spoken?", "מתי צריך לבטא את הכוונה?"],
+  "question": ["Does the person’s intention take effect in this case?", "האם כוונתו של האדם מועילה במקרה הזה?"],
+  "principle": ["Compare accepting a fast, making a vow, accepting betrothal despite a failed condition and undoing a sale. Start with a decision kept private.", "השוו קבלת תענית, נדר, הסכמה לקידושין למרות תנאי שלא התקיים וביטול מכר. התחילו בכוונה שנשארה בלב."],
+  "facts": [
+    ["In each case the person expresses the intention aloud at the relevant time.", "בכל מקרה האדם מבטא את כוונתו בפיו בשעה הקובעת."],
+    ["In the land sale alone, compelling circumstances establish the seller’s purpose.", "במכירת הקרקע בלבד יש אומדנא דמוכח לכוונת המוכר."]
+  ],
+  "projections": [["silent-commitment", 0], ["silent-commitment", 1], ["spoken-reservation", 1]],
+  "sale": {
+    "ref": "cm-207-3",
+    "quote": "מי שמכר חצירו או שדהו ופירש בשעת המכירה שהוא מוכר כדי לילך למקום פלוני",
+    "also": [
+      {"ref":"cm-207-3","quote":"ה\"ז מחזיר לו הדמים ותחזור לו הקרקע שהרי פירש שאינו מוכר אלא לעשות דבר פלוני" },
+      {"ref":"cm-207-4","quote":"כיון דבשעת המכירה לא אמר אינו חוזר: הגה מיהו אי איכא אומדנא דמוכח נתבטל המקח"}
+    ],
+    "voice": ["Main text §§3–4 and Rema’s exception", "גוף הסעיפים ג–ד וחריג הרמ״א"],
+    "setting": ["A seller parts with a field solely to finance a move that falls through. The question is whether that purpose lets him return the money and recover the field.", "אדם מוכר שדה רק כדי לעבור למקום אחר ולבסוף המעבר נמנע. השאלה היא אם מטרתו מאפשרת לו להשיב את המעות ולקבל את השדה בחזרה."],
+    "reason": ["Declaring the purpose at the sale makes it function as a condition. Private intent ordinarily falls short. Rema accepts a compelling inference even without the declaration.", "פירוש מטרת המכר בשעת המכירה מועיל כתנאי. כוונה בלב לבדה אינה מספיקה. הרמ״א מכיר באומדנא דמוכח גם בלי אמירה."],
+    "answers":"nyyy"
+  },
+  "limit": ["A Yes means a different consequence in each column. The fast is accepted, the bread vow binds, the betrothal stands, or the seller recovers the field. The evidence switch applies only to this sale. In the betrothal case, the man must hear her express acceptance and remain silent.", "התוצאה של ״כן״ שונה בכל טור. התענית התקבלה, הנדר על הפת חל, הקידושין חלו או השדה חוזר למוכר. האומדנא נבדקת רק במכר זה. בקידושין מדובר באיש ששמע את הסכמתה המפורשת ושתק."]
+}

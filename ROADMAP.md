@@ -4,7 +4,9 @@
 
 ## Five research phases · חמשת שלבי המחקר
 
-The edition and its import remain independent of every hypothesis below. Keep the Hebrew witness, attribution, evidence type, assumptions and unresolved cases visible throughout. Phase 1 is implemented. Phases 2–5 are proposals.
+The edition and its import remain independent of every hypothesis below. Keep the Hebrew witness, attribution, evidence type, assumptions and unresolved cases visible throughout. [Version 1.0](https://github.com/matanpaul/lean-shulchan-aruch/releases/tag/v1.0) freezes phase 1 at source tag `v1.0` and site tag `v1.0-pages`. The release includes an offline ZIP. The research leads below remain on record. Reopen evidence questions when a specific new witness or a materially different argument emerges.
+
+The first post-release milestone implements phase 2. Phases 3–5 remain proposals.
 
 ### 1. Machloket Engine · מנוע המחלוקות
 
@@ -18,9 +20,13 @@ The [20-case review](site/machloket/README.md#open-answers-revisited) revisited 
 
 ### 2. Compare principles across books · עקרונות משותפים
 
-Start with מצטער and איסטניס. Identify when a personal experience matters and when the text calls for a shared standard. Then compare majority in monetary disputes and prohibitions, presumptions about marriage, ownership and impurity, and the relationship between דברים שבלב and אומדנא.
+[Across books](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross) · [בין החלקים](https://matanpaul.github.io/lean-shulchan-aruch/#he/cross) · [Model inventory and checks](site/cross)
 
-For each proposal, link the seifim and sources, declare which facts correspond and try a counterexample. Publish a shared Lean statement only with its domain restrictions. Keep at least one failed analogy alongside the successful examples.
+**Implemented.** Thirteen pairwise experiments cover all six pairings. They test personal standards such as מצטער and איסטניס, majority and prior status, declarations, conditions, and preventing loss. A [four-way experiment](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross/words-and-intent/2) isolates the role of speech and אומדנא. Five comparisons agree throughout their stated scope. Nine have counterexamples. The playground exposes all 40 settings, smallest changes where possible, Hebrew passages, assumptions and standalone Lean checks.
+
+**Discovery.** Searching 61,140 readings found 145 complete conditions shared between books and 747 pairs of readings. We reviewed the six pairs with opposing terms individually. One prompted [a test of who may irrigate a field](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross/preventing-loss/1). The citation index separately records 189 references, of which 38 specify a seif.
+
+**Next research steps.** Trace dependencies from individual claims through the 38 specific references first. Label each edge as an explicit citation, reported position or proposed analogy. Test how conclusions change when a reader replaces a premise, such as the main text’s quorum rule with the custom reported by Rema in OC 199:10. Record competing models alongside the original, then connect them to dated witnesses and independent review in phases 3 and 4.
 
 ### 3. Map the history of each reading · תולדות השיטות
 

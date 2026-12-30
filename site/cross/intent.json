@@ -1,0 +1,262 @@
+[
+  {
+    "id": "proof-of-intent",
+    "title": [
+      "Can circumstances undo an act?",
+      "האם אומדנא יכולה לבטל מעשה?"
+    ],
+    "question": [
+      "Can the inference about unspoken intent defeat the apparent result?",
+      "האם אומדנא בדבר כוונה שלא נאמרה יכולה לבטל את התוצאה הנראית לעין?"
+    ],
+    "principle": [
+      "Test whether compelling evidence of private intent carries the same weight in a sale and in betrothal.",
+      "נבדוק אם לאומדנא דמוכח יש אותו משקל במכר ובקידושין."
+    ],
+    "facts": [
+      [
+        "The surrounding evidence is compelling.",
+        "הנסיבות עולות לכדי אומדנא דמוכח."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "cm-207-4",
+        "quote": "כיון דבשעת המכירה לא אמר אינו חוזר: הגה מיהו אי איכא אומדנא דמוכח נתבטל המקח",
+        "voice": [
+          "Main text and Rema’s gloss",
+          "גוף הסעיף והגהת הרמ״א"
+        ],
+        "setting": [
+          "A seller has a particular purpose in mind but states no condition at the sale. The plan fails.",
+          "למוכר מטרה מסוימת והוא אינו מפרש אותה בשעת המכר. לבסוף התוכנית אינה יוצאת לפועל."
+        ],
+        "reason": [
+          "The main text holds the seller to the sale even when the purpose seems apparent. Rema makes an exception for a compelling inference.",
+          "לפי גוף הסעיף אין המוכר חוזר בו גם כשנראה שמכר לשם אותה מטרה. הרמ״א מבטל את המקח כשיש אומדנא דמוכח."
+        ],
+        "answers": "ny"
+      },
+      {
+        "ref": "eh-42-1",
+        "quote": "ואין הולכין בענין קידושין אחר אומדנות והוכחות המוכיחות שלא כיוונה לשם קידושין",
+        "voice": [
+          "Rema’s gloss",
+          "הגהת הרמ״א"
+        ],
+        "setting": [
+          "She asked him to betroth her. He threw the betrothal money into her lap with the declaration, and she immediately shook it off and said she had been joking.",
+          "היא ביקשה שיקדש אותה. הוא זרק כסף קידושין לחיקה ואמר לה שהיא מקודשת לו. מיד ניערה את בגדיה וטענה שהתכוונה לשחוק."
+        ],
+        "reason": [
+          "In this case Rema upholds the betrothal even when the circumstances support her account. Strengthening that inference alone does not change his answer.",
+          "במקרה זה הרמ״א מקיים את הקידושין גם כשהנסיבות תומכות בדבריה. חיזוק האומדנא לבדו אינו משנה את התוצאה."
+        ],
+        "answers": "nn"
+      }
+    ],
+    "limit": [
+      "The comparison changes only the strength of an inference. Betrothal against her will and payment of an existing debt have separate rules in the same seif.",
+      "ההשוואה משנה רק את עוצמת האומדנא. באותו סעיף נידונו בנפרד קידושין בעל כורחה ופירעון חוב קיים."
+    ]
+  },
+  {
+    "id": "whose-condition",
+    "title": [
+      "Who set the condition?",
+      "מי קבע את התנאי?"
+    ],
+    "question": [
+      "Does the conditional act take effect?",
+      "האם המעשה המותנה חל?"
+    ],
+    "principle": [
+      "For a valid condition agreed at the outset, test whether fulfillment decides the outcome regardless of who proposed it.",
+      "בתנאי תקף שהוסכם עליו מראש נבדוק אם קיומו מכריע בלי תלות בזהות המתנה."
+    ],
+    "facts": [
+      [
+        "The condition was fulfilled.",
+        "התנאי התקיים."
+      ],
+      [
+        "The recipient set the condition.",
+        "הצד המקבל התנה את התנאי."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "eh-38-1",
+        "quote": "המקדש על תנאי אם נתקיים התנאי מקודשת ואם לאו אינה מקודשת בין שיהיה התנאי מן האיש בין שיהיה מן האשה",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "He gives her the betrothal money before witnesses. Either she, as recipient, or he, as giver, specifies a valid condition.",
+          "הוא נותן לה כסף קידושין בפני עדים. התנאי תקף, בין שהתנתה אותו האישה המקבלת ובין שהתנה אותו האיש הנותן."
+        ],
+        "reason": [
+          "She is betrothed if the condition is met. The text expressly gives the same result when either party set it.",
+          "היא מקודשת אם התקיים התנאי. הסעיף משווה בפירוש בין תנאי שלה לתנאי שלו."
+        ],
+        "answers": "nyny"
+      },
+      {
+        "ref": "cm-207-1",
+        "quote": "אם נתקיימו התנאים נקנה הדבר שהוקנה ואם לא נתקיים התנאי לא קנה וכבר נתבאר משפטי התנאי בטור אבן העזר",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "The parties perform a valid act of acquisition. The buyer as recipient or the seller as giver set a feasible condition from the start.",
+          "הצדדים עשו מעשה קניין תקף. את התנאי שניתן לקיימו הציב מראש הקונה המקבל או המוכר הנותן."
+        ],
+        "reason": [
+          "The buyer acquires the property if the condition is met. The seif includes both parties and points to Tur, Even HaEzer for the rules of conditions.",
+          "הקונה זוכה בנכס אם התקיים התנאי. הסעיף כולל תנאי של כל אחד מהצדדים ומפנה לטור אבן העזר לדיני תנאים."
+        ],
+        "answers": "nyny",
+        "also": [
+          {
+            "ref": "cm-207-1",
+            "quote": "והתנה תנאים שאפשר לקיימם בין שהתנה המקנה בין שהתנה הקונה"
+          }
+        ]
+      }
+    ],
+    "limit": [
+      "Both acts are otherwise complete. An assurance the seller adds late for the buyer’s benefit can raise a separate question about whether it ever became a condition.",
+      "בשני הצדדים המעשה שלם מכל בחינה אחרת. כשמוכר מוסיף באיחור הבטחה לטובת הקונה יש לברר בנפרד אם היא בכלל נעשתה לתנאי."
+    ]
+  },
+  {
+    "id": "spoken-reservation",
+    "title": [
+      "A reservation kept private",
+      "הסתייגות שנשארה בלב"
+    ],
+    "question": [
+      "Does the reservation change what the stated terms would produce?",
+      "האם ההסתייגות משנה את התוצאה העולה מן הדברים שנאמרו?"
+    ],
+    "principle": [
+      "Compare a private reservation with one clearly expressed at the relevant time.",
+      "נשווה בין הסתייגות שבלב להסתייגות שנאמרה במפורש במועד הקובע."
+    ],
+    "facts": [
+      [
+        "The reservation was stated aloud in time.",
+        "ההסתייגות נאמרה בקול במועד הקובע."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "yd-211-1",
+        "quote": "שהוציא תחילה בשפתיו לומר שלא יהא נדר אבל אם חשב כך בלבו הוי דברים שבלב ואינם מבטלים הנדר שהוציא בשפתיו",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "Before making a particular vow, a person decides that this vow should have no force. Does that person say so before making the vow?",
+          "לפני נדר מסוים אדם מתכוון שנדר זה לא יחול. נבדוק אם אמר זאת בפירוש לפני שנדר."
+        ],
+        "reason": [
+          "A clear prior declaration blocks this vow. A silent reservation leaves the spoken vow in force.",
+          "אמירה מפורשת מראש מונעת את חלות הנדר הזה. מחשבה בלבד משאירה את הנדר שביטא בשפתיו בתוקפו."
+        ],
+        "answers": "ny"
+      },
+      {
+        "ref": "eh-38-24",
+        "quote": "אפילו אמרה בלבי היה להתקדש לו אפילו לא יתקיים התנאי אינה מקודשת",
+        "voice": [
+          "Main text and Rema’s gloss",
+          "גוף הסעיף והגהת הרמ״א"
+        ],
+        "setting": [
+          "He makes betrothal conditional on being wealthy and turns out to be poor. She would accept him either way. If she says so at betrothal, he hears and remains silent.",
+          "הוא מקדש אותה על מנת שהוא עשיר ונמצא עני. היא מוכנה להתקדש בכל מקרה. אם היא אומרת זאת בשעת הקידושין, הוא שומע ושותק."
+        ],
+        "reason": [
+          "His condition failed. Her private willingness cannot save the betrothal. Rema allows it to stand when she spoke expressly and he heard and remained silent.",
+          "התנאי שלו לא התקיים. רצונה שבלב אינו מועיל לקידושין. לפי הרמ״א הם חלים כשאמרה בפירוש והוא שמע ושתק."
+        ],
+        "answers": "ny",
+        "also": [
+          {
+            "ref": "eh-38-24",
+            "quote": "הגה אא\"כ אמרה כן בפירוש בשעת הקדושין ושמע הבעל ושתק"
+          }
+        ]
+      }
+    ],
+    "limit": [
+      "A Yes means the reservation changes the outcome. It prevents the vow but preserves the betrothal. The timing and the other party’s response are specific to each case.",
+      "תשובת כן פירושה שההסתייגות משנה את התוצאה. היא מונעת את הנדר ומקיימת את הקידושין. לכל מקרה דרישות משלו לגבי המועד ותגובת הצד השני."
+    ]
+  },
+  {
+    "id": "silent-commitment",
+    "title": [
+      "Can a decision bind without words?",
+      "האם החלטה שבלב מחייבת?"
+    ],
+    "question": [
+      "Does this person’s commitment take effect?",
+      "האם הקבלה של אדם זה חלה?"
+    ],
+    "principle": [
+      "Test whether a deliberate commitment always needs spoken words.",
+      "נבדוק אם כל קבלה מכוונת טעונה ביטוי בשפתיים."
+    ],
+    "facts": [
+      [
+        "The person voiced the intended commitment.",
+        "האדם ביטא בשפתיו את מה שקיבל בלבו."
+      ]
+    ],
+    "sides": [
+      {
+        "ref": "oc-562-6",
+        "quote": "ואם לא הוציא בפיו אם הרהר בלבו שהוא מקבל תעני' למחר הוי קבלה והוא שיהרהר כן בשעת תפלת המנחה",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "At Mincha the person firmly accepts a private fast for tomorrow. If spoken, the acceptance uses the stated formula in the prayer’s designated place.",
+          "בשעת תפילת מנחה אדם גומר בלבו לקבל תענית יחיד למחר. אם הוא מבטא זאת בפיו, הוא אומר את הנוסח במקום שנקבע בתפילה."
+        ],
+        "reason": [
+          "The passage recognizes both spoken acceptance and a firm decision in the heart at this particular time.",
+          "הסעיף מכיר הן בקבלה בפה הן בקבלה בלב בזמן זה."
+        ],
+        "answers": "yy"
+      },
+      {
+        "ref": "yd-210-1",
+        "quote": "אין הנדר חל עד שיוציא בשפתיו ויהיו פיו ולבו שוים",
+        "voice": [
+          "Main text",
+          "גוף הסעיף"
+        ],
+        "setting": [
+          "A person intends an ordinary vow against eating wheat bread. If spoken, the vow uses valid wording that matches the intention.",
+          "אדם מתכוון לאסור על עצמו פת חיטים בנדר רגיל. אם הוא נודר בפיו, הלשון תקפה ומתאימה לכוונתו."
+        ],
+        "reason": [
+          "The vow requires words and agreement between speech and intention. Intention alone leaves the bread permitted under this proposed vow.",
+          "הנדר טעון ביטוי בשפתיים והתאמה בין הפה ללב. כשהייתה מחשבה בלבד, פת החיטים נשארת מותרת מצד נדר זה."
+        ],
+        "answers": "ny"
+      }
+    ],
+    "limit": [
+      "The silent acceptance concerns tomorrow’s private fast during Mincha. Extending it to an ordinary food vow would erase the speech requirement in Yoreh De’ah.",
+      "הקבלה בלב עוסקת בתענית יחיד למחר בשעת מנחה. החלתה על נדר רגיל בענייני אכילה תבטל את דרישת הביטוי בשפתיים שביורה דעה."
+    ]
+  }
+]
