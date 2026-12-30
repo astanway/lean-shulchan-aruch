@@ -1,0 +1,882 @@
+{
+  "eh-119-7": {
+    "question": [
+      "Does the cited precedent call for separate neighborhoods on these facts?",
+      "האם לפי המקור הנדון יש להפריד בין השכונות בנסיבות אלו?"
+    ],
+    "sources": [
+      {
+        "ref": "Teshuvot HaRivash 265:2",
+        "he": "שו״ת הריב״ש רסה, השאלה",
+        "quote": "והיא הבינה כונתו כי היתה לרעה ולא רצתה לעלות",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.265.2"
+      },
+      {
+        "ref": "Teshuvot HaRivash 265:3",
+        "he": "שו״ת הריב״ש רסה, התשובה",
+        "quote": "וכן שלא ידורו בשכונה אחת וכן אם מוחזק בעיניכם בחשוד על העריות",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.265.3"
+      },
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Even HaEzer 178:25",
+        "he": "ביאור הגר״א אה״ע קעח כה",
+        "quote": "והא ההיא דהוה חליף כו' מידם כו'",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Even_HaEzer.178.25"
+      },
+      {
+        "ref": "Rashi on Kiddushin 12b:9:2",
+        "he": "רש״י קידושין יב ע״ב",
+        "quote": "מידם הות דיימא חמתיה מיניה - חשדוה ממנו",
+        "url": "https://www.sefaria.org/Rashi_on_Kiddushin.12b.9.2"
+      },
+      {
+        "ref": "Rashi on Ketubot 28a:6:3",
+        "he": "רש״י כתובות כח ע״א",
+        "quote": "דגייסי בהדדי - מכירין זה את זה ברמיזות וקריצות",
+        "url": "https://www.sefaria.org/Rashi_on_Ketubot.28a.6.3"
+      },
+      {
+        "ref": "Shulchan Arukh, Even HaEzer 178:20",
+        "he": "שו״ע אה״ע קעח כ",
+        "quote": "שלא ידבר עמה כלל ושלא ידורו בשכונה אחת",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Even_HaEzer.178.20"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 178:32",
+        "he": "ערוך השולחן אה״ע קעח לב",
+        "quote": "ואם עתה דרים בשכונה אחת תרחיק היא משכונה זה",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.178.32"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 178:32",
+        "he": "ערוך השולחן אה״ע קעח לב",
+        "quote": "ואיך נכופו להרחיק והרי מכחישה",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.178.32"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 178:32",
+        "he": "ערוך השולחן אה״ע קעח לב",
+        "quote": "ראוי לגעור בו בנזיפה ולאיים עליו ולהרחיקו משכונתה",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.178.32"
+      },
+      {
+        "ref": "Teshuvot HaRivash 265:3",
+        "he": "ריב״ש רסה",
+        "quote": "ראוי לגעור בו בנזיפה ולאיים עליו",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.265.3"
+      },
+      {
+        "ref": "Beit Shmuel 11:9",
+        "he": "בית שמואל אה״ע יא ט",
+        "quote": "הקול צריך להיות מצד אחר ולא מחמת ע\"כ",
+        "url": "https://www.sefaria.org/Beit_Shmuel.11.9"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 11:5",
+        "he": "ערוך השולחן אה״ע יא ה",
+        "quote": "צריך שיצא הקול שלא מחמת העידי כיעור",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.11.5"
+      },
+      {
+        "ref": "Beit Shmuel 11:12",
+        "he": "בית שמואל אה״ע יא יב",
+        "quote": "וקול מחמת אויבים אפי' לכתחל' מותרת לנחשד",
+        "url": "https://www.sefaria.org/Beit_Shmuel.11.12"
+      },
+      {
+        "ref": "Teshuvot Rabbi Akiva Eiger 99:2",
+        "he": "תשובות רעק״א צט",
+        "quote": "משא\"כ אם א' כבר היה שם לעשות צרכיו",
+        "url": "https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.99.2"
+      },
+      {
+        "ref": "Chelkat Mechokek 11:3",
+        "he": "חלקת מחוקק אה״ע יא ג",
+        "quote": "או דילמ' לא חיישינן רק במקום סתירה",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.11.3"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Even HaEzer 11:6",
+        "he": "פתחי תשובה אה״ע יא ו",
+        "quote": "ועוברים ושבים מצויים בעיר הגדולה כולה ושומריה של העיר סובבים תמיד",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Even_HaEzer.11.6"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Even HaEzer 11:8",
+        "he": "פתחי תשובה אה״ע יא ח",
+        "quote": "ונועדו יחדיו לכנוס למקום הזה וניכר דעצת זימה ביניהם",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Even_HaEzer.11.8"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 11:7",
+        "he": "ערוך השולחן אה״ע יא ז",
+        "quote": "דענין הכיעור הוא לפי ראות עיני ב\"ד",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.11.7"
+      },
+      {
+        "ref": "Teshuvot Rabbi Akiva Eiger 100:2",
+        "he": "תשובות רעק״א ק (בית מאיר)",
+        "quote": "אלא כל שסגרו במנעול הוי כיעור",
+        "url": "https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.100.2"
+      },
+      {
+        "ref": "Teshuvot Rabbi Akiva Eiger 101:21",
+        "he": "תשובות רעק״א קא",
+        "quote": "ולא מצינו דסגירה לחוד משוי לכיעור",
+        "url": "https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.101.21"
+      },
+      {
+        "ref": "Teshuvot Rabbi Akiva Eiger 102:1",
+        "he": "תשובות רעק״א קב (בית מאיר)",
+        "quote": "העתקתי לו הסמ\"ג ששינה לפרש לשון הרמב\"ם דסגירת מנעול",
+        "url": "https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.102.1"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 11:11",
+        "he": "ערוך השולחן אה״ע יא יא",
+        "quote": "לא ידורו ביחד אפילו במבוי אחד",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.11.11"
+      },
+      {
+        "ref": "Chelkat Mechokek 119:20",
+        "he": "חלקת מחוקק אה״ע קיט כ",
+        "quote": "שאין יכולין לילך דרך חצר אחר אלא דרך המבוי",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.119.20"
+      },
+      {
+        "ref": "Chelkat Mechokek 119:21",
+        "he": "חלקת מחוקק אה״ע קיט כא",
+        "quote": "ובפרט לפרקים כשבעלה השני הולך לדרכו",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.119.21"
+      },
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Even HaEzer 119:14",
+        "he": "באר היטב אה״ע קיט יד",
+        "quote": "הח\"מ כ' דאין להקל ע\"ש",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Even_HaEzer.119.14"
+      },
+      {
+        "ref": "Shulchan Arukh, Choshen Mishpat 28:1",
+        "he": "רמ״א חו״מ כח א",
+        "quote": "או בדבר איסור ואפרושי מאיסורא",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.28.1"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 28:7",
+        "he": "פתחי תשובה חו״מ כח ז",
+        "quote": "אפי' אם יש ספק אם יאמינו דבריו",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.28.7"
+      },
+      {
+        "ref": "Noda BiYehudah I, Orach Chaim 35:14",
+        "he": "נודע ביהודה קמא או״ח לה",
+        "quote": "והיינו אפילו אם יש ספק אם יאמינו דבריו",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Orach_Chaim.35.14"
+      },
+      {
+        "ref": "Noda BiYehudah I, Orach Chaim 35:16",
+        "he": "נודע ביהודה קמא או״ח לה",
+        "quote": "שהנואף יגיד רק לבעל האשה בהצנע",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Orach_Chaim.35.16"
+      },
+      {
+        "ref": "Arukh HaShulchan, Choshen Mishpat 28:22",
+        "he": "ערוך השולחן חו״מ כח כב",
+        "quote": "אלא להשקיט הריב ולהורות כפי צורך הענין",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Choshen_Mishpat.28.22"
+      },
+      {
+        "ref": "Shulchan Arukh, Even HaEzer 119:10",
+        "he": "שולחן ערוך אה״ע קיט י",
+        "quote": "ואם היה לבו גס בה אף מן האירוסין אסור",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Even_HaEzer.119.10"
+      },
+      {
+        "ref": "Rashi on Ketubot 28a:6:3",
+        "he": "רש״י כתובות כח ע״א",
+        "quote": "מכירין זה את זה ברמיזות וקריצות",
+        "url": "https://www.sefaria.org/Rashi_on_Ketubot.28a.6.3"
+      },
+      {
+        "ref": "Shita Mekubetzet on Ketubot 28a:4",
+        "he": "ר׳ יהונתן בשיטה מקובצת כתובות כח ע״א",
+        "quote": "שאנו מכירין בהן שאין מתביישין זה מזה",
+        "url": "https://www.sefaria.org/Shita_Mekubetzet_on_Ketubot.28a.4"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 119:34",
+        "he": "ערוך השולחן אה״ע קיט לד",
+        "quote": "אם ידוע שהיו רגילין ביחד ולבו גס בה",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.119.34"
+      },
+      {
+        "ref": "Beit Yosef, Even HaEzer 119:18:1",
+        "he": "בית יוסף אה״ע קיט יח בשם שו״ת הרשב״א רט",
+        "quote": "מחמת שהיתה אוכלת על שלחנו בעוד בעלה חי וכן לאחר מיתתו",
+        "url": "https://www.sefaria.org/Beit_Yosef%2C_Even_HaEzer.119.18.1"
+      },
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Even HaEzer 157:10",
+        "he": "באר היטב אה״ע קנז י בשם מהר״ם לובלין קלא",
+        "quote": "אפ' היו אוכלים זה עם זה מותר לדור זה עם זה",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Even_HaEzer.157.10"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Even HaEzer 157:16",
+        "he": "פתחי תשובה אה״ע קנז טז",
+        "quote": "דוקא דגייסי אהדדי בקירוב דעת וחבה",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Even_HaEzer.157.16"
+      },
+      {
+        "ref": "Arukh HaShulchan, Even HaEzer 157:27",
+        "he": "ערוך השולחן אה״ע קנז כז",
+        "quote": "ולכן אם לבו גס בה אסורים לדור בחצר אחד",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.157.27"
+      },
+      {
+        "ref": "Responsa Maharam of Padua 16:1",
+        "he": "שו״ת מהר״ם פדואה טז",
+        "quote": "אכן היכא דלא גייסי אהדדי מקודם מודה גם הוא",
+        "url": "https://www.sefaria.org/Responsa_Maharam_of_Padua.16.1"
+      },
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Even HaEzer 157:10",
+        "he": "באר היטב אה״ע קנז י בשם הראנ״ח א נח",
+        "quote": "ויש להם לכל א' פתח פתוח לר\"ה לא אסר",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Even_HaEzer.157.10"
+      },
+      {
+        "ref": "Noda BiYehudah II, Even HaEzer 157:3",
+        "he": "הגהה מבן המחבר בנודע ביהודה תניינא אה״ע קנז",
+        "quote": "כי אם שידעינן שלבו גס בה אבל בסתמא לא חיישינן",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_II%2C_Even_HaEzer.157.3"
+      },
+      {
+        "ref": "Teshuvot HaRivash 265:3",
+        "he": "ריב״ש רסה",
+        "quote": "אבל כדי להפרישם מאסור ראוי לצוות עליו בכח נדוי",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.265.3"
+      },
+      {
+        "ref": "Shulchan Arukh, Choshen Mishpat 28:15",
+        "he": "שו״ע חו״מ כח טו",
+        "quote": "אין מקבלין עדות שלא בפני בע\"ד",
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.28.15"
+      },
+      {
+        "ref": "Arukh HaShulchan, Choshen Mishpat 28:22",
+        "he": "ערוך השולחן חו״מ כח כב",
+        "quote": "אבל כשרוצים לענוש ולדון אחד מהם כפי הדין",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Choshen_Mishpat.28.22"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Rivash · Constantinople 1546–47, §265, left column, refused invitation · HebrewBooks 25011, p. 244",
+        "he": "שו״ת הריב״ש · קושטא ש״ו–ש״ז, רסה, טור שמאל, הסירוב · היברובוקס 25011, עמ׳ 244",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_244.pdf",
+        "quote": "ולא רצתה לעלות",
+        "sha256": "de9d6691f7b1ca897ed2c4d8aa86448e9b3363f6adc687d5c18cbb1cb9b15bcb"
+      },
+      {
+        "en": "Rivash · Constantinople 1546–47, §265, left column, his explanation · HebrewBooks 25011, p. 244",
+        "he": "שו״ת הריב״ש · קושטא ש״ו–ש״ז, רסה, טור שמאל, טענתו · היברובוקס 25011, עמ׳ 244",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_244.pdf",
+        "quote": "היו משחקים דרך צחות",
+        "sha256": "de9d6691f7b1ca897ed2c4d8aa86448e9b3363f6adc687d5c18cbb1cb9b15bcb"
+      },
+      {
+        "en": "Rivash · Constantinople 1546–47, §265, left column, two clauses · HebrewBooks 25011, p. 244",
+        "he": "שו״ת הריב״ש · קושטא ש״ו–ש״ז, רסה, טור שמאל, שתי פסקאות · היברובוקס 25011, עמ׳ 244",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_244.pdf",
+        "quote": "וכן שלא ידורו בשכונה אחת … וכן אם מוחזק בעיניכם",
+        "sha256": "de9d6691f7b1ca897ed2c4d8aa86448e9b3363f6adc687d5c18cbb1cb9b15bcb"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 178:32, lower left, prospective home · PDF 770",
+        "he": "ערוך השולחן · קעח לב, משמאל למטה, כניסה לשכונה · עמ׳ 770 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=770",
+        "quote": "אלא שלא יכנס לדור בשכונתה",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 178:32, lower left, existing neighbors · PDF 770",
+        "he": "ערוך השולחן · קעח לב, משמאל למטה, שכנים קיימים · עמ׳ 770 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=770",
+        "quote": "ואם עתה דרים בשכונה אחת תרחיק היא",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Rivash · Constantinople 1546–47, §265, left column, Rambam on punishment · HebrewBooks 25011, p. 244",
+        "he": "שו״ת הריב״ש · קושטא ש״ו–ש״ז, רסה, טור שמאל, לשון הרמב״ם על הענישה · היברובוקס 25011, עמ׳ 244",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_244.pdf",
+        "quote": "קול שאינו פוסק … ולא יהיו לו אויבים ידועים",
+        "sha256": "de9d6691f7b1ca897ed2c4d8aa86448e9b3363f6adc687d5c18cbb1cb9b15bcb"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 178:32, lower left, established suspicion · PDF 770",
+        "he": "ערוך השולחן · קעח לב, משמאל למטה, מוחזק כחשוד · עמ׳ 770 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=770",
+        "quote": "ולאיים עליו ולהרחיקו משכונתה",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Jerusalem 5720 · Beit Shmuel EH 11:9, just above Be’er Hetev · PDF 52",
+        "he": "ירושלים תש״כ · בית שמואל יא ט, מעל באר היטב · עמ׳ 52 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=52",
+        "quote": "הקול צריך להיות מצד אחר ולא מחמת ע״כ",
+        "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 11:5, lower left, continued on next page · PDF 68",
+        "he": "ערוך השולחן · יא ה, משמאל למטה, המשך בעמוד הבא · עמ׳ 68 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=68",
+        "quote": "צריך שיצא הקול שלא מחמת",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 11:5, first line at right · PDF 69",
+        "he": "ערוך השולחן · יא ה, שורה ראשונה מימין · עמ׳ 69 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=69",
+        "quote": "העידי כיעור דאל״כ חדא מלתא היא",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 11:5, lower left, hostile source · PDF 68",
+        "he": "ערוך השולחן · יא ה, משמאל למטה, מקור עוין · עמ׳ 68 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=68",
+        "quote": "אמנם קול שמחמת אויבים אין זה כלום",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Chelkat Mechokek · Kraków 1669, EH 11:3, upper left · HebrewBooks 43206, p. 24",
+        "he": "חלקת מחוקק · קראקא תכ״ט, אה״ע יא ג, משמאל למעלה · היברובוקס 43206, עמ׳ 24",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_24.pdf",
+        "quote": "חיישינן רק במקום סתירה",
+        "sha256": "9baf6f7e084ff8964afb26f3afdd16de0962be263cb2bc456499dc8ec651a6c0"
+      },
+      {
+        "en": "Jerusalem 5720 · Pitchei Teshuva EH 11:6, right column, citing Maharshal §33 · PDF 52",
+        "he": "ירושלים תש״כ · פתחי תשובה יא ו, בטור ימין, בשם תשובת מהרש״ל לג · עמ׳ 52 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=52",
+        "quote": "ושומריה של העיר סובבים תמיד אין זה סתר כלל",
+        "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      },
+      {
+        "en": "Jerusalem 5720 · Pitchei Teshuva EH 11:8, left column, R. Akiva Eiger §99 · PDF 52",
+        "he": "ירושלים תש״כ · פתחי תשובה יא ח, בטור שמאל, בשם רבי עקיבא איגר צט · עמ׳ 52 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=52",
+        "quote": "ונועדו יחדיו לכנוס למקום הזה",
+        "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 11:7, lower left · PDF 69",
+        "he": "ערוך השולחן · יא ז, משמאל למטה · עמ׳ 69 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=69",
+        "quote": "דענין הכיעור הוא לפי ראות עיני ב״ד",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Jerusalem 5720 · Pitchei Teshuva EH 11:8, left column, Beit Meir’s reply in §100 · PDF 52",
+        "he": "ירושלים תש״כ · פתחי תשובה יא ח, בטור שמאל, תשובת הבית מאיר בסימן ק · עמ׳ 52 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=52",
+        "quote": "ואם סגרו במנעול הוי כיעור",
+        "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 11:11, lower right · PDF 70",
+        "he": "ערוך השולחן · יא יא, מימין למטה · עמ׳ 70 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=70",
+        "quote": "לא ידורו ביחד אפילו במבוי אחד",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Chelkat Mechokek · Kraków 1669, EH 119:20, left column · HebrewBooks 43206, p. 208",
+        "he": "חלקת מחוקק · קראקא תכ״ט, אה״ע קיט כ, טור שמאל · היברובוקס 43206, עמ׳ 208",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_208.pdf",
+        "quote": "שאין יכולין לילך דרך חצר אחר אלא דרך המבוי",
+        "sha256": "864bb55e7b336660ca939c8d2c0b97cac6bc7c34d872f6831c0abcb9caa7d2d1"
+      },
+      {
+        "en": "Chelkat Mechokek · Kraków 1669, EH 119:21, left column, second husband away · HebrewBooks 43206, p. 208",
+        "he": "חלקת מחוקק · קראקא תכ״ט, אה״ע קיט כא, טור שמאל, היעדרות הבעל השני · היברובוקס 43206, עמ׳ 208",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_208.pdf",
+        "quote": "ובפרט לפרקים כשבעלה השני הולך לדרכו",
+        "sha256": "864bb55e7b336660ca939c8d2c0b97cac6bc7c34d872f6831c0abcb9caa7d2d1"
+      },
+      {
+        "en": "Chelkat Mechokek · Kraków 1669, EH 119:21, left column, slight suspicion · HebrewBooks 43206, p. 208",
+        "he": "חלקת מחוקק · קראקא תכ״ט, אה״ע קיט כא, טור שמאל, חשש קל · היברובוקס 43206, עמ׳ 208",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_208.pdf",
+        "quote": "דאין להקל בפשיטות בזה ובפרט היכא דאיכא קצת רינון לעז חשד",
+        "sha256": "864bb55e7b336660ca939c8d2c0b97cac6bc7c34d872f6831c0abcb9caa7d2d1"
+      },
+      {
+        "en": "Shulchan Arukh · Kraków 1669, EH 119:10, right column · HebrewBooks 43206, p. 208",
+        "he": "שו״ע · קראקא תכ״ט, אה״ע קיט י, טור ימין · היברובוקס 43206, עמ׳ 208",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_208.pdf",
+        "quote": "ואם היה לבו גס בה אף מן האירוסין אסור",
+        "sha256": "864bb55e7b336660ca939c8d2c0b97cac6bc7c34d872f6831c0abcb9caa7d2d1"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 119:34, upper right · PDF 381",
+        "he": "ערוך השולחן · קיט לד, למעלה מימין · עמ׳ 381 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=381",
+        "quote": "אם ידוע שהיו רגילין ביחד ולבו גס בה",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Arukh HaShulchan · EH 157:27, upper left, after chalitzah · PDF 682",
+        "he": "ערוך השולחן · קנז כז, למעלה משמאל, אחרי חליצה · עמ׳ 682 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=682",
+        "quote": "ולכן אם לבו גס בה אסורים לדור בחצר אחד",
+        "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3"
+      },
+      {
+        "en": "Mas’at Binyamin · Metz 1776, §112, bottom left, question · HebrewBooks 19553, p. 180",
+        "he": "משאת בנימין · מיץ תקל״ו, קיב, למטה משמאל, שאלה · היברובוקס 19553, עמ׳ 180",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_19553_180.pdf",
+        "quote": "זה בבית התחתון וזו בעליה",
+        "sha256": "29eb9bab2ce20a690f07883c44ef53d93dd7b8e056bd590f0689a5d1e2c7cd93"
+      },
+      {
+        "en": "Rivash · Constantinople 1546–47, §265, left column, preventive order · HebrewBooks 25011, p. 244",
+        "he": "ריב״ש · קושטא ש״ו–ש״ז, רסה, טור שמאל, צו הרחקה · היברובוקס 25011, עמ׳ 244",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_244.pdf",
+        "quote": "וכן שלא ידורו בשכונה אחת",
+        "sha256": "de9d6691f7b1ca897ed2c4d8aa86448e9b3363f6adc687d5c18cbb1cb9b15bcb"
+      },
+      {
+        "en": "Mayim HaChayim · Salonika 1846, EH §5, 41a, upper left, discussion of Rivash · HebrewBooks 1680, p. 87",
+        "he": "מים החיים · שאלוניקי תר״ו, אה״ע ה, מא ע״א, משמאל למעלה, דברי הריב״ש · היברובוקס 1680, עמ׳ 87",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1680_87.pdf",
+        "quote": "שהרי היא קובלת עליו",
+        "sha256": "b0497960f794217653e68cb3ebb9928a6e6e00331be13fb23575aedbc45bdefd"
+      },
+      {
+        "en": "Mayim HaChayim · Salonika 1846, EH §5, 41a, lower left, gloss on the order · HebrewBooks 1680, p. 87",
+        "he": "מים החיים · שאלוניקי תר״ו, אה״ע ה, מא ע״א, משמאל למטה, הגהה על הגזירה · היברובוקס 1680, עמ׳ 87",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1680_87.pdf",
+        "quote": "אבל לאשה הנחשדת לא גזר כן",
+        "sha256": "b0497960f794217653e68cb3ebb9928a6e6e00331be13fb23575aedbc45bdefd"
+      },
+      {
+        "en": "Mayim HaChayim · Salonika 1846, EH §5, 41a, lower left, gloss on leaving the home · HebrewBooks 1680, p. 87",
+        "he": "מים החיים · שאלוניקי תר״ו, אה״ע ה, מא ע״א, משמאל למטה, הגהה על היציאה מהבית · היברובוקס 1680, עמ׳ 87",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1680_87.pdf",
+        "quote": "על האשה להכריחה שתלך מן הבית",
+        "sha256": "b0497960f794217653e68cb3ebb9928a6e6e00331be13fb23575aedbc45bdefd"
+      }
+    ],
+    "notes": [
+      {
+        "title": [
+          "She reports pursuit. He denies it.",
+          "היא טוענת שהוא רודף אחריה והוא מכחיש"
+        ],
+        "en": "In Rivash §265 the woman refused the invitation. He described their exchanges as joking. The sworn witness knew only what she had told him. EH 178:20 nevertheless directs separate neighborhoods and no conversation. That direction precedes the clause about an established reputation.",
+        "he": "בריב״ש רסה האישה סירבה לעלות. האיש תיאר את השיחות כדברי צחות. העד נשבע שידוע לו רק מה שסיפרה לו. בכל זאת אה״ע קעח, כ מורה שלא ידורו בשכונה אחת ושלא ידבר עמה. הוראה זו קודמת לדיון במי שהוחזק כחשוד.",
+        "test": [
+          "Mayim HaChayim EH §5 stresses that she herself complained. Protection from the man pursuing her does not imply mutual misconduct. Applying this to an allegation against a former husband is our analogy.",
+          "מים החיים אה״ע ה מדגיש שהאישה עצמה קובלת עליו. הצורך להגן עליה מפני הרודף אינו מעיד על עבירה משותפת. החלת הדברים על תלונה נגד גרוש היא בדרך ההשוואה."
+        ],
+        "texts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pages": [
+          0,
+          1,
+          2,
+          25
+        ],
+        "question": [
+          "Does her statement alone warrant punishment under EH 178:20?",
+          "האם די בדבריה כדי לייסרו לפי אה״ע קעח, כ?"
+        ],
+        "results": "yn",
+        "id": "pursuit",
+        "label": [
+          "Complaint of pursuit",
+          "תלונה על רדיפה"
+        ],
+        "facsimile": [
+          "Five printed pages",
+          "חמישה דפי דפוס"
+        ]
+      },
+      {
+        "title": [
+          "They already live in the same neighborhood",
+          "הם כבר גרים באותה שכונה"
+        ],
+        "en": "Keep the complaint and denial. Arukh HaShulchan EH 178:32 bars him from moving into her neighborhood. If both live there already, he places the burden of leaving on her in this case. He asks how the court could compel the man when he denies the report.",
+        "he": "התלונה וההכחשה נשארות בעינן. ערוך השולחן אה״ע קעח, לב מונע ממנו להיכנס לגור בשכונתה. אם שניהם כבר גרים שם הוא מטיל עליה את ההרחקה במקרה זה ושואל כיצד אפשר לכפות עליו להתרחק כשהוא מכחיש.",
+        "test": [
+          "Change one fact. If he is already regarded as suspect in sexual matters, the same paragraph directs his removal. A repeated story alone does not establish that status. Compare the separate lease dispute in the distance study.",
+          "שנו פרט אחד. אם הוא מוחזק בעיני הבריות כחשוד בעריות, אותו סעיף מורה להרחיקו. חזרה על הסיפור לבדה אינה קובעת מעמד זה. ראו בנפרד את המחלוקת על השכירות בבדיקת המרחק."
+        ],
+        "texts": [
+          6,
+          7
+        ],
+        "pages": [
+          3,
+          4
+        ],
+        "question": [
+          "Does Arukh HaShulchan require him to leave on the denied complaint alone?",
+          "האם ערוך השולחן מחייב אותו לעזוב על סמך התלונה המוכחשת לבדה?"
+        ],
+        "results": "yn",
+        "id": "neighbors",
+        "label": [
+          "Existing neighbors",
+          "שכנים בהווה"
+        ]
+      },
+      {
+        "title": [
+          "An established reputation as well",
+          "כשהוא גם מוחזק כחשוד"
+        ],
+        "en": "Keep the existing homes and the complaint. Now assume an independently established reputation of the kind specified by Arukh HaShulchan EH 178:32. He expressly adds removal of the man from her neighborhood. Rivash himself mentions rebuke and warning in the corresponding clause.",
+        "he": "אותם בתים ואותה תלונה. כעת מניחים שהוא כבר מוחזק כחשוד בעריות כמבואר בערוך השולחן אה״ע קעח, לב. ערוך השולחן מוסיף במפורש שיש להרחיקו משכונתה. הריב״ש עצמו מזכיר בפסקה המקבילה גערה ואיום.",
+        "test": [
+          "The requirements about a persistent report and known enemies occur in Rivash’s quotation about sanctions. We do not import them as a witness count for a precaution, or infer guilt from a reputation.",
+          "התנאים של קול שאינו פוסק והעדר אויבים ידועים נאמרו בציטוט שמביא הריב״ש לעניין ענישה. אין ללמוד מהם מספר עדים הדרוש להרחקה או לקבוע אשמה לפי שמועה."
+        ],
+        "texts": [
+          8,
+          9
+        ],
+        "pages": [
+          5,
+          6
+        ],
+        "question": [
+          "Does Arukh HaShulchan now require him to leave?",
+          "האם כעת ערוך השולחן מחייב אותו להתרחק?"
+        ],
+        "results": "yy",
+        "id": "reputation",
+        "label": [
+          "Known reputation",
+          "מוחזק כחשוד"
+        ]
+      },
+      {
+        "title": [
+          "A witness describes physical intimacy",
+          "עד מתאר חיבוק ונישוק"
+        ],
+        "en": "Sdei Chemed reports that in Be’i Chayei, CM I, end of §20, one witness described embracing and kissing a neighbor’s wife. The court ordered the man to move as a precaution. Sdei Chemed sees support in Rivash §265 even where the man has no established reputation, and leaves a difficulty for further study.",
+        "he": "השדי חמד מביא שבעי חיי, חו״מ א סוף סימן כ, דן בעד אחד שתיאר חיבוק ונישוק עם אשת השכן. בית הדין הורה לאיש לעקור את דירתו לשם הפרשה מאיסור. השדי חמד רואה לכך סיוע בריב״ש רסה גם כשאין האיש מוחזק כחשוד, ומסיים בצריך יישוב.",
+        "test": [
+          "Sdei Chemed preserves an objection to this ruling. The reported act goes beyond entering a house together. A sighting at the door cannot answer the same question.",
+          "השדי חמד מביא גם השגה על פסק זה. המעשה המתואר חורג מכניסה משותפת לבית. ראיית השניים בפתח אינה מספיקה להסקה דומה."
+        ],
+        "texts": [
+          41
+        ],
+        "pages": [
+          24
+        ],
+        "question": [
+          "Did this court act on one witness according to Sdei Chemed?",
+          "האם לפי השדי חמד בית דין זה פעל על פי עד אחד?"
+        ],
+        "results": "yy",
+        "id": "eyewitness",
+        "label": [
+          "Observed intimacy",
+          "חיבוק ונישוק"
+        ],
+        "reading": {
+          "url": "https://bereshitpress.com/sefer/dicta-sdeichemeddivreichachamimresponsa/49",
+          "label": [
+            "Sdei Chemed · Divrei Chachamim, digital excerpt 49",
+            "שדי חמד · דברי חכמים, קטע דיגיטלי מט"
+          ]
+        }
+      },
+      {
+        "title": [
+          "When removal would bring public disgrace",
+          "כשהרחקה גורמת בושת ופגם"
+        ],
+        "en": "In the case Sdei Chemed reports from Mayim HaChayim EH §5, a woman reported embracing and kissing involving a married woman and her father-in-law. Her account was disputed. The author objects to requiring her to stay away from his home. Such an order carries stigma and can amount to punishment.",
+        "he": "במקרה שמביא השדי חמד ממים החיים אה״ע ה, אישה אחת העידה על חיבוק ונישוק בין אישה נשואה לחמיה והדבר הוכחש. המחבר מתנגד לחיובה להתרחק מבית חמיה. יש בצו כזה בושת ופגם והוא עלול להיחשב לעונש.",
+        "test": [
+          "The gloss on the printed page distinguishes an order against the alleged pursuer from forcing the woman out of the home, which could increase gossip. The description of the testimony comes from Sdei Chemed. This case concerns the home, leaving the neighborhood boundary open.",
+          "ההגהה שבדף מבחינה בין גזירה על הנטען לכפיית האישה לצאת מהבית, שעלולה להרבות לעז. תיאור העדות מובא מהשדי חמד. הדיון הוא בבית ואין בו הכרעה בשאלת גבולות השכונה."
+        ],
+        "texts": [
+          42,
+          43
+        ],
+        "pages": [
+          26,
+          27
+        ],
+        "question": [
+          "Did the author permit this stigmatizing order on the disputed account alone?",
+          "האם המחבר התיר את הצו שיש בו בושת ופגם על סמך הדיווח השנוי במחלוקת לבדו?"
+        ],
+        "results": "?n",
+        "id": "stigma",
+        "label": [
+          "Disputed order",
+          "צו שנוי במחלוקת"
+        ],
+        "reading": {
+          "url": "https://bereshitpress.com/sefer/dicta-sdeichemeddivreichachamimresponsa/62",
+          "label": [
+            "Sdei Chemed · Divrei Chachamim, digital excerpt 62",
+            "שדי חמד · דברי חכמים, קטע דיגיטלי סב"
+          ]
+        }
+      },
+      {
+        "title": [
+          "Several people repeat one report",
+          "רבים חוזרים על אותו מעשה"
+        ],
+        "en": "A neighbor reports seeing the pair enter a house. Everyone else learned of it from that observer. Beit Shmuel 11:9 and Arukh HaShulchan 11:5 count an allegation derived from the witnesses’ own observation only once. A rumor spread by enemies presents a further problem.",
+        "he": "שכן סיפר שראה את השניים נכנסים לבית. כל השאר שמעו ממנו. בית שמואל יא, ט וערוך השולחן יא, ה מונים קול שנוצר מעדות עדי הכיעור עצמה כעניין אחד בלבד. קול שמקורו באויבים מעורר קושי נוסף.",
+        "test": [
+          "EH 11 addresses a marriage and its consequences. We borrow its test of independence only. A truly separate source clears that one hurdle. Its content still needs examination.",
+          "אה״ע יא עוסק בדיני נישואין ותוצאותיהם. שאלנו משם רק את מבחן העצמאות. מקור נפרד באמת עובר את המבחן הזה בלבד. עדיין צריך לבחון את תוכנו."
+        ],
+        "texts": [
+          10,
+          11,
+          12
+        ],
+        "pages": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "question": [
+          "Does the resulting rumor count as a second independent source?",
+          "האם הקול שנוצר כך נחשב למקור עצמאי שני?"
+        ],
+        "results": "?n",
+        "id": "retelling",
+        "label": [
+          "One story repeated",
+          "סיפור שחוזר"
+        ]
+      },
+      {
+        "title": [
+          "Entry without evidence of a plan",
+          "כניסה בלי ראיה לתיאום"
+        ],
+        "en": "One person was already inside on ordinary business. Another entered later. R. Akiva Eiger §99 distinguishes this from coordinated entry that reveals an improper plan. He expresses hesitation. Arukh HaShulchan 11:7 leaves the classification to the court.",
+        "he": "אחד כבר היה בפנים לצרכיו ואחר כך נכנס השני. רבי עקיבא איגר בסימן צט מבחין בין מקרה זה לכניסה מתואמת שניכרת בה עצת זימה, ואף מביע היסוס. ערוך השולחן יא, ז מוסר את הערכת הכיעור לבית הדין.",
+        "test": [
+          "Chelkat Mechokek 11:3 questions the inference of earlier misconduct without an opportunity for privacy. Pitchei Teshuva cites the example of a dark but patrolled street. Opportunity, actual privacy and compromising conduct are three different findings. The absence of the last two does not rule out precautions on other grounds.",
+          "חלקת מחוקק יא, ג מסתפק אם חוששים לעבירה קודמת בלי אפשרות להיסתר. פתחי תשובה מביא דוגמה של רחוב חשוך שעוברים בו שומרים. הזדמנות, ייחוד בפועל ודבר מכוער הם שלושה בירורים שונים. גם בהיעדר שני האחרונים ייתכן יסוד אחר להרחקה."
+        ],
+        "texts": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "pages": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "question": [
+          "On R. Akiva Eiger’s proposed distinction, does this entry alone constitute compromising conduct?",
+          "לפי ההבחנה שמציע רעק״א, האם עצם הכניסה הזאת היא דבר מכוער?"
+        ],
+        "results": "?n",
+        "id": "entry",
+        "label": [
+          "Separate arrivals",
+          "כניסה בנפרד"
+        ]
+      },
+      {
+        "title": [
+          "A locked door without coordinated entry",
+          "נעילה בלי כניסה מתואמת"
+        ],
+        "en": "Compare the replies in R. Akiva Eiger’s collection. Beit Meir in §100 treats locking the door as compromising conduct. R. Akiva Eiger in §101 questions whether locking alone suffices. In §102 Beit Meir presses the wording of Sefer Mitzvot Gadol.",
+        "he": "בתשובות רעק״א, הבית מאיר בסימן ק מחשיב נעילה במנעול לדבר מכוער. רעק״א בסימן קא מפקפק אם די בנעילה לבדה. בסימן קב הבית מאיר חוזר ומדגיש את לשון הסמ״ג.",
+        "test": [
+          "The dispute concerns how to classify the act. EH 11:11 restricts the alley for specified pairs who may not marry initially. The earlier marriage of our couple does not by itself put them in that group. A court finding of seclusion has its own test in EH 22:4.",
+          "המחלוקת נוגעת לסיווג המעשה. אה״ע יא, יא בערוך השולחן מגביל מגורים במבוי למי שאסרו חכמים לכונסה לכתחילה. עצם נישואיהם הקודמים אינו משייך את הגרושים לקבוצה זו. להתרשמות בית הדין מייחוד יש מבחן נפרד באה״ע כב, ד."
+        ],
+        "texts": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "pages": [
+          15,
+          16
+        ],
+        "question": [
+          "Do the two writers agree that the lock alone establishes compromising conduct?",
+          "האם שניהם מסכימים שדי בנעילה לבדה כדי לקבוע כיעור?"
+        ],
+        "results": "?n",
+        "id": "lock",
+        "label": [
+          "Locked door",
+          "דלת נעולה"
+        ]
+      },
+      {
+        "title": [
+          "A private route bypasses the road",
+          "דרך פרטית עוקפת את הכביש"
+        ],
+        "en": "Chelkat Mechokek 119:20–21 discusses access, an absent second husband and even slight suspicion. A path between the houses that avoids public view undermines the premise that crossing must be noticed. The path supplies evidence about access. It tells us nothing about an actual meeting.",
+        "he": "חלקת מחוקק קיט, כ–כא דן בדרך המעבר, בהיעדר הבעל השני ואפילו ברינון קל. שביל בין הבתים העוקף את רשות הרבים מחליש את ההנחה שהמעבר גלוי לעין. הוא מלמד על אפשרות המעבר בלבד ואין בו ראיה לפגישה בפועל.",
+        "test": [
+          "In Be’er Sheva file 1086905/2, pp. 7, 13 and 15, R. Gauftman distinguishes a through road from internal access on a farm. He allowed the divorce to proceed on the combined facts, including that she had not yet remarried. That outcome cannot settle our remarriage case.",
+          "בתיק באר שבע 1086905/2, עמ׳ 7, 13 ו־15, הרב גופטמן מבחין בין כביש מפולש למעבר פנימי במשק. הוא התיר לסדר את הגט מצירוף טעמים, ובהם שעדיין לא נישאה לאחר. אין בכך הכרעה במקרנו לאחר נישואיה."
+        ],
+        "texts": [
+          22,
+          23,
+          24
+        ],
+        "pages": [
+          17,
+          18,
+          19
+        ],
+        "reading": {
+          "url": "https://www.dintora.org/assets/files/28781480518077.pdf#page=7",
+          "label": [
+            "Be’er Sheva Regional Rabbinical Court, 1086905/2, pp. 7, 13, 15",
+            "בית הדין הרבני האזורי באר שבע, תיק 1086905/2, עמ׳ 7, 13, 15"
+          ]
+        },
+        "question": [
+          "Must everyone crossing between the homes be visible on the road?",
+          "האם כל העובר בין הבתים מוכרח להיראות בכביש?"
+        ],
+        "results": "?n",
+        "id": "bypass",
+        "label": [
+          "Private path",
+          "מעבר פרטי"
+        ]
+      },
+      {
+        "title": [
+          "One person with firsthand knowledge",
+          "עד אחד בעל ידיעה אישית"
+        ],
+        "en": "Rema CM 28:1 distinguishes helping prevent an ongoing prohibition from simply discrediting someone for a past act. Pitchei Teshuva cites Noda BiYehudah I OC §35. In that case the participant could inform the husband privately even though the husband might doubt him.",
+        "he": "הרמ״א בחו״מ כח, א מבחין בין הפרשה מאיסור ובין הוצאת שם רע על מעשה שכבר נעשה. פתחי תשובה מפנה לנודע ביהודה קמא או״ח לה. במקרה ההוא הורה לבעל המעשה להודיע לבעל האישה בצנעה גם אם ספק אם יאמין לו.",
+        "test": [
+          "A report can serve a protective purpose even when its recipient might doubt it. The authority to deliver it leaves open what a court may order. Arukh HaShulchan CM 28:22 also distinguishes calming a quarrel from imposing a penalty.",
+          "לדיווח עשויה להיות תועלת במניעת איסור גם אם יפקפקו בו. ההיתר למסור אותו אינו מכריע מה בית דין רשאי לכפות. גם ערוך השולחן חו״מ כח, כב מבחין בין השקטת מריבה לענישה."
+        ],
+        "texts": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "pages": [],
+        "question": [
+          "Can a private warning still be justified in Noda BiYehudah’s case?",
+          "האם עדיין יש מקום להודעה בצנעה במקרה של הנודע ביהודה?"
+        ],
+        "results": "?y",
+        "id": "warning",
+        "label": [
+          "One witness",
+          "עד אחד"
+        ]
+      },
+      {
+        "title": [
+          "Familiarity after a full marriage",
+          "קרבה לאחר נישואין"
+        ],
+        "en": "EH 119:10 treats demonstrated familiarity as significant even when the first relationship ended after betrothal alone. Rashi describes communication by signals. Arukh HaShulchan 119:34 speaks of known association and ease with each other.",
+        "he": "לפי אה״ע קיט, י, קרבה ידועה נוגעת לדין גם כשהקשר הסתיים לאחר אירוסין בלבד. רש״י מתאר תקשורת ברמיזות. ערוך השולחן קיט, לד מדבר על כך שידוע שהיו רגילים זה בזה ולבו גס בה.",
+        "test": [
+          "In §243 they were married. The ordinary concern about familiarity is already present. To overturn the public road argument we still need to know what the new observation adds.",
+          "בסימן רמג השניים היו נשואים. החשש הרגיל של קרבה כבר הובא בחשבון. כדי לערער את נימוק רשות הרבים צריך לברר מה מוסיפה התצפית החדשה."
+        ],
+        "texts": [
+          30,
+          31,
+          32,
+          33
+        ],
+        "pages": [
+          20,
+          21
+        ],
+        "question": [
+          "Is ordinary familiarity a new factor in the case of former spouses who were married?",
+          "האם עצם ההיכרות היא נתון חדש אצל גרושים מן הנישואין?"
+        ],
+        "results": "?n",
+        "id": "familiarity",
+        "label": [
+          "Familiarity",
+          "היכרות קודמת"
+        ]
+      },
+      {
+        "title": [
+          "They often ate together",
+          "אכלו יחד בקביעות"
+        ],
+        "en": "Beit Yosef EH 119 reports Rashba §209 about a widow who ate at her uncle’s table. The relationship matters. In a related case after chalitzah, Ba’er Hetev 157:10 cites Maharam Lublin §131 on affection beyond sharing meals. Compare Maharam of Padua §16 and the distinction between separate entrances and a shared courtyard.",
+        "he": "בית יוסף אה״ע קיט מביא את הרשב״א רט על אלמנה שאכלה על שולחן דודה. טיב הקשר חשוב. במקרה מקביל לאחר חליצה, באר היטב קנז, י מביא את מהר״ם לובלין קלא על חיבה מעבר לסעודות משותפות. השוו מהר״ם פדואה טז ואת ההבחנה בין פתחים נפרדים לחצר משותפת.",
+        "test": [
+          "The son’s gloss in Noda BiYehudah II EH §157 requires known familiarity in that setting. Arukh HaShulchan 157:27 speaks specifically about a courtyard. The Metz printing of Mas’at Binyamin §112 opens with two floors and a single exit. This page verifies the question only. None of these comparisons provides a blanket neighborhood rule for former spouses.",
+          "בהגהת בן המחבר בנודע ביהודה תניינא אה״ע קנז נדרשת שם קרבה ידועה. ערוך השולחן קנז, כז דן בחצר דווקא. במשאת בנימין קיב בדפוס מיץ מתוארות שתי קומות ויציאה אחת. הדף המצורף מאמת את השאלה בלבד. אין ללמוד מן ההשוואה הזאת חיוב אוטומטי להפריד בין שכונותיהם של גרושים."
+        ],
+        "texts": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "pages": [
+          22,
+          23
+        ],
+        "question": [
+          "In the reading attributed to Maharam Lublin, do shared meals alone establish the required closeness?",
+          "לפי השיטה המובאת בשם מהר״ם לובלין, האם די בסעודות משותפות לקביעת הקרבה?"
+        ],
+        "results": "?n",
+        "id": "meals",
+        "label": [
+          "Shared meals",
+          "סעודות משותפות"
+        ]
+      }
+    ]
+  }
+}

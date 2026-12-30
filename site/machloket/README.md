@@ -4,7 +4,7 @@
 
 These are optional research interpretations, prepared with AI assistance and subject to scholarly review. They have no effect on the edition import, the baseline consistency scan or practical halakhah.
 
-[Independently supported suspicion](#independently-supported-suspicion) · [Seventh review](#seventh-review) · [עיון שביעי](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/seventh) · [Five-case index](#sixth-review)
+[Evidence before a finding of seclusion](#evidence-before-a-finding-of-seclusion) · [Independently supported suspicion](#independently-supported-suspicion) · [Seventh review](#seventh-review) · [עיון שביעי](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/seventh) · [Five-case index](#sixth-review)
 
 Each review records results at that stage. The links open the current playground with earlier findings below the latest reading.
 
@@ -343,6 +343,37 @@ Suppose someone saw the former spouses enter a house together on a different occ
 [Residence.lean.inc](Residence.lean.inc) checks distance separately from the original housing answer and records the lease distinction in Nachalat Avot. The generated Lean file checks the nine results against the playground. Neither comparison resolves Terumat HaDeshen’s position on the added facts.
 
 The ledger contains 26 digital citations. We also compared 19 excerpts on 13 scanned pages and reviewed Bareli’s discussion separately. The reading copy contains Rambam on page 1, Rosh on pages 2–3, Rivash on page 4 and the title and responsum of Nachalat Avot on pages 5–6. Run `python3 site/check_beyond_sources.py --residence-only --online --scans` to check the transcripts and page digests.
+
+## Evidence before a finding of seclusion
+
+[Compare twelve examples](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/pursuit) · [השוואת הראיות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/eh-119-7/3/threshold/pursuit) · [Five printed pages](https://matanpaul.github.io/lean-shulchan-aruch/eh-119-evidence.pdf) · [Bilingual readings](threshold.json) · [Source ledger](threshold.tsv)
+
+**What can justify separate neighborhoods without a finding of seclusion?** In [EH 178:20](https://www.sefaria.org/Shulchan_Arukh%2C_Even_HaEzer.178.20), a married woman complains that a man is pursuing her and he denies it. The text calls for separation and prohibits conversation. Her account alone does not warrant punishment. In [Rivash §265](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_244.pdf) she refused to go up to his house. The sworn witness could only repeat her report. The precaution appears before the separate discussion of an established reputation.
+
+That gives one concrete sufficient ground in the cited case. We test it by analogy for a remarried woman reporting pursuit by her former husband. **An independent sighting of two people entering a house still leaves their housing question open.** Terumat HaDeshen §243 gives no explicit rule for that additional observation. None of the results below is a practical ruling.
+
+תלונה ישירה של אישה נשואה על רדיפה מספיקה להרחקה במקרה של אה״ע קעח, כ גם כשהאיש מכחיש ואין קביעה שהתייחדו. השאלה על מי מוטל לעבור דירה נידונה בנפרד. החלת הדברים על גרושים היא בדרך ההשוואה. אם השכן ראה כניסה לבית בלבד, עדיין אין הכרעה בדעת תרומת הדשן בנסיבות אלה.
+
+### What changes each answer?
+
+| Example | What the evidence supports |
+|---|---|
+| [Complaint of pursuit](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/pursuit) | Rivash §265 and EH 178:20 support protection without a finding of guilt. In [Mayim HaChayim EH §5, Salonika 1846, 41a](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1680_87.pdf) the woman's own objection matters to the reasoning. |
+| [Existing neighbors](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/neighbors) | [Arukh HaShulchan EH 178:32](https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf#page=770) bars his moving in. For existing neighbors on a denied complaint alone, he assigns the move to her. This is his reading. Compare the objection to forcing a move below. |
+| [Established reputation](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/reputation) | The same paragraph adds removal of the man when he is already regarded as suspect in sexual matters. This status is an assumption here. |
+| [Eyewitness to physical intimacy](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/eyewitness) | [Sdei Chemed, Divrei Chachamim, digital passage 49](https://bereshitpress.com/sefer/dicta-sdeichemeddivreichachamimresponsa/49) reports that Be’i Chayei CM I, end of §20, acted on one witness to embracing and kissing. Sdei Chemed compares Rivash and leaves a difficulty. We could not verify the Be’i Chayei page in print. |
+| [Stigma of a removal order](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/stigma) | [Sdei Chemed, digital passage 62](https://bereshitpress.com/sefer/dicta-sdeichemeddivreichachamimresponsa/62) reports the objection of Mayim HaChayim EH §5 in a case involving a daughter-in-law. The gloss on the lower left of 41a distinguishes ordering the man away from forcing the woman out of the house and increasing gossip. The factual account comes from Sdei Chemed. |
+| [Recycled report](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/retelling) | Beit Shmuel 11:9 and Arukh HaShulchan 11:5 count a rumor arising from the same observation once. Their marriage-law context limits the comparison. |
+| [Entry on separate errands](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/entry) | [R. Akiva Eiger §99](https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.99.2) proposes a distinction between ordinary arrival and coordinated entry revealing an improper purpose. He expresses hesitation. |
+| [Locked door](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/lock) | Compare [Beit Meir §100](https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.100.2), [Eiger §101](https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.101.21) and [Beit Meir §102](https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.102.1). They disagree over whether locking alone constitutes compromising conduct. Their exchange gives no direct housing judgment here. |
+| [A private path](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/bypass) | Compare [Chelkat Mechokek 119:20–21](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_208.pdf) and [Be’er Sheva 1086905/2, pp. 7, 13, 15](https://www.dintora.org/assets/files/28781480518077.pdf#page=7). A bypass undermines the premise that people must cross in sight of others. It establishes access alone. The court allowed the divorce on the facts before it. |
+| [Private warning](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/warning) | Rema CM 28:1, Pitchei Teshuva 28:7 and [Noda BiYehudah I OC §35](https://www.sefaria.org/Noda_BiYehudah_I%2C_Orach_Chaim.35.14) distinguish a useful warning from discrediting someone. Permission to warn by itself gives no power to evict. |
+| [Familiarity](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/familiarity) | EH 119:10 treats known familiarity as significant after betrothal. Former spouses after a full marriage already share this history. |
+| [Eating together](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/threshold/meals) | Compare Rashba §209 through Beit Yosef, Maharam of Padua §16, Maharam Lublin §131 through Ba’er Hetev and the son’s gloss in Noda BiYehudah II EH §157. The [Metz 1776 page](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_19553_180.pdf) verifies the opening facts of Mas’at Binyamin §112 only. |
+
+The [reading copy](https://matanpaul.github.io/lean-shulchan-aruch/eh-119-evidence.pdf) contains Rivash, Mayim HaChayim, the Kraków 1669 pages for EH 11 and 119, then Mas’at Binyamin. The ledger tracks 44 digital excerpts at 37 distinct references and 28 printed excerpts across 12 pages. We compared the two digital passages of Sdei Chemed and the Be’er Sheva decision separately. Run `python3 site/check_beyond_sources.py --threshold-only --online --scans` to check the ledger and image digests.
+
+[Residence.lean.inc](Residence.lean.inc) models the separate-neighborhood question and one specific question per example. The [download](https://matanpaul.github.io/lean-shulchan-aruch/machloket/eh-119-7.lean) checks both answers for each example. An open entry means the cited facts do not settle that question. These comparisons leave the nine distance settings and the 328 historical engine settings unchanged.
 
 ## Verification
 

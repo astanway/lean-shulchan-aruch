@@ -223,6 +223,9 @@ def verify_focus(entries, online=False, scans=False, pool_pdf=None):
 
 # Each reading copy preserves the source images in the stated reading order.
 FACSIMILES = {
+    "threshold": ("eh-119-7", "eh-119-evidence.pdf",
+                  [(25011, 244), (1680, 87), (43206, 24), (43206, 208), (19553, 180)],
+                  "001ee26e8fc8a59c1dbafd8d1e2aa5051a4d6a9956b5de31c83eafd39f3ca274"),
     "residence": ("eh-119-7", "eh-119-witnesses.pdf",
                   [(11792, 179), (11615, 136), (11615, 137), (25011, 244), (1693, 1), (1693, 45)],
                   "49643895f9c768cc066ccc28e9bbac518e017de352d2ba37bbf7eac74313fca7"),
@@ -298,6 +301,8 @@ if __name__ == "__main__":
                         help="only the second Machloket answer review")
     review.add_argument("--third-only", dest="layer", action="store_const", const="third",
                         help="only the third Machloket answer review")
+    review.add_argument("--threshold-only", dest="layer", action="store_const", const="threshold",
+                        help="only the EH 119:7 evidentiary threshold comparisons")
     review.add_argument("--residence-only", dest="layer", action="store_const", const="residence",
                         help="only the EH 119:7 study of supported suspicion")
     review.add_argument("--seventh-only", dest="layer", action="store_const", const="seventh",
@@ -321,7 +326,7 @@ if __name__ == "__main__":
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
     if args.layer or not (args.rechecks_only or args.teacher_only):
-        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth", "sixth", "seventh", "residence")):
+        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth", "sixth", "seventh", "residence", "threshold")):
             answers = load_answers(args.online, args.scans, args.hebrewbooks_dir, name)
             pages = [s for a in answers.values() for s in a["scans"]]
             transcripts = sum(s["url"].startswith(BEIT_EPHRAIM) for s in pages)

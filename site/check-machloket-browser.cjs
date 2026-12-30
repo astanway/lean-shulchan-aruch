@@ -148,7 +148,7 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    await fits()
    await page.click('[data-fact="1"]')
    assert.equal(await page.locator('.mk-residence').count(),0)
-   await page.click('.mk-study-link a')
+   await page.click('.mk-study-link a[href$="/residence/0"]')
    await page.waitForSelector('#mk-grounds')
    assert.equal(await page.getAttribute('.mk-homes .mk-facsimile','href'),'eh-119-witnesses.pdf')
    for(let i=0;i<9;i++){
@@ -178,6 +178,38 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
     })
    })
    assert(valid)
+   await fits()
+   await page.click('.mk-threshold-link')
+   await page.waitForSelector('#mk-evidence-case')
+   const cases=await page.evaluate(()=>library.machloket['eh-119-7'].threshold.notes)
+   assert.equal(cases.length,12)
+   assert.equal(await page.locator('.mk-threshold .mk-proof a[href="eh-119-evidence.pdf"]').count(),1)
+   for(const n of cases){
+    await page.selectOption('#mk-evidence-case',n.id)
+    assert(page.url().endsWith('/eh-119-7/3/threshold/'+n.id))
+    assert.equal(await page.locator('#mk-conclusions [data-answer]').evaluateAll(
+      els=>els.map(el=>el.dataset.answer).join('')),n.results)
+    await page.click('#mk-authorities summary')
+    assert(await page.evaluate(id=>{
+     const s=library.machloket['eh-119-7'].threshold,n=s.notes.find(v=>v.id===id)
+     const block=document.querySelector('#mk-authorities'),lang=document.documentElement.lang==='he'?1:0
+     const links=block.querySelectorAll('details a'),quotes=block.querySelectorAll('blockquote')
+     const refs=[...n.texts.map(i=>s.sources[i]),...n.pages.map(i=>s.scans[i])]
+     return block.querySelector('h2').textContent===n.title[lang]&&
+       (!n.reading||block.querySelector('p a')?.getAttribute('href')===n.reading.url)&&
+       refs.length===links.length&&refs.length===quotes.length&&refs.every((v,i)=>
+         links[i].getAttribute('href')===v.url&&quotes[i].textContent===v.quote)
+    },n.id))
+    await fits()
+   }
+   await page.click('#mk-next')
+   assert.equal(await page.inputValue('#mk-evidence-case'),'pursuit')
+   await page.click('#mk-prior')
+   assert.equal(await page.inputValue('#mk-evidence-case'),'meals')
+   await page.selectOption('#mk-evidence-case','reputation')
+   await page.click('a.lang')
+   await page.waitForSelector('html[lang="'+lang+'"] #mk-evidence-case')
+   assert.equal(await page.inputValue('#mk-evidence-case'),'reputation')
    await fits()
    await page.click('.mk-homes .mk-nav a[href$="/eh-119-7/3"]')
    await page.waitForSelector('.mk-seventh .mk-head [data-answer=y]')

@@ -241,6 +241,28 @@ assert.equal(residential.results,'????ny?ny')
 assert(distanceProof.includes('distances = [.unknown, .unknown, .unknown, .unknown, .no, .yes, .unknown, .no, .yes] := by decide'))
 assert(distanceProof.includes('theorem leaseBoundary'))
 assert(distanceProof.includes('homes true true .independentConcern = .unknown'))
+assert.deepEqual(fs.readFileSync(__dirname+'/dist/eh-119-evidence.pdf'),fs.readFileSync(__dirname+'/src/eh-119-evidence.pdf'))
+const threshold=models['eh-119-7'].threshold
+assert.deepEqual(Object.keys(models).filter(id=>models[id].threshold),['eh-119-7'])
+assert.deepEqual({...threshold,sources:threshold.sources.map(({ref,he,url,quote})=>({ref,he,url,quote}))},
+                 load(['threshold'])['eh-119-7'])
+const checks={pursuit:'yn',neighbors:'yn',reputation:'yy',eyewitness:'yy',stigma:'?n',retelling:'?n',entry:'?n',lock:'?n',
+              bypass:'?n',warning:'?y',familiarity:'?n',meals:'?n'}
+assert.deepEqual(threshold.notes.map(n=>n.id),Object.keys(checks))
+for(const n of threshold.notes){
+  assert.equal(n.results,checks[n.id])
+  const answers=Array.from(n.results,v=>({y:'.yes',n:'.no','?':'.unknown'})[v])
+  assert(distanceProof.includes('outcomes .'+n.id+' = ['+answers.join(', ')+'] := by decide'))
+  for(const part of [...n.title,n.en,n.he,...n.label,...n.question,...n.test]){
+    assert(distanceProof.includes('-- '+part+'\n'))
+  }
+}
+for(const [list,field] of [['sources','texts'],['scans','pages']]){
+  const used=threshold.notes.flatMap(n=>n[field])
+  assert.deepEqual(used.sort((a,b)=>a-b),Array.from(threshold[list].keys()))
+  for(const item of threshold[list])assert(distanceProof.includes(' · '+item.quote))
+}
+assert(distanceProof.includes('theorem changeInBurden'))
 assert.equal(row('cm-209-2',0),'nn')
 assert.equal(row('cm-209-2',2),'ny')
 assert.equal(row('oc-587-2',2),'ny')

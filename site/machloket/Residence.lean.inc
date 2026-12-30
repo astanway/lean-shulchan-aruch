@@ -85,4 +85,49 @@ def displacement : Tenancy → Answer
 theorem leaseBoundary :
     displacement .unexpired = .no ∧ displacement .renewal = .yes := by decide
 
+/- First question: does this precedent direct separate neighborhoods?
+   Second question: a different, narrower proposition in each example.
+   The complaint rows assume EH 178:20. Its application to former spouses
+   is an analogy. No row supplies a new answer for §243. -/
+inductive EvidenceCase where
+  | pursuit | neighbors | reputation | eyewitness | stigma | retelling | entry
+  | lock | bypass | warning | familiarity | meals
+  deriving DecidableEq
+
+namespace EvidenceCase
+
+def separation : EvidenceCase → Answer
+  | .pursuit | .neighbors | .reputation | .eyewitness => .yes
+  | _ => .unknown
+
+def localQuestion : EvidenceCase → Answer
+  | .pursuit => .no       -- punish on her statement alone
+  | .neighbors => .no     -- compel him to leave on the denied report alone
+  | .reputation => .yes   -- compel him when already established as suspect
+  | .eyewitness => .yes   -- court acted on one witness in the reported Be’i Chayei case
+  | .stigma => .no        -- disputed report suffices for the order in Mayim HaChayim
+  | .retelling => .no     -- independent second source
+  | .entry => .no         -- compromising on Eiger’s proposed distinction
+  | .lock => .no          -- consensus on the lock alone
+  | .bypass => .no        -- all crossings must be public
+  | .warning => .yes      -- private warning to the husband in OC §35
+  | .familiarity => .no   -- new evidence after full marriage
+  | .meals => .no         -- meals alone under Maharam Lublin’s reported view
+
+def outcomes (e : EvidenceCase) : List Answer := [e.separation, e.localQuestion]
+
+theorem scopeOfSeparation (e : EvidenceCase) :
+    (e.separation = .yes ↔ e = .pursuit ∨ e = .neighbors ∨ e = .reputation ∨ e = .eyewitness) ∧
+    e.separation ≠ .no ∧
+    homes true true .independentConcern = .unknown := by
+  cases e <;> decide
+
+theorem changeInBurden :
+    neighbors.separation = reputation.separation ∧
+    neighbors.localQuestion = .no ∧ reputation.localQuestion = .yes ∧
+    eyewitness.separation = .yes ∧ stigma.separation = .unknown ∧
+    warning.localQuestion = .yes ∧ warning.separation = .unknown := by decide
+
+end EvidenceCase
+
 end Machloket.eh_119_7
