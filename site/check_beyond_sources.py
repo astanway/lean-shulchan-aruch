@@ -64,13 +64,19 @@ def book_page_digest(url):
         return hashlib.sha256(source.read()).hexdigest()
 
 
+def page_images(folder, prefix):
+    # A JBIG2 page with an empty globals stream can produce a second, empty file.
+    return sorted(p for p in Path(folder).glob(prefix + "-*")
+                  if not (p.suffix == ".jb2g" and p.stat().st_size == 0))
+
+
 def page_image_digest(page):
     """HebrewBooks rebuilds single-page PDF metadata. Pin the embedded page image."""
     with tempfile.TemporaryDirectory() as folder:
         path = Path(folder) / 'page.pdf'
         path.write_bytes(page)
         subprocess.run(['pdfimages', '-all', path, Path(folder) / 'scan'], check=True)
-        images = list(Path(folder).glob('scan-*'))
+        images = page_images(folder, "scan")
         require(len(images) == 1, "Review the embedded images on this HebrewBooks page")
         return hashlib.sha256(images[0].read_bytes()).hexdigest()
 
@@ -217,15 +223,18 @@ def verify_focus(entries, online=False, scans=False, pool_pdf=None):
 
 # Each reading copy preserves the source images in the stated reading order.
 FACSIMILES = {
-    "fifth": ("eh-17-26", "beit-ephraim-1818.pdf", 15099, (1, 85, 86),
+    "residence": ("eh-119-7", "eh-119-witnesses.pdf",
+                  [(11792, 179), (11615, 136), (11615, 137), (25011, 244), (1693, 1), (1693, 45)],
+                  "49643895f9c768cc066ccc28e9bbac518e017de352d2ba37bbf7eac74313fca7"),
+    "fifth": ("eh-17-26", "beit-ephraim-1818.pdf", [(15099, n) for n in (1, 85, 86)],
               "b0643edf17aaff80d3a58a1edb699a16cec4b7ec453f75c0e45db7fb126db652"),
-    "seventh": ("eh-119-7", "terumat-hadeshen-venice.pdf", 11932, (107, 272, 273, 1, 69),
+    "seventh": ("eh-119-7", "terumat-hadeshen-venice.pdf", [(11932, n) for n in (107, 272, 273, 1, 69)],
                 "69932f6ebd9fad04f90ed5a086933b92afd3f80fbba158abc8c51f90044e5f38"),
 }
 
 
 def check_facsimile(name, answers, scans):
-    key, filename, book, pages, expected = FACSIMILES[name]
+    key, filename, pages, expected = FACSIMILES[name]
     entry = answers[key]
     copy = HERE / "src" / filename
     require(hashlib.sha256(copy.read_bytes()).hexdigest() == expected, f"Review {filename}")
@@ -235,9 +244,9 @@ def check_facsimile(name, answers, scans):
         digests = {x["url"]: x["sha256"] for x in entry["scans"]}
         with tempfile.TemporaryDirectory() as folder:
             subprocess.run(["pdfimages", "-all", copy, Path(folder) / "page"], check=True)
-            images = sorted(Path(folder).glob("page-*"))
+            images = page_images(folder, "page")
             require(len(images) == len(pages), f"Check the page count in {filename}")
-            for image, page in zip(images, pages):
+            for image, (book, page) in zip(images, pages):
                 url = f"https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_{book}_{page}.pdf"
                 require(hashlib.sha256(image.read_bytes()).hexdigest() == digests[url],
                         f"Check the local copy against {url}")
@@ -289,6 +298,8 @@ if __name__ == "__main__":
                         help="only the second Machloket answer review")
     review.add_argument("--third-only", dest="layer", action="store_const", const="third",
                         help="only the third Machloket answer review")
+    review.add_argument("--residence-only", dest="layer", action="store_const", const="residence",
+                        help="only the EH 119:7 study of supported suspicion")
     review.add_argument("--seventh-only", dest="layer", action="store_const", const="seventh",
                         help="only the seventh Machloket answer review")
     review.add_argument("--sixth-only", dest="layer", action="store_const", const="sixth",
@@ -310,7 +321,7 @@ if __name__ == "__main__":
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
     if args.layer or not (args.rechecks_only or args.teacher_only):
-        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth", "sixth", "seventh")):
+        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth", "sixth", "seventh", "residence")):
             answers = load_answers(args.online, args.scans, args.hebrewbooks_dir, name)
             pages = [s for a in answers.values() for s in a["scans"]]
             transcripts = sum(s["url"].startswith(BEIT_EPHRAIM) for s in pages)

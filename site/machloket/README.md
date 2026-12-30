@@ -4,7 +4,7 @@
 
 These are optional research interpretations, prepared with AI assistance and subject to scholarly review. They have no effect on the edition import, the baseline consistency scan or practical halakhah.
 
-[Seventh review](#seventh-review) · [עיון שביעי](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/seventh) · [Five-case index](#sixth-review)
+[Independently supported suspicion](#independently-supported-suspicion) · [Seventh review](#seventh-review) · [עיון שביעי](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/seventh) · [Five-case index](#sixth-review)
 
 Each review records results at that stage. The links open the current playground with earlier findings below the latest reading.
 
@@ -316,6 +316,33 @@ We infer **Yes** for clear permission to live in these houses on our reading of 
 [Residence.lean.inc](Residence.lean.inc) preserves all four earlier housing results when the basis is unspecified. Only setting 3 changes under the business-visit assumption. The two positions then give opposing answers. An independent concern leaves the housing answer open. Direct business between the former spouses falls outside §243’s permission for visits, and the code keeps its effect on residence separate.
 
 The ledger has 15 digital citations, including the question and reply of §243 separately. We checked R. Ariel’s online responsum manually and compared 13 print excerpts on ten pages. The local PDF preserves five original images from HebrewBooks 11932 in reading order, pages 107, 272, 273, 1 and 69. Run `python3 site/check_beyond_sources.py --seventh-only --online --scans` to verify the ledger and compare the embedded page images with their source digests.
+
+## Independently supported suspicion
+
+[Try the comparison](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/0) · [בדיקת ההרחקה](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/eh-119-7/3/residence/0) · [Six printed pages](https://matanpaul.github.io/lean-shulchan-aruch/eh-119-witnesses.pdf) · [Findings and scans](residence.json) · [Digital sources](residence.tsv)
+
+Suppose someone saw the former spouses enter a house together on a different occasion. That observation adds information beyond the visits to the new husband. Were they alone? Would a court find that they meet in private? The observation by itself leaves both questions open. A witness repeating the complainant’s story adds even less. In [Rivash §265, Constantinople 1546–47](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_244.pdf), the witness under oath knew the story only from her. Rivash declines to impose punishment on her word alone but still counsels separate neighborhoods and no communication. His case involves pursuit of a married woman. Applying it to former spouses requires an analogy.
+
+**Do the proposed homes meet the additional distance requirement?** In every setting the woman has remarried and a public road separates the distant houses. Each cell opens the corresponding comparison. A Yes assumes separate neighborhoods and alleys with no visits or private contact. It addresses only the stated geographic condition. The first row leaves the applicable threshold uncertain.
+
+| Assumed facts | Boundaries unknown | Same neighborhood | Separate areas, no contact |
+|---|---|---|---|
+| Independent clues alone | [Open](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/0) | [Open](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/1) | [Open](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/2) |
+| Court finds seclusion | [Open](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/3) | [No](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/4) | [Yes](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/5) |
+| Rambam’s rule for this pair applies | [Open](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/6) | [No](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/7) | [Yes](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3/residence/8) |
+
+בתרומת הדשן רמג אין הכרעה מפורשת במקרה של חשד מבוסס ממקור אחר. לפי ערוך השולחן אה״ע כב, ד, כשנראה לבית הדין שהם מתייחדים, יש להפריד ביניהם גם בלי עדים. אם שני הבתים באותה שכונה, הסקנו שהכביש לבדו אינו מספיק. אם השכונות והמבואות נפרדים ואין קשר ביניהם, מתקיימת דרישת המרחק שנבדקה. אין מכאן הכרעה באשמה, בהיתר ביקורים או בחיוב לפנות דירה.
+
+### Which facts change the result?
+
+1. **The court’s assessment.** [Arukh HaShulchan EH 119:28](https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.119.28) explains why the crossing would be noticed. [Rema EH 22:2](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_43206_68.pdf), the Gra there and [Arukh HaShulchan EH 22:4](https://www.sefaria.org/Arukh_HaShulchan%2C_Even_HaEzer.22.4) give a reason to revisit that protection if a court sees grounds to conclude the pair meet privately even without formal witnesses. The latter mentions both courtyard and neighborhood. We infer that a visible crossing within the same neighborhood then falls short.
+2. **A specific allegation.** [Rambam, Issurei Biah 2:12, Venice 1550](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11792_179.pdf) bars sharing an alley and appearing in her neighborhood. Migdal Oz invokes compromising conduct and a persistent report. Maggid Mishneh explains the scope of the alley. Raavad challenges the extension from the mother-in-law precedent. This row assumes the particular pair qualifies. It cannot classify a report merely because someone calls it credible.
+3. **The link to former spouses.** Compare [Rosh, Constantinople 1517, kelal 32](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11615_136.pdf) and [the continuation](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11615_137.pdf). Printed §§15 and 18 correspond to Vilna §§13 and 15. The latter distinguishes reports of seclusion from direct knowledge of intercourse and invokes a remarried former wife. The Gra at EH 11:24 refers to EH 119:7. The comparison supplies no rule for drawing the neighborhood boundary across the road.
+4. **Who moves?** [Nachalat Avot EH §31, Pressburg 1866, 20a](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_1693_45.pdf) considers a neighbor who denies the allegation. The author distinguishes a prospective rental, an existing lease and renewal with corroborating circumstances. He resists displacement during the lease but can put the burden on the man at renewal. [R. Ariel Bareli, p. 128](https://asif.co.il/wp-content/uploads/2025/12/16.-125-129.pdf#page=4) objects that the parties in Rivash were already neighbors. The model keeps this dispute separate from the ordinary rules between former spouses in EH 119:11.
+
+[Residence.lean.inc](Residence.lean.inc) checks distance separately from the original housing answer and records the lease distinction in Nachalat Avot. The generated Lean file checks the nine results against the playground. Neither comparison resolves Terumat HaDeshen’s position on the added facts.
+
+The ledger contains 26 digital citations. We also compared 19 excerpts on 13 scanned pages and reviewed Bareli’s discussion separately. The reading copy contains Rambam on page 1, Rosh on pages 2–3, Rivash on page 4 and the title and responsum of Nachalat Avot on pages 5–6. Run `python3 site/check_beyond_sources.py --residence-only --online --scans` to check the transcripts and page digests.
 
 ## Verification
 

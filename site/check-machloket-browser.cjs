@@ -148,6 +148,39 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    await fits()
    await page.click('[data-fact="1"]')
    assert.equal(await page.locator('.mk-residence').count(),0)
+   await page.click('.mk-study-link a')
+   await page.waitForSelector('#mk-grounds')
+   assert.equal(await page.getAttribute('.mk-homes .mk-facsimile','href'),'eh-119-witnesses.pdf')
+   for(let i=0;i<9;i++){
+    await page.selectOption('#mk-grounds',String(Math.floor(i/3)))
+    await page.selectOption('#mk-area',String(i%3))
+    assert(page.url().endsWith('/eh-119-7/3/residence/'+i))
+    assert.equal(await page.getAttribute('#mk-distance [data-answer]','data-answer'),'????ny?ny'[i])
+    await fits()
+   }
+   await page.click('a.lang')
+   await page.waitForSelector('html[lang="'+(lang==='en'?'he':'en')+'"] #mk-distance [data-answer=y]')
+   assert.equal(await page.inputValue('#mk-grounds'),'2')
+   assert.equal(await page.inputValue('#mk-area'),'2')
+   await go('machloket/eh-119-7/3/residence/4','#mk-distance [data-answer=n]')
+   const chapters=page.locator('.mk-homes article')
+   assert.equal(await chapters.count(),5)
+   for(const summary of await chapters.locator('summary').all())await summary.click()
+   await page.waitForSelector('.mk-homes details[open] a[href$="1693_45.pdf"]')
+   await page.waitForSelector('.mk-homes a[href*="asif.co.il"]')
+   const valid=await page.evaluate(()=>{
+    const study=library.machloket['eh-119-7'].residence
+    return Array.from(document.querySelectorAll('.mk-homes article')).every((el,i)=>{
+     const n=study.notes[i],links=el.querySelectorAll('details a'),quotes=el.querySelectorAll('blockquote')
+     const refs=[...n.texts.map(j=>study.sources[j]),...n.pages.map(j=>study.scans[j])]
+     return links.length===refs.length&&quotes.length===refs.length&&refs.every((r,j)=>
+       links[j].getAttribute('href')===r.url&&quotes[j].textContent===r.quote)
+    })
+   })
+   assert(valid)
+   await fits()
+   await page.click('.mk-homes .mk-nav a[href$="/eh-119-7/3"]')
+   await page.waitForSelector('.mk-seventh .mk-head [data-answer=y]')
    await go('machloket/sixth','#mk-query')
    assert.equal(await page.inputValue('#mk-mode'),'sixth')
    await page.locator('.mk-grid a[href$="/eh-22-8/1"]').click()

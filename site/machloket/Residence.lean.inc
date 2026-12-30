@@ -44,4 +44,45 @@ theorem alternative :
     opposition ((run 3).set 0 .yes) = true ∧
     opposition ((run 3).set 0 .no) = false := by decide
 
+/- Separate comparison of preventive distance rules. This does not supply
+   an answer in Terumat HaDeshen's name. "yes" concerns geography alone.
+   No inference about misconduct, permission to visit or authority to evict. -/
+inductive Grounds where
+  | indications | courtFindsSeclusion | specificPair
+
+inductive Area where
+  | roadOnly | sameNeighborhood | separateWithNoContact
+
+def distanceRule (g : Grounds) (a : Area) : Answer :=
+  match g, a with
+  | .indications, _ | _, .roadOnly => .unknown
+  | _, .sameNeighborhood => .no
+  | _, .separateWithNoContact => .yes
+
+def distances : List Answer :=
+  [Grounds.indications, .courtFindsSeclusion, .specificPair].flatMap fun g =>
+    [Area.roadOnly, .sameNeighborhood, .separateWithNoContact].map (distanceRule g)
+
+theorem roadInsufficient (g : Grounds) :
+    distanceRule g .roadOnly = .unknown ∧ homes true true .independentConcern = .unknown := by
+  cases g <;> decide
+
+theorem separateQuestions :
+    distanceRule .specificPair .separateWithNoContact = .yes ∧
+    homes true true .independentConcern = .unknown ∧
+    dealings .independentConcern = .unknown := by decide
+
+/-- In Nachalat Avot EH §31, assuming his corroborating circumstances
+    and denial, can the man be displaced from the shared neighborhood?
+    Bareli's reading permits earlier action when the court finds risk. -/
+inductive Tenancy where
+  | unexpired | renewal
+
+def displacement : Tenancy → Answer
+  | .unexpired => .no
+  | .renewal => .yes
+
+theorem leaseBoundary :
+    displacement .unexpired = .no ∧ displacement .renewal = .yes := by decide
+
 end Machloket.eh_119_7

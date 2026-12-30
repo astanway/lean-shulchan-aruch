@@ -131,6 +131,39 @@ def formula(table, first=0):
     return f"(if f{first} then {formula(table[1::2], first+1)} else {formula(table[::2], first+1)})"
 
 
+def residence_lean(study):
+    """Check the separate housing study without completing a historical answer again."""
+    notes = study["notes"]
+    for index, group in [("texts", "sources"), ("pages", "scans")]:
+        used = {i for note in notes for i in note[index]}
+        if used != set(range(len(study[group]))):
+            raise ValueError("Unlinked residence evidence")
+    lines = ["", "-- EH 119:7 · Additional grounds for separation. Research inferences only."]
+    for pair in [study["question"], *study["grounds"], *study["areas"]]:
+        if not bilingual(pair):
+            raise ValueError("Missing residence translation")
+        lines.extend("-- " + t for t in pair)
+    for note in notes:
+        for pair in [note["title"], [note["en"], note["he"]], note["test"]]:
+            if not bilingual(pair):
+                raise ValueError("Missing residence note")
+            lines.extend("-- " + t for t in pair)
+        if reading := note.get("reading"):
+            if not bilingual(reading["label"]) or not reading["url"].startswith("https://asif.co.il/"):
+                raise ValueError("Check the linked residence reading")
+            lines += ["-- " + item for item in [*reading["label"], reading["url"]]]
+        for key, group, label in [("texts", "sources", "ref"), ("pages", "scans", "en")]:
+            for i in note[key]:
+                item = study[group][i]
+                lines.append("-- " + item[label] + " · " + item["quote"])
+    if (len(study["grounds"]), len(study["areas"]), len(study["results"])) != (3, 3, 9):
+        raise ValueError("Review the EH 119:7 combinations")
+    answers = ", ".join(ANSWERS[x] for x in study["results"])
+    lines += ["namespace Machloket.eh_119_7", "theorem publishedDistance :",
+              f"    distances = [{answers}] := by decide", "end Machloket.eh_119_7", ""]
+    return "\n".join(lines)
+
+
 def lean_case(key, case, review):
     ns = "Machloket." + key.replace("-", "_")
     width = len(case["facts"])
@@ -171,6 +204,8 @@ def lean_case(key, case, review):
                   "eh-119-7": "Residence"}.get(key)
     if supplement:
         lines.append((MODELS / (supplement + ".lean.inc")).read_text())
+    if "residence" in case:
+        lines.append(residence_lean(case["residence"]))
     return "\n".join(lines)
 
 
@@ -201,6 +236,9 @@ def export(survey, traces, out):
     for field, layer in layers.items():
         if layer.keys() - models.keys():
             raise ValueError(f"Orphaned answer review in {field}")
+    residence = check_beyond_sources.load_answers(name="residence")
+    if set(residence) != {"eh-119-7"}:
+        raise ValueError("Unexpected residence study")
     pins = read("evidence")
     core = (MODELS / "Engine.lean").read_text()
     payload, proofs = {}, {}
@@ -208,6 +246,8 @@ def export(survey, traces, out):
         model = models[key]
         for field, layer in layers.items():
             model = review_answers(key, model, layer.get(key), field)
+        if key in residence:
+            model = dict(model, residence=residence[key])
         case = analyze(key, model, review)
         extra = extras.get(key)
         if pins.get(key) != evidence_hash(model, review, extra):

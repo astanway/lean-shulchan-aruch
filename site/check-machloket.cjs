@@ -218,6 +218,29 @@ assert.deepEqual(Array.from(ids).filter(id=>!models[id].split),[])
 assert.deepEqual(layers.map(l => [l.reviewed,l.resolved]), [[56,21],[35,5],[30,4],[26,8],[18,13],[5,4],[1,1]])
 assert.equal(remaining,0)
 assert.equal(openCases,0)
+// The additional distance study has its own facts and never fills the §243 variant.
+const residential = models['eh-119-7'].residence
+const distanceProof=read('dist/machloket/eh-119-7.lean')
+const witness='eh-119-witnesses.pdf'
+assert.deepEqual(fs.readFileSync(__dirname+'/dist/'+witness),fs.readFileSync(__dirname+'/src/'+witness))
+assert.deepEqual(Object.keys(models).filter(id=>models[id].residence),['eh-119-7'])
+assert.deepEqual({...residential,sources:residential.sources.map(({ref,he,url,quote})=>({ref,he,url,quote}))},
+                 load(['residence'])['eh-119-7'])
+assert.equal(residential.notes.length,5)
+assert.equal(residential.sources.length,26)
+assert.equal(residential.scans.length,19)
+for(const [list,field] of [['sources','texts'],['scans','pages']]){
+  const used=residential.notes.flatMap(n=>n[field])
+  assert.deepEqual(used.sort((a,b)=>a-b),Array.from(residential[list].keys()))
+  for(const item of residential[list])assert(distanceProof.includes(' · '+item.quote))
+}
+for(const n of residential.notes){
+  for(const part of [...n.title,n.en,n.he,...n.test])assert(distanceProof.includes('-- '+part+'\n'))
+}
+assert.equal(residential.results,'????ny?ny')
+assert(distanceProof.includes('distances = [.unknown, .unknown, .unknown, .unknown, .no, .yes, .unknown, .no, .yes] := by decide'))
+assert(distanceProof.includes('theorem leaseBoundary'))
+assert(distanceProof.includes('homes true true .independentConcern = .unknown'))
 assert.equal(row('cm-209-2',0),'nn')
 assert.equal(row('cm-209-2',2),'ny')
 assert.equal(row('oc-587-2',2),'ny')
