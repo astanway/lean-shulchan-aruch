@@ -25,6 +25,7 @@ import external_studies
 import study_translations
 import beyond
 import source_traces
+import machloket
 
 OUT = HERE / "dist"
 TRI = [True, False, None]
@@ -223,6 +224,8 @@ def export():
         payload = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
         (OUT/"data"/(name+".js")).write_text(f"window.library.{name}={payload};\n", encoding="utf8")
     survey, questions = beyond.export(books)
+    models = machloket.export(survey, source_traces.ORDER, OUT)
+    emit("machloket", models)
     emit("traces", source_traces.export(books, questions))
     emit("beyond", survey)
     # Only aggregates travel with the homepage. Load citations on demand.
@@ -235,7 +238,7 @@ def export():
                 group["differing"] += 1
     rules = generate_rules.catalog(books)
     emit("reviews", pair_reviews.export(books, info))
-    emit("meta", dict(beyond=questions, traces=source_traces.ORDER, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
+    emit("meta", dict(beyond=questions, machloket=list(models), traces=source_traces.ORDER, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
                       rules=rules, comparisons=compare_data.export(books),
                       ocStudies=oc_studies.export(), externalStudies=external_studies.export(),
                       ydStudies=yd_studies.export()))

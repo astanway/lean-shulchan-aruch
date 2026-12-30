@@ -1,0 +1,930 @@
+{
+  "cm-3-1": {
+    "ask": [
+      "Do three lay judges meet the learning requirement to compel a hearing?",
+      "האם שלושה הדיוטות עומדים בדרישת הלימוד כדי לכפות דיון?"
+    ],
+    "facts": [
+      [
+        "The first judge is trained",
+        "הדיין הראשון למד דינים"
+      ],
+      [
+        "The other two judges both have training (otherwise neither does)",
+        "שני הדיינים האחרים למדו דינים (אחרת שניהם לא למדו)"
+      ]
+    ],
+    "rules": [
+      [
+        "Rosh",
+        "רא״ש",
+        "nyyy"
+      ],
+      [
+        "Ramah via Tumim",
+        "רמ״ה בתומים",
+        "nnny"
+      ]
+    ],
+    "limit": [
+      "No special acceptance. Maharashdam discusses compulsion. Adding novices cannot supply learning.",
+      "בלי קבלה מיוחדת. המהרשד״ם דן בכפייה. הוספת הדיוטות שלא למדו אינה מוסיפה ידע."
+    ]
+  },
+  "cm-7-8": {
+    "ask": [
+      "May an enemy of a sitting judge remain beside him?",
+      "האם שונאו של דיין רשאי לשבת לצדו?"
+    ],
+    "facts": [
+      [
+        "He judges too, instead of silently observing",
+        "גם הוא דן במקום לצפות בשתיקה"
+      ],
+      [
+        "Private deliberations instead of the hearing",
+        "משא ומתן פנימי במקום שמיעת הטענות"
+      ]
+    ],
+    "rules": [
+      [
+        "Beit Yaakov",
+        "בית יעקב",
+        "nnnn"
+      ],
+      [
+        "Shevut Yaakov",
+        "שבות יעקב",
+        "ynnn"
+      ]
+    ],
+    "limit": [
+      "Pitchei Teshuva reports both replies. The narrower view still excludes observers during deliberations for a separate reason.",
+      "פתחי תשובה מביא את שתי התשובות. גם לשיטה המצמצמת מוציאים משקיפים בעת המשא ומתן מטעם אחר."
+    ]
+  },
+  "cm-11-3": {
+    "ask": [
+      "Can the court rely on neighbors alone at this stage of a summons?",
+      "האם בית הדין יכול לסמוך על השכנים לבדם בשלב זה של ההזמנה?"
+    ],
+    "facts": [
+      [
+        "The summoned person returns that day instead of the next",
+        "המוזמן חוזר באותו יום במקום למחרת"
+      ],
+      [
+        "Imposing a ban after missed summonses instead of setting the first date",
+        "נידוי לאחר אי התייצבות חוזרת במקום קביעת זמן ראשון"
+      ]
+    ],
+    "rules": [
+      [
+        "Ramah",
+        "רמ״ה",
+        "nynn"
+      ],
+      [
+        "R. M. of Saragossa",
+        "ר״מ מסרקסטה",
+        "nyny"
+      ]
+    ],
+    "limit": [
+      "Assume a route bypassing court and neighbors warned of sanctions. A temporary closure need not change the usual route. Tashbetz distinguishes a messenger’s testimony.",
+      "מניחים שדרכו אינה עוברת בבית הדין ושהזהירו את השכנים. סגירה זמנית לא בהכרח משנה את הדרך הרגילה. התשב״ץ מבחין בעדות השליח."
+    ]
+  },
+  "cm-18-1": {
+    "ask": [
+      "May five appointees decide by three votes against two?",
+      "האם חמישה נבחרים מכריעים בשלושה קולות נגד שניים?"
+    ],
+    "facts": [
+      [
+        "Appointed by the litigants instead of the community",
+        "נבחרו בידי בעלי הדין במקום הקהל"
+      ],
+      [
+        "Explicit majority clause instead of silence",
+        "התנו במפורש ללכת אחר הרוב במקום לשתוק"
+      ]
+    ],
+    "rules": [
+      [
+        "Sema on Rema",
+        "סמ״ע בדעת הרמ״א",
+        "nyyy"
+      ],
+      [
+        "R. Akiva Eiger",
+        "רבי עקיבא איגר",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "All five express a view. Sema reconstructs Rema’s distinction. Noda BiYehudah separates advice from an extra vote.",
+      "כולם הביעו דעה. הסמ״ע מציע חילוק בדעת הרמ״א. הנודע ביהודה מבחין בין עצה לתוספת קול."
+    ]
+  },
+  "cm-41-1": {
+    "ask": [
+      "Does the replacement debt certificate pass the tearing requirement?",
+      "האם קיום שטר החוב עומד בדרישת הקריעה?"
+    ],
+    "facts": [
+      [
+        "Original actually torn",
+        "השטר המקורי נקרע בפועל"
+      ],
+      [
+        "Court records what happened instead of remaining silent",
+        "בית הדין מתעד את המעשה במקום לשתוק"
+      ]
+    ],
+    "rules": [
+      [
+        "Maharashdam on Ramah",
+        "מהרשד״ם בדעת הרמ״ה",
+        "yyny"
+      ],
+      [
+        "Tumim on Ramah",
+        "תומים בדעת הרמ״ה",
+        "nnny"
+      ]
+    ],
+    "limit": [
+      "With silence the deciding court knows neither outcome and may presume proper action on Maharashdam’s reading. An intact original remains reusable. Permanent custody is a separate question.",
+      "בשתיקה אין הדיינים יודעים מה נעשה ולפי המהרשד״ם אפשר להניח שנהגו כדין. שטר שלם ניתן לשימוש חוזר. שמירה לצמיתות היא שאלה נפרדת."
+    ]
+  },
+  "cm-67-20": {
+    "ask": [
+      "Does a scholar’s declaration transferring debts to a qualified court suffice?",
+      "האם הצהרת תלמיד חכם המוסר חובות לבית דין ראוי מספיקה?"
+    ],
+    "facts": [
+      [
+        "In the judges’ presence instead of at a distance",
+        "בפני הדיינים במקום מרחוק"
+      ],
+      [
+        "Writing alone instead of an oral declaration",
+        "כתב בלבד במקום אמירה בעל פה"
+      ]
+    ],
+    "rules": [
+      [
+        "R. Yechiel",
+        "ר׳ יחיאל",
+        "ny??"
+      ],
+      [
+        "Mordechai",
+        "מרדכי",
+        "yy??"
+      ]
+    ],
+    "limit": [
+      "Tumim questions the proof about distance. Chatam Sofer had the court draw up a prozbul, leaving the letter alone untested in these two readings.",
+      "התומים מקשה על הראיה למרחק. החתם סופר הורה לבית הדין לכתוב פרוזבול. תוקף המכתב לבדו אינו מוכרע בשתי הקריאות."
+    ]
+  },
+  "cm-72-15": {
+    "ask": [
+      "Does the stated reason for accepting payment instead of the lender’s oath hold for an identical, affordable substitute?",
+      "האם מתקיים הטעם לקבלת תשלום במקום שבועת המלווה כשיש תחליף זהה במחיר המוצע?"
+    ],
+    "facts": [
+      [
+        "Reason to suspect the lender covets this pledge",
+        "יש חשש שהמלווה חומד דווקא משכון זה"
+      ],
+      [
+        "Delay costs the borrower a month of use",
+        "העיכוב מפסיד ללווה חודש שימוש"
+      ]
+    ],
+    "rules": [
+      [
+        "Sema",
+        "סמ״ע",
+        "ynyn"
+      ],
+      [
+        "Urim",
+        "אורים",
+        "yynn"
+      ]
+    ],
+    "limit": [
+      "We isolate suspicion and loss as tests. Urim considers both. Neither prescribes a delivery deadline. Only the lender owes an oath.",
+      "אנו מבודדים חשד והפסד כמבחנים. האורים דן בשניהם. אין כאן מועד אספקה מפורש. רק המלווה חייב שבועה."
+    ]
+  },
+  "cm-81-1": {
+    "ask": [
+      "Is a formal commitment established that defeats the plea of joking after a demand?",
+      "האם הוכחה התחייבות כקניין השוללת טענת השטאה לאחר תביעה?"
+    ],
+    "facts": [
+      [
+        "Community acting publicly instead of three private partners",
+        "קהל שהתכנס ופעל במקום שלושה שותפים פרטיים"
+      ],
+      [
+        "An actual kinyan took place",
+        "נעשה קניין בפועל"
+      ]
+    ],
+    "rules": [
+      [
+        "Urim",
+        "אורים",
+        "nyyy"
+      ],
+      [
+        "Shakh",
+        "ש״ך",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "Shakh rejects this proof from communal status alone. He leaves the actual plea open. Rivash’s other grounds are excluded.",
+      "הש״ך דוחה ראיה זו ממעמד הקהל לבדו ומשאיר את דין הטענה בצריך עיון. שאר טעמי הריב״ש מחוץ למודל."
+    ]
+  },
+  "cm-121-1": {
+    "ask": [
+      "Can the creditor fault the sender for using a route known to be dangerous when dispatching payment?",
+      "האם המלווה יכול לבוא בטענה על השולח שבחר בדרך הידועה כמסוכנת בשעת השילוח?"
+    ],
+    "facts": [
+      [
+        "Creditor named the messenger instead of leaving the choice open",
+        "המלווה קבע מי השליח במקום להשאיר את הבחירה לשולח"
+      ],
+      [
+        "Creditor explicitly authorized that route",
+        "המלווה הרשה במפורש לשלוח בדרך זו"
+      ]
+    ],
+    "rules": [
+      [
+        "Sema",
+        "סמ״ע",
+        "ynnn"
+      ],
+      [
+        "Shakh’s objection",
+        "קושיית הש״ך",
+        "yynn"
+      ]
+    ],
+    "limit": [
+      "We test Shakh’s proposed reading of the Tur. Chiddushei HaRim discusses complying with instructions. Danger arising later needs a separate test.",
+      "נבדקת הצעת הש״ך בדעת הטור. חידושי הרי״ם דן בקיום ההוראות. סכנה שהתחדשה בדרך טעונה בירור נפרד."
+    ]
+  },
+  "cm-155-36": {
+    "ask": [
+      "Can the neighbor object to the smoke at this stage?",
+      "האם השכן רשאי למחות בעשן בשלב זה?"
+    ],
+    "facts": [
+      [
+        "Constant smoke instead of occasional smoke",
+        "עשן תדיר במקום עשן מזדמן"
+      ],
+      [
+        "After years of silence instead of at the outset",
+        "לאחר שנות שתיקה במקום בתחילה"
+      ]
+    ],
+    "rules": [
+      [
+        "Terumat HaDeshen",
+        "תרומת הדשן",
+        "nyny"
+      ],
+      [
+        "Shakh",
+        "ש״ך",
+        "yyny"
+      ]
+    ],
+    "limit": [
+      "Ordinary prescriptive conditions are assumed for occasional smoke. Daily recurrence alone does not tell us whether smoke lingers most of the day.",
+      "מניחים ששאר תנאי החזקה התקיימו בעשן מזדמן. חזרה יומית אינה מלמדת אם העשן שוהה רוב היום."
+    ]
+  },
+  "cm-156-5": {
+    "ask": [
+      "Can an established local artisan object to another local workshop on the ground of lost custom?",
+      "האם אומן מקומי ותיק יכול לעכב אומן מקומי אחר מחמת פגיעה בפרנסתו?"
+    ],
+    "facts": [
+      [
+        "New workshop at the entrance instead of alongside the first",
+        "הסדנה החדשה בפתח המבוי במקום לצד הישנה"
+      ],
+      [
+        "Blind alley instead of a through street with alternate access",
+        "מבוי סתום במקום רחוב מפולש עם גישה חלופית"
+      ]
+    ],
+    "rules": [
+      [
+        "Beit Yosef",
+        "בית יוסף",
+        "nnnn"
+      ],
+      [
+        "Darkei Moshe",
+        "דרכי משה",
+        "nnny"
+      ]
+    ],
+    "limit": [
+      "Only the sole-entrance case forces every customer to pass the new workshop first. Maharsham discusses a different trade. Residents’ objections are separate.",
+      "רק כשהסדנה החדשה בכניסה היחידה כל לקוח חייב לעבור תחילה על פניה. המהרש״ם דן במקצוע אחר. מחאת השכנים היא עניין נפרד."
+    ]
+  },
+  "cm-171-3": {
+    "ask": [
+      "May the partners divide the entire plot under the Babylonian workday measure?",
+      "האם השותפים יכולים לחלק את כל השטח לפי שיעור יום עבודה בבבל?"
+    ],
+    "facts": [
+      [
+        "Two whole workdays per share instead of one",
+        "שני ימי עבודה שלמים לכל חלק במקום אחד"
+      ],
+      [
+        "An additional half day per share",
+        "נוסף חצי יום לכל חלק"
+      ]
+    ],
+    "rules": [
+      [
+        "Sema",
+        "סמ״ע",
+        "yyyy"
+      ],
+      [
+        "Taz’s inclination",
+        "נטיית הט״ז",
+        "yynn"
+      ]
+    ],
+    "limit": [
+      "Ba’er Hetev reports the dispute at one and a half days. Two and a half is our extension. Neither settles the count of thirty-five trees.",
+      "באר היטב מביא את המחלוקת ביום ומחצה. יומיים ומחצה הם הרחבה שלנו. אין כאן הכרעה בשלושים וחמישה אילנות."
+    ]
+  },
+  "cm-209-2": {
+    "ask": [
+      "Does the description suffice in the chametz sale discussed by Be’er Yitzchak?",
+      "האם תיאור החמץ מספיק במכירה הנידונה בבאר יצחק?"
+    ],
+    "facts": [
+      [
+        "Each kind listed instead of one collective label",
+        "פירוט כל מין במקום כותרת כוללת"
+      ],
+      [
+        "After the sale instead of planning it",
+        "בדיעבד במקום לכתחילה"
+      ]
+    ],
+    "rules": [
+      [
+        "Mekor Chayim",
+        "מקור חיים",
+        "nyny"
+      ],
+      [
+        "Be’er Yitzchak",
+        "באר יצחק",
+        "?yyy"
+      ]
+    ],
+    "limit": [
+      "The strict model carries the listing requirement into review after sale. Be’er Yitzchak relies on additional safeguards absent from an ordinary chest sale.",
+      "המודל המחמיר מחיל את דרישת הפירוט גם בדיעבד. באר יצחק מצרף אמצעי חיזוק שאינם במכירת תיבה רגילה."
+    ]
+  },
+  "cm-237-1": {
+    "ask": [
+      "Would the proposed bargain analogy excuse overtaking a protected buyer after the price was agreed?",
+      "האם הדמיון למציאה לפי המודל מתיר להקדים קונה מוגן אחרי פסיקת דמים?"
+    ],
+    "facts": [
+      [
+        "Exceptional discount instead of the usual price",
+        "הנחה חריגה במקום המחיר הרגיל"
+      ],
+      [
+        "No comparable deal elsewhere",
+        "אין עסקה מקבילה במקום אחר"
+      ]
+    ],
+    "rules": [
+      [
+        "Ramban via Netivot",
+        "רמב״ן בנתיבות",
+        "nnnn"
+      ],
+      [
+        "Bach’s analogy",
+        "היקש מהב״ח",
+        "nnny"
+      ]
+    ],
+    "limit": [
+      "We transfer Bach’s test for unique lease profits to a discount, excluding local enactments. Terumat HaDeshen gives no distance limit.",
+      "אנו מקישים מרווחי חכירה מיוחדים בב״ח להנחה, בלי תקנות מקומיות. תרומת הדשן אינו נותן שיעור למרחק."
+    ]
+  },
+  "cm-290-15": {
+    "ask": [
+      "May a guardian assess charity against orphans who can afford it?",
+      "האם אפוטרופוס רשאי לפסוק צדקה על יתומים האמודים לכך?"
+    ],
+    "facts": [
+      [
+        "Court expressly authorizes the assessment",
+        "בית הדין נתן רשות מפורשת"
+      ],
+      [
+        "The gift enhances the orphans’ standing",
+        "המתנה מקנה ליתומים שם טוב"
+      ]
+    ],
+    "rules": [
+      [
+        "Maggid Mishneh via Sema",
+        "מגיד משנה בסמ״ע",
+        "nyyy"
+      ],
+      [
+        "Taz",
+        "ט״ז",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "The first model gives court permission the broad scope Taz questions. Chatam Sofer discusses standing in a burial expense case.",
+      "המודל הראשון נותן לרשות בית הדין את ההיקף הרחב שעליו מקשה הט״ז. החתם סופר דן בכבוד בהוצאות קבורה."
+    ]
+  },
+  "cm-312-7": {
+    "ask": [
+      "May a tenant leaving without notice substitute a suitable tenant?",
+      "האם שוכר היוצא בלי הודעה רשאי להעמיד שוכר הגון במקומו?"
+    ],
+    "facts": [
+      [
+        "Rent prepaid",
+        "השכר שולם מראש"
+      ],
+      [
+        "Express substitution clause instead of silence",
+        "היתר החלפה מפורש בחוזה במקום שתיקה"
+      ]
+    ],
+    "rules": [
+      [
+        "Mahara Sasson",
+        "מהר״א ששון",
+        "yny?"
+      ],
+      [
+        "Maharam",
+        "מהר״ם",
+        "y?y?"
+      ]
+    ],
+    "limit": [
+      "Maharam permits substitution even without a clause in his case. He leaves prepayment untested. The cited restriction does not discuss an express override.",
+      "המהר״ם מתיר במקרה שלו אף בלי תנאי. אין בו בירור של תשלום מראש. בהגבלה המצוטטת לא נתבררה התנאה מפורשת."
+    ]
+  },
+  "cm-321-1": {
+    "ask": [
+      "Does the field lease include the spring itself?",
+      "האם המעיין עצמו בכלל חכירת השדה?"
+    ],
+    "facts": [
+      [
+        "The field needs the spring for irrigation",
+        "השדה זקוק למעיין להשקיה"
+      ],
+      [
+        "The lease expressly includes the spring",
+        "המעיין נכלל בחוזה במפורש"
+      ]
+    ],
+    "rules": [
+      [
+        "Netivot",
+        "נתיבות",
+        "nnyy"
+      ],
+      [
+        "Ra’anach via Chatam Sofer",
+        "ראנ״ח בחתם סופר",
+        "?yyy"
+      ]
+    ],
+    "limit": [
+      "Express terms are assumed binding. Netivot allows a regional-loss deduction even without leasing the spring. Neither sets a threshold for land served by a second canal.",
+      "מניחים שהתנאי המפורש מחייב. הנתיבות מאפשר ניכוי במכת מדינה אף כשהמעיין אינו מוחכר. אין כאן שיעור לשטח שמושקה מתעלה אחרת."
+    ]
+  },
+  "cm-333-4": {
+    "ask": [
+      "Does a contractor who quits an eight-dinar job receive four dinars?",
+      "האם קבלן שחזר בו ממלאכה בשמונה דינרים מקבל ארבעה?"
+    ],
+    "facts": [
+      [
+        "Half the work is done instead of a quarter",
+        "הושלמה מחצית המלאכה במקום רבע"
+      ],
+      [
+        "Finishing costs six dinars instead of two",
+        "ההשלמה עולה שישה דינרים במקום שניים"
+      ]
+    ],
+    "rules": [
+      [
+        "Sema",
+        "סמ״ע",
+        "nynn"
+      ],
+      [
+        "Shakh’s proposal",
+        "הצעת הש״ך",
+        "?n?n"
+      ]
+    ],
+    "limit": [
+      "Sema’s calculation assumes uniform work. Shakh suggests two for the half completed when completion costs two, leaves it for study and gives no quarter calculation.",
+      "חישוב הסמ״ע מניח מלאכה אחידה. כשההשלמה עולה שניים הש״ך מציע שניים על המחצית שהושלמה, משאיר בצריך עיון ואינו מחשב רבע."
+    ]
+  },
+  "cm-334-4": {
+    "ask": [
+      "Does the teacher receive full wages when a pupil’s recurring illness cancels lessons and the parent knew the risk?",
+      "האם מלמד מקבל שכר מלא כשהשיעורים בוטלו עקב מחלת תלמיד חוזרת שההורה הכיר?"
+    ],
+    "facts": [
+      [
+        "This teacher demonstrably prefers leisure to teaching",
+        "ידוע שמלמד זה מעדיף בטלה על הוראה"
+      ],
+      [
+        "The teacher also knew the risk when hired",
+        "גם המלמד ידע על הסיכון בשעת השכירות"
+      ]
+    ],
+    "rules": [
+      [
+        "Rashba via Taz",
+        "רשב״א בט״ז",
+        "ynnn"
+      ],
+      [
+        "Chatam Sofer",
+        "חתם סופר",
+        "y?nn"
+      ]
+    ],
+    "limit": [
+      "Shared knowledge follows the seif. Rashba allows idle-worker pay for the exception. Chatam Sofer invokes the usual preference in a circumcision case without testing that exception.",
+      "בידיעה משותפת הולכים לפי הסעיף. הרשב״א מאפשר שכר כפועל בטל בחריג. החתם סופר מסתמך בעניין מילה על ההעדפה הרגילה ואינו בוחן את החריג."
+    ]
+  },
+  "cm-360-5": {
+    "ask": [
+      "Does a thief acquire stolen stones through a change?",
+      "האם הגזלן קונה את האבנים הגזולות בשינוי?"
+    ],
+    "facts": [
+      [
+        "The stones are set into a building instead of left loose",
+        "האבנים נקבעו בבניין ולא נותרו מונחות"
+      ],
+      [
+        "The stones were permanently reshaped by dressing",
+        "האבנים סותתו ושינו את צורתן ללא אפשרות החזרה"
+      ]
+    ],
+    "rules": [
+      [
+        "Rashi via Ketzot",
+        "רש״י בקצות",
+        "nyyy"
+      ],
+      [
+        "Tosafot via Ketzot",
+        "תוספות בקצות",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "Ketzot isolates fixing removable stones and suggests a change of name for Rashi. Irreversible dressing is independent of fixing. Restitution concessions are a separate issue.",
+      "הקצות מבחין בקביעת אבנים הניתנות להסרה ומציע שלרש״י יש שינוי השם. סיתות בלתי הפיך עומד בפני עצמו. תקנת השבים היא עניין נפרד."
+    ]
+  },
+  "eh-2-11": {
+    "ask": [
+      "For a father with children, does the sibling risk bar marriage in a second, distinct region?",
+      "האם חשש נישואי אח ואחות אוסר על אב לילדים לשאת אישה במדינה אחרת?"
+    ],
+    "facts": [
+      [
+        "The first marriage ended in divorce",
+        "הנישואין הראשונים הסתיימו בגירושין"
+      ],
+      [
+        "The second woman is past childbearing age",
+        "האישה השנייה פסקה מללדת"
+      ]
+    ],
+    "rules": [
+      [
+        "Tashbetz",
+        "תשב״ץ",
+        "yynn"
+      ],
+      [
+        "Beit Meir’s proposal",
+        "הצעת בית מאיר",
+        "yn?n"
+      ]
+    ],
+    "limit": [
+      "Tashbetz focuses on possible offspring. Beit Meir suggests a limit to concurrent marriages because children usually accompany the father after divorce. The border test stays open.",
+      "התשב״ץ מתמקד באפשרות להוליד. בית מאיר מציע לצמצם לנישואין מקבילים כי אחרי גירושין הילדים לרוב הולכים עם האב. הגדרת הגבול נשארת פתוחה."
+    ]
+  },
+  "eh-17-26": {
+    "ask": [
+      "Does the freezing argument by itself establish preservation for facial identification on day four?",
+      "האם טענת הקיפאון לבדה מבססת שימור לצורך זיהוי פנים ביום הרביעי?"
+    ],
+    "facts": [
+      [
+        "Severe freezing weather continued throughout",
+        "שרר קור מקפיא לאורך כל התקופה"
+      ],
+      [
+        "The body was recovered from water and seen the next morning (otherwise on land throughout)",
+        "הגופה הוצאה מהמים ונראתה למחרת בבוקר (אחרת הייתה ביבשה כל הזמן)"
+      ]
+    ],
+    "rules": [
+      [
+        "Beit Shmuel",
+        "בית שמואל",
+        "nyn?"
+      ],
+      [
+        "Chelkat Mechokek via Pitchei Teshuva",
+        "חלקת מחוקק בפתחי תשובה",
+        "n?nn"
+      ]
+    ],
+    "limit": [
+      "Without sustained cold no other freezing evidence is assumed. Pitchei Teshuva suggests that a body seen frozen after a delay could have frozen late. This need not contradict the land case.",
+      "בהיעדר קור רצוף אין מניחים ראיה אחרת לקיפאון. פתחי תשובה מציע שגופה שנראתה קפואה באיחור אולי קפאה רק אחר כך. אין הכרח שחלקו ביבשה."
+    ]
+  },
+  "eh-22-8": {
+    "ask": [
+      "With her husband in town, is seclusion with this man permitted?",
+      "כשבעלה בעיר, האם מותר לה להתייחד עם איש זה?"
+    ],
+    "facts": [
+      [
+        "Her husband is unaware of her location",
+        "בעלה אינו יודע היכן היא"
+      ],
+      [
+        "She and the man grew up together",
+        "היא והאיש גדלו יחד"
+      ]
+    ],
+    "rules": [
+      [
+        "Tosafot via Beit Shmuel",
+        "תוספות בבית שמואל",
+        "y?nn"
+      ],
+      [
+        "Rashi via Ba’er Hetev",
+        "רש״י בבאר היטב",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "The seif excludes special familiarity. Binat Adam challenges deterrence at an unknown address, a case left open here for Tosafot. Rashi’s exemption concerns lashes.",
+      "הסעיף מוציא מכלל ההיתר מי שגס בה. בינת אדם מקשה על ההרתעה בכתובת לא ידועה, מקרה שנותר פתוח כאן בדעת תוספות. הפטור ברש״י נוגע למלקות."
+    ]
+  },
+  "eh-38-10": {
+    "ask": [
+      "The father initially remained silent. Does that satisfy an express betrothal condition of silence upon hearing?",
+      "האב שתק בתחילה. האם התקיים תנאי קידושין מפורש שישתוק בשעת שמיעה?"
+    ],
+    "facts": [
+      [
+        "He first heard away from home, apart from the groom",
+        "שמע לראשונה מחוץ לביתו והרחק מהחתן"
+      ],
+      [
+        "He later protested at home, immediately on return if away",
+        "מחה אחר כך בביתו, ואם היה בחוץ מחה מיד כשחזר"
+      ]
+    ],
+    "rules": [
+      [
+        "Rema via Beit Shmuel",
+        "רמ״א בבית שמואל",
+        "yyyn"
+      ],
+      [
+        "Beit Shmuel’s objection",
+        "קושיית בית שמואל",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "Rema allows for apparently futile protest away from home. Beit Shmuel challenges the analogy to Rivash. A groom standing beside the absent father remains untested.",
+      "הרמ״א מתחשב במחאה שנראית חסרת תועלת מחוץ לבית. בית שמואל מקשה על הלימוד מהריב״ש. המקרה שבו החתן לצד האב מחוץ לבית לא הוכרע."
+    ]
+  },
+  "eh-50-3": {
+    "ask": [
+      "After the bride withdraws, can the groom recover the disputed feast expense?",
+      "כשהכלה חוזרת בה, האם החתן יכול לגבות את הוצאת הסעודה שבמחלוקת?"
+    ],
+    "facts": [
+      [
+        "The claim concerns only the excess above local custom",
+        "התביעה נוגעת רק לתוספת שמעבר למנהג המקום"
+      ],
+      [
+        "Witnesses prove the amount, otherwise disputed and unproved",
+        "עדים מוכיחים את הסכום שאחרת שנוי במחלוקת וללא ראיה"
+      ]
+    ],
+    "rules": [
+      [
+        "Raavad via Taz",
+        "ראב״ד בט״ז",
+        "nnnn"
+      ],
+      [
+        "Maggid Mishneh via Beit Shmuel",
+        "מגיד משנה בבית שמואל",
+        "nnyn"
+      ]
+    ],
+    "limit": [
+      "Raavad objects to liability for voluntary spending. The custom-based model uses the seif’s proof requirement and Radbaz’s limit on excess reported by Ba’er Hetev.",
+      "הראב״ד משיג על חיוב בהוצאה מרצון. המודל המבוסס על מנהג משלב את דרישת העדים שבסעיף ואת הגבלת התוספת ברדב״ז המובא בבאר היטב."
+    ]
+  },
+  "eh-62-2": {
+    "ask": [
+      "May two unrelated brides be praised together in one town?",
+      "האם מותר לקלס יחד שתי כלות שאינן קרובות בעיר אחת?"
+    ],
+    "facts": [
+      [
+        "There is enough praise for the first bride",
+        "יש די קילוס לכלה הראשונה"
+      ],
+      [
+        "There is enough praise for the second bride",
+        "יש די קילוס לכלה השנייה"
+      ]
+    ],
+    "rules": [
+      [
+        "First view in the Gra",
+        "דעה ראשונה בגר״א",
+        "nnny"
+      ],
+      [
+        "Dissent in the Gra",
+        "הדעה החולקת בגר״א",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "The dissent fears resentment even with ample praise. Applying this to banquet honors is an analogy. Radbaz addresses joint blessings for grooms, a different act.",
+      "הדעה החולקת חוששת לאיבה גם כשיש שפע קילוס. היישום על כיבודים בסעודה הוא בדרך היקש. הרדב״ז דן במעשה אחר, ברכה משותפת לחתנים."
+    ]
+  },
+  "eh-64-3": {
+    "ask": [
+      "Are first marital relations permitted at the chosen time despite the risk of hurried slaughter?",
+      "האם מצד החשש שימהר לשחוט מותר לבעול בתחילה במועד שנבחר?"
+    ],
+    "facts": [
+      [
+        "Saturday night instead of Friday night",
+        "מוצאי שבת במקום ליל שבת"
+      ],
+      [
+        "All feast preparations finished before Shabbat",
+        "כל הכנות הסעודה הסתיימו לפני שבת"
+      ]
+    ],
+    "rules": [
+      [
+        "Students of Rabbeinu Yonah",
+        "תלמידי רבנו יונה",
+        "yny?"
+      ],
+      [
+        "R. Meir Halevi",
+        "ר׳ מאיר הלוי",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "The students fear hurried slaughter before Shabbat ends for the meal afterward. They give no express exception for complete preparation. Neither argument fixes the Sunday wedding custom discussed separately from Friday practice.",
+      "התלמידים חוששים שימהר לשחוט לפני צאת השבת לצורך סעודת מוצאי שבת. אין בדבריהם חריג מפורש להכנה מלאה. אין מכאן הכרעה על מנהג נישואין ביום ראשון מכוח המנהג בערב שבת."
+    ]
+  },
+  "eh-119-7": {
+    "ask": [
+      "After she remarries, is there clear permission for the town’s only two Jewish households to live this way?",
+      "לאחר שנישאה לאחר, האם יש היתר ברור לשתי המשפחות היהודיות היחידות בעיירה לגור כך?"
+    ],
+    "facts": [
+      [
+        "Distant houses as in the responsum instead of one courtyard",
+        "בתים מרוחקים כבתשובה במקום חצר משותפת"
+      ],
+      [
+        "There is already suspicion about the former spouses",
+        "כבר יש חשד בנוגע לבני הזוג לשעבר"
+      ]
+    ],
+    "rules": [
+      [
+        "Terumat HaDeshen",
+        "תרומת הדשן",
+        "nyn?"
+      ],
+      [
+        "Chelkat Mechokek",
+        "חלקת מחוקק",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "Chelkat Mechokek challenges straightforward permission even for distant homes, especially with suspicion. His caution does not establish a categorical ban. Separate entrances are untested.",
+      "חלקת מחוקק מפקפק בהיתר פשוט אף בבתים מרוחקים, בייחוד כשיש חשד. פקפוקו אינו קובע איסור מוחלט. אין כאן הכרעה על כניסות נפרדות."
+    ]
+  },
+  "eh-169-12": {
+    "ask": [
+      "For a weak levir unable to stand unaided, is seated shoe removal acceptable at this stage?",
+      "ליבם חלש שאינו יכול לעמוד לבדו, האם חליצת המנעל בישיבה מתקבלת בשלב זה?"
+    ],
+    "facts": [
+      [
+        "He can stand with a staff",
+        "הוא יכול לעמוד בעזרת מקל"
+      ],
+      [
+        "Removal already occurred instead of being planned",
+        "החליצה כבר נעשתה ולא רק מתוכננת"
+      ]
+    ],
+    "rules": [
+      [
+        "Beit Shmuel",
+        "בית שמואל",
+        "ynyy"
+      ],
+      [
+        "Rambam via Beit Shmuel",
+        "רמב״ם בבית שמואל",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "Assume proper foot pressure. The seif covers completed removal and inability to stand. Terumat HaDeshen concerns an ill woman. Beit Shmuel’s staff addresses the man specifically.",
+      "מניחים שהרגל נדחקה כראוי. הסעיף עוסק בדיעבד ובאי יכולת לעמוד. תרומת הדשן דן באישה חולה. עצת המקל של בית שמואל עוסקת ביבם עצמו."
+    ]
+  }
+}

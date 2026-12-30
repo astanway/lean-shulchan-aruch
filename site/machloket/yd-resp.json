@@ -1,0 +1,106 @@
+{
+  "yd-84-12": {
+    "ref": "Teshuvot Meshiv Davar, Volume I 28:9",
+    "lookup": "Shulchan_Arukh,_Yoreh_De'ah.84",
+    "quote": "שהרי עוסק להפריד ולא לערב ולבטל",
+    "edition": "Warsaw, 1894",
+    "license": "unknown",
+    "sha256": "a4a99bd724dcfb9fb2cec4bf3fafc784ddf6dd9cbf9e07d12d76d797600a1492",
+    "note": [
+      "Meshiv Davar endorses R. Akiva Eiger’s explanation that straining honey aims to separate insects. This addresses intentional nullification and leaves the effect of twelve months in water open.",
+      "המשיב דבר מקבל את הסבר ר׳ עקיבא איגר שמטרת סינון הדבש היא להפריד את החרקים. הדברים עוסקים בביטול איסור לכתחילה ומשאירים פתוחה את שאלת השהייה במים שנים עשר חודש."
+    ],
+    "he": "תשובות משיב דבר, חלק א כ״ח:ט׳"
+  },
+  "yd-101-3": {
+    "ref": "Teshuvot HaRosh 20:17:2",
+    "lookup": "Chullin.100a",
+    "quote": "דלא בעינן שתהא ראויה ליתן לפני האורחין כמו שהיא עתה",
+    "edition": "She'elot u'Teshuvot haRosh, Vilna, 1881",
+    "license": "Public Domain",
+    "sha256": "4ac57820d95e77e17ce5effc9ddb2f8abcd2809d4069bc878372f1257f20b4f0",
+    "note": [
+      "Rosh counts a raw portion if its size would suit an honored guest after cooking. Whether a whole fish is served as one portion still depends on the circumstances.",
+      "הרא״ש מחשיב גם חתיכה חיה ששיעורה ראוי להגשה לאורח נכבד לאחר בישול. השאלה אם מגישים דג שלם כמנה אחת עדיין תלויה בנסיבות."
+    ],
+    "he": "תשובות הרא\"ש כ׳:י״ז:ב׳"
+  },
+  "yd-110-6": {
+    "ref": "Responsa Rav Pealim, Volume I, Yoreh Deah 23:26",
+    "lookup": "Shulchan_Arukh,_Yoreh_De'ah.110",
+    "quote": "משום שיש לביצים פה עירנו דין חר\"ל דלא בטלה",
+    "edition": "Rav Pealim, Jerusalem 1901-1912",
+    "license": "Public Domain",
+    "sha256": "778d20e9a10fb60f1bff4183371b562b04d8ca98cbd24fd1bc0e718cc47d4501",
+    "note": [
+      "Rav Pealim attributes local practice to serving hot eggs to Shabbat guests. This gives the eggs special standing even without a proof from sale by count. Witnessed laying is a separate question.",
+      "רב פעלים תולה את מנהג עירו בהגשת ביצים חמות לאורחים בשבת. כך יש לביצים חשיבות גם בלי ראיה ממכירה במניין. דין הטלה שנראתה הוא שאלה נפרדת."
+    ],
+    "he": "שו\"ת רב פעלים, חלק א, יורה דעה כ״ג:כ״ו"
+  },
+  "yd-130-6": {
+    "ref": "Noda BiYehudah II, Yoreh Deah 71:3",
+    "lookup": "Shulchan_Arukh,_Yoreh_De'ah.118",
+    "quote": "חתימות שכולם נחתמו בחותם אחד כחד חשיבי",
+    "edition": "Noda Bi-Yehudah Part II; Warsaw, 1880",
+    "license": "Public Domain",
+    "sha256": "b1a05681f0437acea39b484afb1f758e873e607c5a6074c4e3c3378407dd6254",
+    "note": [
+      "Noda BiYehudah counts even a hundred impressions of one stamp as one seal. In that emergency he separately relies on the original guard recognizing his seal.",
+      "הנודע ביהודה מונה גם מאה חתימות באותו חותם כחותם אחד. כהוראת שעה הוא מסתמך בנפרד על כך שהשומר הראשון מכיר את חותמו."
+    ],
+    "he": "נודע ביהודה מהדורא תנינא, יורה דעה ע״א:ג׳"
+  },
+  "yd-217-4": {
+    "ref": "Teshuvot Maharik 174:1",
+    "lookup": "Chullin.104a",
+    "quote": "דלא מימליך עלייהו שליח כלל",
+    "edition": "Responsa Maharik, Warsaw 1884",
+    "license": "Public Domain",
+    "sha256": "f8b9f13c494cebc8c6d2c998f835bc5e0a81e4fdb902ecafe033cdd158153630",
+    "note": [
+      "Maharik explains why fish and locusts fall outside a meat vow when a messenger would never ask about substituting them. Liver tests the other case, where the messenger would ask.",
+      "המהרי״ק מסביר מדוע דגים וחגבים מחוץ לנדר מבשר כשהשליח כלל לא היה נמלך עליהם. בכבד נבחן המקרה שבו השליח היה נמלך."
+    ],
+    "he": "שו\"ת מהרי\"ק קע״ד:א׳"
+  },
+  "yd-296-33": {
+    "ref": "Teshuvot Maharsham Volume I 179:5",
+    "lookup": "Shabbat.85a",
+    "quote": "דמפרש רחב\"א גופיה טעמא דמתניתין דהנוטע שתים כנגד שתים",
+    "edition": "Warsaw, 1902",
+    "license": "unknown",
+    "sha256": "8f6ffcedf4b3b1d423c0df9a3bc5864cda8b16c13168349ba685f14f4ff4f08c",
+    "note": [
+      "Maharsham cites the Jerusalem Talmud on the vineyard pattern of two vines opposite two in discussing planting boundaries. This supplies context for the outer rows and leaves the treatment of rows marked for removal open.",
+      "המהרש״ם מביא בדיונו בגבולות הנטיעה את הירושלמי על סידור גפנים שתיים כנגד שתיים. זהו רקע לצירוף השורות החיצוניות. דין השורות המיועדות לעקירה נשאר פתוח."
+    ],
+    "he": "שו\"ת מהרש\"ם חלק א קע״ט:ה׳"
+  },
+  "yd-297-26": {
+    "ref": "Mishpetei Uziel, Volume VI, Yoreh De'ah 85:19",
+    "lookup": "Mishneh_Torah,_Diverse_Species.4",
+    "quote": "יש להם עלין ארוכין שמסתבכין זב\"ז",
+    "edition": "Mishpetei Uziel, Jerusalem, 1995-2005",
+    "license": "CC-BY-NC",
+    "sha256": "fbbc2c2db61c3e2d618d305e0856b8a8b4a5e702c5030dc394953111bce35a75",
+    "note": [
+      "Mishpetei Uziel explains Rashi’s concern that long leaves entangle across furrows. He contrasts single rows with paired rows, leaving the mixed layout of two, one and one for separate analysis.",
+      "משפטי עוזיאל מבאר לפי רש״י את החשש שהעלים הארוכים יסתבכו גם מעבר לתלם. הוא משווה שורות יחידות לזוגות שורות. סידור של שתיים, אחת ואחת מצריך עיון נפרד."
+    ],
+    "he": "משפטי עוזיאל, חלק ו, יורה דעה חלק ג פ״ה:י״ט"
+  },
+  "yd-297-34": {
+    "ref": "Responsa Benei Banim, Volume I 3:12",
+    "lookup": "Shulchan_Arukh,_Yoreh_De'ah.297",
+    "quote": "אם יש שם מחיצת י' טפחים מותר לנטוע סמוך לגדר",
+    "edition": "Responsa Benei Banim, Jerusalem 1981-2005",
+    "license": "CC-BY-NC",
+    "sha256": "571afa8e2cb34b1d400e2c0c4f946cf5e209dadac896837419d73cab4e6b1f5a",
+    "note": [
+      "Benei Banim cites a ten-handbreadth partition between plantings as a distinct means of separation. A fence around the whole bed does not itself divide the species inside it.",
+      "בני בנים מביא מחיצה בגובה עשרה טפחים בין הזריעות כאמצעי הפרדה בפני עצמו. לענייננו, גדר המקיפה את כל הערוגה אינה חוצצת כשלעצמה בין המינים שבתוכה."
+    ],
+    "he": "שו\"ת בני בנים, חלק ראשון ג׳:י״ב"
+  }
+}

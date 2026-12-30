@@ -14,6 +14,14 @@ The sixteen illustrated cases use the inputs defined in `build.py`. Each engravi
 
 [Compare the two courtyard readings](https://matanpaul.github.io/lean-shulchan-aruch/#en/play/courts/5/readings) · [השוואת הקריאות בשתי החצרות](https://matanpaul.github.io/lean-shulchan-aruch/#he/play/courts/5/readings). אוהב בן ינאי ([@ohavben](https://github.com/matanpaul/lean-shulchan-aruch/issues/1)) proposed the comparison and supplied the first Lean checks. The [bounded Lean model](../ShulchanAruch/External/Courtyards.lean) checks all nine positive splits of ten in the given layout. Arukh HaShulchan 55:22 addresses six and four directly. Reading “individual” as a strict numerical limit in Mishnah Berurah 55:55 and Levushei Serad 55:17 is a hypothesis. Compare is opt-in and never changes the score or the three printed examples.
 
+### Machloket Engine · מנוע המחלוקות
+
+[English](http://127.0.0.1:8741/#en/machloket) · [עברית](http://127.0.0.1:8741/#he/machloket) · [Model format and verification](machloket/README.md)
+
+Search by topic, seif or authority. Each checkbox states a fact. Clearing it means the stated alternative applies. The link preserves the selected facts across languages. Compare the positions, try the nearest difference, inspect all combinations and download the standalone Lean file. The source panel includes the reviewed commentaries, responsa and Arukh HaShulchan scans. Some sources discuss only the reason or a related case. Open answers stay open.
+
+חפשו לפי נושא, סעיף או פוסק. סמנו אילו פרטים מתקיימים ובדקו מהו השינוי הקטן ביותר המבדיל בין הקריאות. הקישור שומר את הבחירה במעבר בין השפות. בכל מקרה אפשר לקרוא את המקורות, לבחון את כל הצירופים ולהוריד את קובץ ההוכחה. היעדר הכרעה אינו תשובה שלילית.
+
 ### Discoveries · תגליות
 
 [From the Tanakh to the Shulchan Aruch](http://127.0.0.1:8741/#en/trace) · [מהתנ״ך לשולחן ערוך](http://127.0.0.1:8741/#he/trace)
@@ -64,7 +72,7 @@ The source links identify the texts consulted, including Hebrew Wikisource and t
 
 [Illustrated gallery](http://127.0.0.1:8741/#en/beyond) · [גלריית האיורים](http://127.0.0.1:8741/#he/beyond) · [New questions](http://127.0.0.1:8741/#en/beyond/new) · [שאלות חדשות](http://127.0.0.1:8741/#he/beyond/new)
 
-The collection follows [Ohav Ben Yanai’s courtyard question](https://github.com/matanpaul/lean-shulchan-aruch/issues/1). All 213 questions have individual illustrations and bilingual controls. The gallery opens with 24 previews per page. Hover or focus to preview the change. In a case, select the drawing or use the labeled controls. On a touch screen, tap the drawing to preview and again to apply. Switching languages keeps the selected variation. The 16 pairs in [beyond.lean](beyond.lean) use the existing evaluator at build time. In each pair the original input matches a conditional outcome. A condition of each matching rule fails on the second input and the model returns no matching conditional outcome after excluding classifications. The rope and pool illustrations show arithmetic only. The other 195 comparisons are thought experiments. Each shows the original situation and a proposed variation, with a link to the highlighted source. Responses are unscored and temporary.
+The collection follows [Ohav Ben Yanai’s courtyard question](https://github.com/matanpaul/lean-shulchan-aruch/issues/1). All 213 questions have individual illustrations and bilingual controls. The gallery opens with 24 previews per page. Hover or focus to preview the change. In a case, select the drawing or use the labeled controls. On a touch screen, tap the drawing to preview and again to apply. Switching languages keeps the selected variation. The 16 pairs in [beyond.lean](beyond.lean) use the existing evaluator at build time. In each pair the original input matches a conditional outcome. A condition of each matching rule fails on the second input and the model returns no matching conditional outcome after excluding classifications. The rope and pool illustrations show arithmetic only. The original survey treats the other 195 comparisons as thought experiments. The separate Machloket Engine tests specific interpretations for 80 of these. Each shows the original situation and a proposed variation, with a link to the highlighted source. Responses are unscored and temporary.
 
 In Orach Chayim and Yoreh De’ah we screened 4,884 annotated reasons across 3,017 passages for numeric conditions, number words, general phrasing, risk language and repeated wording. The first sample of 114 included three outside those filters. Three parallel AI-assisted reviews checked another 1,227 flagged passages.
 
@@ -79,7 +87,7 @@ In round three we reviewed **all 871 passages with annotated reasons** in Even H
 
 Each new question has at least one commentary and one responsum. A cited responsum may address only part of the argument. For example, [CM 308:4](http://127.0.0.1:8741/#en/beyond/cm-308-4) tests 180 litrin in place of 200. Sema and Tashbetz discuss relative weight and volume. The specific change to 180 is our inference. Six new Lean comparisons cover EH 12:2 and CM 143:1, 227:10, 227:12, 232:1 and 308:4. A failed guard in the model leaves the proposed case open.
 
-הסקירה החלה בעקבות [שאלת החצרות של אוהב בן ינאי](https://github.com/matanpaul/lean-shulchan-aruch/issues/1). בסבב השלישי בדקנו את כל 871 הסעיפים שבהם סומן טעם באבן העזר, בחושן משפט ובשני הנספחים. בחרנו 18 שאלות באבן העזר ו־52 בחושן משפט. בכל אחת נבדקו מפרשים ותשובות. בכל שלושת הסבבים נבחרו 213 שאלות מתוך 2,212 סעיפים. לכל שאלה איור אינטראקטיבי משלה. בחרו באיור או באחד משני המצבים כדי להשוות ביניהם. במסך מגע לחצו פעם אחת לתצוגה מקדימה ופעם נוספת להחלת השינוי. החלפת השפה שומרת על המצב שנבחר. ב־16 מקרים נבדקו שני מצבים ב־Lean. בדוגמאות החבל והמקוואות מוצג החישוב בלבד. ב־195 הניסויים המחשבתיים אפשר לבחור עמדה ולבדוק את הטעם המודגש במקור. כשאין התאמה במודל השאלה נשארת פתוחה. הסיווגים ותמציות הטעמים הוכנו בסיוע בינה מלאכותית וממתינים לביקורת אנושית.
+הסקירה החלה בעקבות [שאלת החצרות של אוהב בן ינאי](https://github.com/matanpaul/lean-shulchan-aruch/issues/1). בסבב השלישי בדקנו את כל 871 הסעיפים שבהם סומן טעם באבן העזר, בחושן משפט ובשני הנספחים. בחרנו 18 שאלות באבן העזר ו־52 בחושן משפט. בכל אחת נבדקו מפרשים ותשובות. בכל שלושת הסבבים נבחרו 213 שאלות מתוך 2,212 סעיפים. לכל שאלה איור אינטראקטיבי משלה. בחרו באיור או באחד משני המצבים כדי להשוות ביניהם. במסך מגע לחצו פעם אחת לתצוגה מקדימה ופעם נוספת להחלת השינוי. החלפת השפה שומרת על המצב שנבחר. ב־16 מקרים נבדקו שני מצבים ב־Lean. בדוגמאות החבל והמקוואות מוצג החישוב בלבד. ב־80 מן הניסויים המחשבתיים אפשר לבדוק פירושים גם במנוע המחלוקות. ב־195 הניסויים המחשבתיים אפשר לבחור עמדה ולבדוק את הטעם המודגש במקור. כשאין התאמה במודל השאלה נשארת פתוחה. הסיווגים ותמציות הטעמים הוכנו בסיוע בינה מלאכותית וממתינים לביקורת אנושית.
 
 #### Further study · עיון נוסף
 
@@ -243,6 +251,7 @@ python3 site/build.py
 node site/check.cjs
 node site/check-preview.cjs
 node site/check-beyond.cjs
+node site/check-machloket.cjs
 node site/check-traces.cjs
 node site/check-community.cjs
 node site/check-studies.cjs

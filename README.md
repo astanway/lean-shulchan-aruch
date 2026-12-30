@@ -8,6 +8,28 @@
 
 [ערוך השולחן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/ahs) נבדק בנפרד בכל 213 השאלות. לכל שאלה מצורפים מובאה וקישור לסריקה. מצאנו 17 דיונים מפורשים, 184 מקרים שבהם היישום הוא הסקה שלנו ו־12 דיונים קרובים בלבד. ב[חמש השאלות שחזרנו לעיין בהן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/focus) מוצגים מקורות נוספים, [סריקות ערוך השולחן העתיד, זרעים ג](site/src/heatid-zeraim-iii.pdf) והספקות שנותרו.
 
+## Machloket Engine · מנוע המחלוקות
+
+[Try the engine](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket) · [למנוע המחלוקות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket) · [Five research phases](ROADMAP.md) · [Models and verification](site/machloket)
+
+In [OC 12:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/oc-12-1/0), two marked ends of different tzitzit threads have broken. Try breaking a third. Under the stated assumptions, the two readings reported by Arukh HaShulchan now diverge. The playground shows each source, what changes its answer, and the smallest change needed to expose a difference.
+
+| Book | Cases | Attributed positions | Fact combinations |
+| --- | ---: | ---: | ---: |
+| Orach Chayim | 25 | 55 | 100 |
+| Yoreh De’ah | 26 | 57 | 108 |
+| Even HaEzer | 9 | 18 | 36 |
+| Choshen Mishpat | 20 | 40 | 80 |
+| **Total** | **80** | **170** | **324** |
+
+These are the 80 of 90 *Beyond the Example* questions with differing views that had neither a paired Lean test nor a Discoveries study. The ten earlier experiments retain their own scope. Each new case includes mefarshim and teshuvos, with direct statements distinguished from reports and model inferences. A responsum can illuminate just one premise. Some questions ask about the reasoning behind a ruling.
+
+**77 models** have at least one combination with opposing answers. [EH 17:26](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-17-26), [CM 312:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-312-7) and [CM 334:4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4) expose differences in what the evidence establishes. Lean checks the finite results and shortest changes under the encoded assumptions. The interpretations are AI-assisted research proposals awaiting scholarly review. These experiments are for study only. The imported edition, baseline rules and five outstanding requests for sources remain unchanged.
+
+ב[אורח חיים י״ב א׳](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/oc-12-1/0) נפסקו שני ראשים מסומנים מחוטים שונים. סמנו שגם השלישי נפסק ובדקו מדוע השיטות שמביא ערוך השולחן מניבות כעת תשובות שונות. המנוע מציג את השינוי המזערי, את לשון המקורות ואת גבולות ההסקה.
+
+ב־80 ניסויים חדשים נבדקו 170 דעות ב־324 צירופי עובדות. ב־77 ניסויים נמצאו תשובות מנוגדות. באבן העזר י״ז כ״ו ובחושן משפט שי״ב ז׳ ושל״ד ד׳ יש פער בהיקף הראיות. כל ניסוי כולל מפרשים ותשובות, לעיתים בדרך ההשוואה בלבד. Lean בודק את תוצאות ההנחות שבמודל. הפירושים הוכנו בסיוע בינה מלאכותית וטעונים ביקורת תורנית. ללימוד בלבד.
+
 ## Discoveries · תגליות
 
 [Open Discoveries](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace) · [למדור תגליות](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace)

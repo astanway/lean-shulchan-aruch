@@ -1,0 +1,863 @@
+{
+  "yd-83-4": {
+    "ask": [
+      "Can one scale identify all three fish pieces as permitted?",
+      "האם קשקשת אחת מספיקה להתיר את שלוש חתיכות הדג?"
+    ],
+    "facts": [
+      [
+        "The three pieces fit together closely",
+        "שלוש החתיכות מתחברות יפה"
+      ],
+      [
+        "The cut pattern itself also indicates one fish",
+        "גם צורת החיתוך מעידה על דג אחד"
+      ]
+    ],
+    "rules": [
+      [
+        "Shakh",
+        "ש״ך",
+        "nyny"
+      ],
+      [
+        "Bach",
+        "ב״ח",
+        "nnny"
+      ]
+    ],
+    "limit": [
+      "The fourth piece fits none of the joins. Be’er Yitzchak invokes matching as evidence of identity. A competing fit would require another test.",
+      "החתיכה הרביעית אינה מתאימה לשום חיבור. באר יצחק מביא התאמה כראיה לזיהוי. התאמה מתחרה טעונה בירור נפרד."
+    ]
+  },
+  "yd-84-12": {
+    "ask": [
+      "At twelve months, does this reading raise a preservation doubt about ants solely because of the medium?",
+      "בתום שנים עשר חודש, האם לפי קריאה זו עצם סוג הנוזל מעורר ספק בשימור הנמלים?"
+    ],
+    "facts": [
+      [
+        "Plain water instead of honey",
+        "מים רגילים במקום דבש"
+      ],
+      [
+        "Only fragments remain, instead of whole bodies",
+        "נותרו רק שברים במקום נמלים שלמות"
+      ]
+    ],
+    "rules": [
+      [
+        "Broad view in Kaf HaChayim",
+        "הדעה המרחיבה בכף החיים",
+        "yy??"
+      ],
+      [
+        "Kenesset HaGedolah",
+        "כנסת הגדולה",
+        "yn??"
+      ]
+    ],
+    "limit": [
+      "The objection challenges a blanket extension to liquids. Sugar’s preserving effect needs separate evidence. Arukh HaShulchan distinguishes intact insects from dissolving fragments.",
+      "ההשגה היא על הכללת כל נוזל. כוח השימור של סוכר טעון ראיה משלו. ערוך השולחן מבחין בין שרץ שלם לשברים הנימוחים."
+    ]
+  },
+  "yd-87-3": {
+    "ask": [
+      "For meat in almond milk, does this arrangement meet the reading’s standard for avoiding a misleading appearance?",
+      "בבשר בחלב שקדים, האם הסידור עומד בדרישת השיטה למניעת מראית עין?"
+    ],
+    "facts": [
+      [
+        "Poultry instead of beef",
+        "עוף במקום בשר בהמה"
+      ],
+      [
+        "Visible almonds on the rim",
+        "שקדים גלויים על שפת הקערה"
+      ],
+      [
+        "Visible almonds in the milk",
+        "שקדים גלויים בתוך החלב"
+      ]
+    ],
+    "rules": [
+      [
+        "Maharshal",
+        "מהרש״ל",
+        "nnyy??yy"
+      ],
+      [
+        "Rema",
+        "רמ״א",
+        "nyyy?yyy"
+      ],
+      [
+        "Taz",
+        "ט״ז",
+        "yyyy?yyy"
+      ],
+      [
+        "Be’er Sheva",
+        "באר שבע",
+        "nnyynnyy"
+      ],
+      [
+        "LaKelal VeLaPerat",
+        "לכלל ולפרט",
+        "n?n?y?y?"
+      ]
+    ],
+    "limit": [
+      "With no display, assume almonds are unavailable. Taz still prefers a cue. We read Be’er Sheva’s rim and LaKelal VeLaPerat’s tentative inside placement literally. Neither identifies oats as a recognizable cue.",
+      "בהיעדר סימן מניחים שאין שקדים בהישג יד. הט״ז עדיין מעדיף היכר. קראנו כפשוטן את דרישת השפה בבאר שבע ואת ההצעה בלכלל ולפרט להניח בפנים. אין בהם זיהוי של שיבולת שועל כהיכר."
+    ]
+  },
+  "yd-94-1": {
+    "ask": [
+      "After a brief dip of a metal spoon used hot within 24 hours, must the measure cover the entire spoon?",
+      "בתחיבה קצרה של כף מתכת בת יומה, האם יש לשער כנגד כולה?"
+    ],
+    "facts": [
+      [
+        "Entire spoon immersed instead of just the bowl",
+        "כל הכף הוכנסה במקום חלקה הקעור בלבד"
+      ],
+      [
+        "Handle riveted instead of cast in one piece",
+        "הידית מחוברת במסמרים במקום יציקה אחת"
+      ]
+    ],
+    "rules": [
+      [
+        "Strict view in Arukh HaShulchan",
+        "הדעה המחמירה בערוך השולחן",
+        "yy?y"
+      ],
+      [
+        "Arukh HaShulchan",
+        "ערוך השולחן",
+        "nyny"
+      ],
+      [
+        "Shakh",
+        "ש״ך",
+        "nyny"
+      ],
+      [
+        "Custom reported by Radbaz",
+        "המנהג שמביא הרדב״ז",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "Measuring the immersed part treats a dry handle alike on either construction. Radbaz reports stringency even at rivets. A moving hinge would need separate evidence about transfer.",
+      "בחישוב החלק שהוכנס, ידית יבשה נשארת בחוץ בשני המבנים. הרדב״ז מביא מנהג להחמיר אף במסמרים. מעבר בציר נע טעון ראיה אחרת."
+    ]
+  },
+  "yd-98-4": {
+    "ask": [
+      "Does the food reach sixty times the required measure after a partial dip of a one-piece metal utensil?",
+      "לאחר תחיבה חלקית של כלי מתכת העשוי מקשה אחת, האם בתבשיל יש שישים כנגד השיעור הנדרש?"
+    ],
+    "facts": [
+      [
+        "Half immersed instead of one quarter",
+        "הוכנס חצי הכלי במקום רבע"
+      ],
+      [
+        "Food volume equals 60 whole utensils instead of 20",
+        "נפח התבשיל כנגד שישים כלים שלמים במקום עשרים"
+      ]
+    ],
+    "rules": [
+      [
+        "Whole utensil · Kaf HaChayim",
+        "כל הכלי · כף החיים",
+        "nnyy"
+      ],
+      [
+        "Immersed portion · Kaf HaChayim",
+        "החלק שנכנס · כף החיים",
+        "ynyy"
+      ]
+    ],
+    "limit": [
+      "Kaf HaChayim gives weight to the whole utensil for small losses and relies on the immersed portion for substantial losses. Terumat HaDeshen reports the whole-spoon measure. For the immersed portion, sixty quarters equal fifteen utensils and sixty halves equal thirty. Extending either calculation to a fork assumes the same transfer rule.",
+      "בהפסד מועט כף החיים חושש לשיעור כל הכלי ובהפסד מרובה סומך על שיעור החלק שנכנס. תרומת הדשן מביא שיעור כנגד כל הכף. לפי החלק שנכנס, שישים רבעים הם חמישה עשר כלים ושישים חצאים שלושים. ההשוואה למזלג מניחה אותו דין פליטה."
+    ]
+  },
+  "yd-101-3": {
+    "ask": [
+      "Does an otherwise distinguished portion clear the size and cooking tests for serving an honored guest?",
+      "האם חתיכה חשובה מצד עצמה עומדת במבחני הגודל והבישול לעניין ראויה להתכבד?"
+    ],
+    "facts": [
+      [
+        "Too large to serve one guest whole",
+        "גדולה מכדי להגישה בשלמותה לאורח אחד"
+      ],
+      [
+        "Already cooked instead of raw",
+        "כבר מבושלת במקום חיה"
+      ]
+    ],
+    "rules": [
+      [
+        "Rashba",
+        "רשב״א",
+        "nnyn"
+      ],
+      [
+        "Tur as read by Arukh HaShulchan",
+        "הטור לפי ערוך השולחן",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "Assume no major preparation beyond cooking or cutting. The Shulchan Aruch’s first view requires present suitability. Applying the test to a whole fish depends on serving custom.",
+      "מניחים שאין צורך במעשה גדול מלבד בישול או חיתוך. לדעה הראשונה בשולחן ערוך נדרשת התאמה כעת. היישום בדג שלם תלוי במנהג ההגשה."
+    ]
+  },
+  "yd-110-6": {
+    "ask": [
+      "With a majority of fit hens, does the reading permit an egg whose mother is unidentified?",
+      "כשרוב התרנגולות כשרות, האם השיטה מתירה ביצה שאין יודעים איזו תרנגולת הטילה אותה?"
+    ],
+    "facts": [
+      [
+        "Laying witnessed instead of egg found later",
+        "הטילה בפנינו במקום מציאת הביצה אחר כך"
+      ],
+      [
+        "Eggs have individual importance here",
+        "הביצים חשובות כאן כל אחת בפני עצמה"
+      ]
+    ],
+    "rules": [
+      [
+        "Kereti",
+        "כרתי",
+        "yyyn"
+      ],
+      [
+        "Arukh HaShulchan",
+        "ערוך השולחן",
+        "ynyn"
+      ]
+    ],
+    "limit": [
+      "Five fit hens out of seven supply the assumed majority. Kereti allows cancellation for an ordinary egg. Arukh HaShulchan treats witnessed laying as selection from a fixed source.",
+      "חמש כשרות מתוך שבע נותנות את הרוב המונח כאן. הכרתי סומך על ביטול בביצה שאינה חשובה. לערוך השולחן הטלה בפנינו כנטילה מן הקבוע."
+    ]
+  },
+  "yd-130-6": {
+    "ask": [
+      "Do marks made with a single stamp count as two seals?",
+      "האם סימנים שנעשו בדפוס אחד נחשבים לשני חותמות?"
+    ],
+    "facts": [
+      [
+        "Two separate impressions instead of several letters pressed at once",
+        "שתי הטבעות נפרדות במקום כמה אותיות בבת אחת"
+      ],
+      [
+        "A realistic risk of copying or stealing the stamp",
+        "יש חשש ממשי להעתקת הדפוס או לגנבתו"
+      ]
+    ],
+    "rules": [
+      [
+        "Noda BiYehudah",
+        "נודע ביהודה",
+        "nnnn"
+      ],
+      [
+        "Arukh HaShulchan",
+        "ערוך השולחן",
+        "nynn"
+      ]
+    ],
+    "limit": [
+      "Arukh HaShulchan 118:15 distinguishes repetition from reliability. With a credible forgery risk even the first seal may fail. This model tests only the count of two.",
+      "ערוך השולחן קיח, טו מבחין בין כפל ההטבעה לאמינותה. כשיש חשש זיוף אף חותם אחד עלול להיפסל. כאן בודקים רק אם יש שניים."
+    ]
+  },
+  "yd-134-13": {
+    "ask": [
+      "Does the ban on deriving benefit from wine itself bar using this liquid ink?",
+      "האם איסור ההנאה מן היין כשלעצמו מונע שימוש בדיו צלול זה?"
+    ],
+    "facts": [
+      [
+        "The wine discussed by Kol Bo is present",
+        "יש בדיו מן היין הנידון בכל בו"
+      ],
+      [
+        "Printing roller instead of a quill",
+        "גלגלת דפוס במקום קולמוס"
+      ]
+    ],
+    "rules": [
+      [
+        "Ri",
+        "ר״י",
+        "nyny"
+      ],
+      [
+        "Rabbenu Tam",
+        "רבנו תם",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "We treat printing as the same benefit. A roller can remove the tasting concern in Terumat HaDeshen without changing either account of benefit.",
+      "הדפסה נחשבת כאן לאותה הנאה. גלגלת עשויה לסלק את חשש הטעימה שבתרומת הדשן בלי לשנות את דין ההנאה לפי כל שיטה."
+    ]
+  },
+  "yd-190-28": {
+    "ask": [
+      "Can the entire stain be attributed to the lice known to have been killed, on their number alone?",
+      "האם אפשר לתלות את כל הכתם במספר הכינים שידוע שנהרגו בלבד?"
+    ],
+    "facts": [
+      [
+        "Two lice killed instead of one",
+        "נהרגו שתי כינים במקום אחת"
+      ],
+      [
+        "Stain of two grisin instead of one",
+        "כתם של שני גריסים במקום גריס אחד"
+      ]
+    ],
+    "rules": [
+      [
+        "Tosafot",
+        "תוספות",
+        "yyny"
+      ],
+      [
+        "Rosh",
+        "רא״ש",
+        "yynn"
+      ]
+    ],
+    "limit": [
+      "No crushed body is visible in this model. Melammed Lehoil treats visible evidence separately. The count alone does not establish two distinct contributions to a three-gris stain.",
+      "כאן אין כינה מעוכה הניכרת בכתם. במלמד להועיל דנים בנפרד בראיה הנראית לעין. המספר לבדו אינו מוכיח שתי תרומות נפרדות לכתם של שלושה גריסים."
+    ]
+  },
+  "yd-201-71": {
+    "ask": [
+      "After definite immersion in an unidentified pool, does the presumption of prior impurity control?",
+      "לאחר טבילה ודאית במקווה שאין זוכרים את זהותו, האם חזקת הטומאה מכריעה?"
+    ],
+    "facts": [
+      [
+        "Light derivative rabbinic impurity instead of Torah-level impurity",
+        "ולד הטומאה מדרבנן במקום טומאה מן התורה"
+      ],
+      [
+        "Two full pools instead of one beside the single deficient pool",
+        "שני מקוואות שלמים במקום אחד לצד מקווה חסר אחד"
+      ]
+    ],
+    "rules": [
+      [
+        "Taz",
+        "ט״ז",
+        "yy??"
+      ],
+      [
+        "Mishneh LaMelekh",
+        "משנה למלך",
+        "yn??"
+      ]
+    ],
+    "limit": [
+      "The leniency here concerns a light derivative impurity. Shoel uMeshiv offers competing considerations about fixed sites. We leave the effect of a majority of full pools open.",
+      "ההקלה כאן נוגעת לוולד הטומאה קל. בשואל ומשיב עולים שיקולים שונים בדין מקומות קבועים. השפעת רוב המקוואות השלמים נשארת פתוחה."
+    ]
+  },
+  "yd-216-7": {
+    "ask": [
+      "A sale mandate names two agents. Does the action taken meet its authorization requirement?",
+      "בהרשאה למכירה הנוקבת בשני שמות, האם הפעולה ממלאת את דרישת ההרשאה?"
+    ],
+    "facts": [
+      [
+        "Both agents acted instead of one alone",
+        "שני השלוחים פעלו במקום אחד בלבד"
+      ],
+      [
+        "The mandate expressly says “together”",
+        "נאמר במפורש ״יחדיו״"
+      ]
+    ],
+    "rules": [
+      [
+        "Sha’ar Mishpat following Rema",
+        "שער משפט בעקבות הרמ״א",
+        "yyny"
+      ],
+      [
+        "Mizrachi as applied by Sha’ar Mishpat",
+        "הרא״ם לפי שער משפט",
+        "nyny"
+      ]
+    ],
+    "limit": [
+      "Rashba addresses loan permission. Applying his treatment of two names to agents selling property depends on how joint language is understood in a deed.",
+      "הרשב״א דן ברשות להלוות. העברת הפירוש לשני שלוחי מכירה תלויה במשמעות לשון השיתוף בשטר."
+    ]
+  },
+  "yd-217-4": {
+    "ask": [
+      "In the Ran’s comparison, does the item fall within the request for meat?",
+      "בהשוואה של הר״ן, האם המאכל נכלל במין הבשר שהתבקש?"
+    ],
+    "facts": [
+      [
+        "Liver supplied instead of ordinary meat",
+        "ניתן כבד במקום בשר רגיל"
+      ],
+      [
+        "The request explicitly excludes liver",
+        "הבקשה מוציאה כבד בפירוש"
+      ]
+    ],
+    "rules": [
+      [
+        "Mishnah example in Ran",
+        "דוגמת המשנה בר״ן",
+        "ynyn"
+      ],
+      [
+        "R. Akiva in Ran",
+        "ר׳ עקיבא בר״ן",
+        "yyyn"
+      ]
+    ],
+    "limit": [
+      "We apply the consultation test only from meat to liver, holding ordinary usage fixed. The analogy to vegetables depends on why a messenger would ask.",
+      "מבחן ההימלכות נבדק מבשר לכבד בלבד בלשון קבועה. הדמיון לירקות תלוי בסיבה שבגללה השליח נמלך."
+    ]
+  },
+  "yd-221-5": {
+    "ask": [
+      "Does this reading’s reason for concern about benefit from a shared bowl remain?",
+      "האם נשאר הטעם של שיטה זו לחשש הנאה בקערה משותפת?"
+    ],
+    "facts": [
+      [
+        "A divider prevents taking from the other portion",
+        "מחיצה מונעת אכילה מחלקו של האחר"
+      ],
+      [
+        "The host adds food on account of the other diner",
+        "בעל הבית מרבה מזון בגלל הסועד האחר"
+      ]
+    ],
+    "rules": [
+      [
+        "Ran",
+        "ר״ן",
+        "ynyn"
+      ],
+      [
+        "Attributed to Rashi",
+        "מיוחס לרש״י",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "Without a divider one diner can eat the other’s share. The divider does not determine why the host provided extra food. Tashbetz’s separate concern about intimacy is outside this test.",
+      "ללא מחיצה אפשר לאכול מחלק הזולת. המחיצה אינה קובעת מדוע הוסיף בעל הבית מזון. חשש הקִרבה שבתשב״ץ אינו נבדק כאן."
+    ]
+  },
+  "yd-228-21": {
+    "ask": [
+      "For a joint undertaking, does this reading accept the phrasing alone as grounds to exclude reliance on the group?",
+      "בהתחייבות משותפת, האם לפי קריאה זו די בניסוח לשלול שבועה על דעת רבים?"
+    ],
+    "facts": [
+      [
+        "Each swears on the understanding of each other person separately instead of all together",
+        "כל אחד נשבע על דעת כל חבר בפני עצמו במקום על דעת כולם יחד"
+      ],
+      [
+        "Five participants instead of four, all with a common stake",
+        "חמישה משתתפים במקום ארבעה, לכולם עניין משותף"
+      ]
+    ],
+    "rules": [
+      [
+        "Mabit",
+        "מבי״ט",
+        "nyny"
+      ],
+      [
+        "Shakh · challenge",
+        "ש״ך · השגה",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "Shakh challenges the proof of the distinction. His answer here concerns the proof alone. Extending this debate to five assumes the joint agreement emphasized by Noda BiYehudah.",
+      "הש״ך מערער על הכרח החילוק. תשובתו כאן נוגעת להוכחה בלבד. ההרחבה לחמישה מניחה את ההסכמה המשותפת שהדגיש הנודע ביהודה."
+    ]
+  },
+  "yd-239-14": {
+    "ask": [
+      "When an oath against eating meat is repeated the same day, must the two equal periods run consecutively?",
+      "כשחוזרים באותו יום על שבועה שלא לאכול בשר, האם שתי התקופות השוות מצטרפות בזו אחר זו?"
+    ],
+    "facts": [
+      [
+        "Explicit intent to add a new period instead of silence about intent",
+        "כוונה מפורשת להוסיף תקופה במקום אמירה סתמית"
+      ],
+      [
+        "Seven days each time instead of twenty",
+        "שבעה ימים בכל פעם במקום עשרים"
+      ]
+    ],
+    "rules": [
+      [
+        "Rema",
+        "רמ״א",
+        "yyyy"
+      ],
+      [
+        "Shakh",
+        "ש״ך",
+        "nyny"
+      ]
+    ],
+    "limit": [
+      "Applying the twenty-day dispute to seven is our inference. Rashba illustrates a purpose for repetition even without extra days if the first oath is annulled.",
+      "העברת המחלוקת מעשרים יום לשבעה היא הסקה שלנו. הרשב״א מדגים תועלת בכפילות אף בלי תוספת ימים כשהשבועה הראשונה הותרה."
+    ]
+  },
+  "yd-240-9": {
+    "ask": [
+      "When quoting a deceased parent, does this reading require the atonement formula?",
+      "כשמביאים שמועה מפי הורה שנפטר, האם לפי שיטה זו צריך לומר או לכתוב ״הריני כפרת משכבו״?"
+    ],
+    "facts": [
+      [
+        "In lasting writing instead of live speech",
+        "בכתב מתקיים במקום בדיבור חי"
+      ],
+      [
+        "After twelve months instead of within them",
+        "לאחר שנים עשר חודש במקום בתוכם"
+      ]
+    ],
+    "rules": [
+      [
+        "Lenient view in Rema",
+        "הדעה המקילה ברמ״א",
+        "ynnn"
+      ],
+      [
+        "Strict practice in Arukh HaShulchan",
+        "המנהג המחמיר בערוך השולחן",
+        "yynn"
+      ]
+    ],
+    "limit": [
+      "Tashbetz reports use of the formula in books for a teacher. Recording a speech combines live delivery with durable storage. The status of replay remains open.",
+      "התשב״ץ מעיד על השימוש בנוסח בספרים בהזכרת רב. בהקלטת נאום יש דיבור חי ושמירה לאורך זמן. דין ההשמעה החוזרת נשאר פתוח."
+    ]
+  },
+  "yd-256-3": {
+    "ask": [
+      "Does the proposed reason for requiring three charity collectors apply to this fund?",
+      "האם הטעם המוצע לדרישת שלושה בגביית צדקה חל בקופה זו?"
+    ],
+    "facts": [
+      [
+        "Collectors assess each contribution instead of collecting fixed sums",
+        "הגובים שמים כל תרומה במקום לגבות סכום קצוב"
+      ],
+      [
+        "Immediate distribution instead of later distribution",
+        "חלוקה מיד במקום במועד מאוחר"
+      ]
+    ],
+    "rules": [
+      [
+        "Rif and Rambam in Gra",
+        "רי״ף ורמב״ם בגר״א",
+        "nyny"
+      ],
+      [
+        "Yerushalmi in Gra",
+        "ירושלמי בגר״א",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "We isolate individual assessment and immediate distribution as alternative explanations. Mishpetei Uziel supports the judicial analogy. Other staffing requirements are outside this comparison.",
+      "השומה האישית והחלוקה המיידית נבדקות כטעמים חלופיים. משפטי עוזיאל מחזק את ההשוואה לדין. יתר דרישות המינוי אינן נבדקות כאן."
+    ]
+  },
+  "yd-259-2": {
+    "ask": [
+      "Absent an express condition, does local practice meet this reading’s test for reclaiming a synagogue gift?",
+      "בהיעדר תנאי מפורש, האם המנהג המקומי עומד בדרישת השיטה להשבת חפץ שנתרם לבית הכנסת?"
+    ],
+    "facts": [
+      [
+        "A settled custom covering this object instead of isolated examples",
+        "מנהג קבוע בחפץ מסוג זה במקום מקרים בודדים"
+      ],
+      [
+        "Local sages endorsed the practice instead of householders alone",
+        "חכמי המקום תמכו בנוהג במקום בעלי בתים בלבד"
+      ]
+    ],
+    "rules": [
+      [
+        "Rema as explained by Shakh",
+        "רמ״א לפי הש״ך",
+        "nyny"
+      ],
+      [
+        "Maharik as read by Shakh",
+        "מהרי״ק לפי השגת הש״ך",
+        "nnny"
+      ]
+    ],
+    "limit": [
+      "The test assumes the donor knew the practice. For benches, a custom about scrolls alone fails to establish the relevant usage. Shakh questions the inference from Maharik.",
+      "מניחים שהנותן הכיר את הנוהג. בספסלים, מנהג בספרי תורה בלבד אינו מוכיח את הנוהג הדרוש. הש״ך מקשה על ההסקה מדברי מהרי״ק."
+    ]
+  },
+  "yd-280-2": {
+    "ask": [
+      "With one worn sheet, does this repair meet the proposed three-sheet standard from the outset?",
+      "כשבלתה יריעה אחת, האם התיקון עומד לכתחילה בדרישת שלוש היריעות לפי ההצעה?"
+    ],
+    "facts": [
+      [
+        "Replace both neighboring sheets too, instead of keeping them",
+        "מחליפים גם את שתי היריעות הסמוכות במקום להשאירן"
+      ],
+      [
+        "The same scribe also retraces both neighbors to match",
+        "אותו סופר גם מעביר קולמוס על שתי הסמוכות כדי להשוותן"
+      ]
+    ],
+    "rules": [
+      [
+        "Shakh · literal replacement",
+        "ש״ך · החלפה כפשוטה",
+        "nyny"
+      ],
+      [
+        "HaElef Lekha Shlomo · proposal",
+        "האלף לך שלמה · הצעה",
+        "nyyy"
+      ]
+    ],
+    "limit": [
+      "We count actual replacements under Shakh’s wording. He does not discuss retracing. HaElef Lekha Shlomo offers a workaround without settling the dispute. Assume a match after retracing.",
+      "בלשון הש״ך מנינו החלפות בפועל. הוא אינו דן בהעברת קולמוס. האלף לך שלמה מציע פתרון בלי להכריע במחלוקת. מניחים שהחידוש יוצר התאמה."
+    ]
+  },
+  "yd-296-33": {
+    "ask": [
+      "With six cubits between the outer rows, may these vines be counted as a vineyard?",
+      "כשבין השורות החיצוניות שש אמות, האם אפשר למנות את הגפנים ככרם?"
+    ],
+    "facts": [
+      [
+        "Four rows two cubits apart instead of three rows three cubits apart",
+        "ארבע שורות במרווחי שתי אמות במקום שלוש במרווחי שלוש אמות"
+      ],
+      [
+        "Interior rows actually removed instead of only marked for removal",
+        "השורות הפנימיות כבר נעקרו במקום להיות מיועדות לעקירה בלבד"
+      ]
+    ],
+    "rules": [
+      [
+        "Sages",
+        "חכמים",
+        "yyyy"
+      ],
+      [
+        "R. Shimon",
+        "ר׳ שמעון",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "Assume sufficient vines in each outer row. Extending the dispute to two interior rows is our inference. R. Shimon questions which rows will survive. Actual removal eliminates that uncertainty.",
+      "מניחים די גפנים בכל שורה חיצונית. ההרחבה לשתי שורות פנימיות היא הסקה שלנו. ר׳ שמעון מפקפק אילו שורות ישרדו. עקירה בפועל מסלקת ספק זה."
+    ]
+  },
+  "yd-297-26": {
+    "ask": [
+      "With separating furrows and a single row of gourds, does the reading allow this layout?",
+      "כשיש תלמים מפרידים ושורה אחת של דילועין, האם לפי השיטה מותר לסדר כך את השורות?"
+    ],
+    "facts": [
+      [
+        "Two adjacent cucumber rows instead of one",
+        "שתי שורות קישואים צמודות במקום אחת"
+      ],
+      [
+        "Also one row of Egyptian beans",
+        "נוספת שורה אחת של פול המצרי"
+      ]
+    ],
+    "rules": [
+      [
+        "Tosafot Yom Tov",
+        "תוספות יום טוב",
+        "?yny"
+      ],
+      [
+        "Arukh HaShulchan",
+        "ערוך השולחן",
+        "nynn"
+      ]
+    ],
+    "limit": [
+      "Arukh HaShulchan also applies the entanglement concern to two species. We leave Tosafot Yom Tov’s position on just two single rows open. An unnamed crop requires comparable leaf growth.",
+      "ערוך השולחן מחיל את חשש ההסתבכות גם בשני מינים. דעת תוספות יום טוב בשתי שורות יחידות נשארת פתוחה. גידול שלא נזכר מצריך דמיון באופן צמיחת העלים."
+    ]
+  },
+  "yd-297-34": {
+    "ask": [
+      "Do the actual gaps violate this reading’s spacing rule?",
+      "האם המרווחים בפועל מפרים את דין ההרחקה לפי שיטה זו?"
+    ],
+    "facts": [
+      [
+        "Enclosed bed instead of an open field",
+        "ערוגה סגורה במקום שדה פתוח"
+      ],
+      [
+        "The gaps meet the ordinary spacing standard",
+        "המרווחים עומדים בשיעור ההרחקה הרגיל"
+      ]
+    ],
+    "rules": [
+      [
+        "Albeck as cited",
+        "אלבק כפי שהובא",
+        "ynnn"
+      ],
+      [
+        "Mishnat Eretz Yisrael",
+        "משנת ארץ ישראל",
+        "yynn"
+      ]
+    ],
+    "limit": [
+      "This tests the scope of the spacing rule alone. Even sufficient distances leave the separate appearance question. No exact dimensions for a larger six-species bed follow here.",
+      "כאן נבדקת תחולת דין ההרחקה בלבד. גם במרווחים מספיקים נשארת שאלת מראית הערבוב. אין כאן מידות מדויקות לערוגה גדולה של שישה מינים."
+    ]
+  },
+  "yd-300-4": {
+    "ask": [
+      "Does the way the wool and linen stockings are worn by itself make them joined?",
+      "האם צורת הלבישה כשלעצמה מחברת את בתי השוקיים של צמר ופשתן?"
+    ],
+    "facts": [
+      [
+        "A full-length side opening in the inner stocking",
+        "לאורך הגרב הפנימית יש פתח צדדי מלא"
+      ],
+      [
+        "Even with an opening, a cuff requires rolling down the outer stocking first",
+        "גם עם פתח, שפת הגרב החיצונית מחייבת להפשילה תחילה"
+      ]
+    ],
+    "rules": [
+      [
+        "Restrictive view in Rema",
+        "הדעה האוסרת ברמ״א",
+        "ynyy"
+      ],
+      [
+        "Practice in Arukh HaShulchan",
+        "המנהג בערוך השולחן",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "Assume no direct attachment between garments. We infer from Taz and Havot Yair that even a partial obstruction can defeat an otherwise usable side opening.",
+      "אין חיבור ישיר בין הבגדים. מהט״ז ומחוות יאיר הסקנו שגם עיכוב המצריך הפשטה חלקית עשוי לבטל את תועלת הפתח הצדדי."
+    ]
+  },
+  "yd-331-89": {
+    "ask": [
+      "Does the treetop exception cover gathering a lapful of figs and eating them where picked?",
+      "האם דין ראש התאנה חל על מילוי החיק בתאנים ואכילתן במקום הקטיף?"
+    ],
+    "facts": [
+      [
+        "Courtyard walls reach the canopy instead of ending below it",
+        "כותלי החצר מגיעים לגובה הנוף במקום להסתיים מתחתיו"
+      ],
+      [
+        "Picker stands on a fixed ladder beside the tree instead of in the tree",
+        "הקוטף עומד על סולם קבוע לצד העץ במקום על העץ עצמו"
+      ]
+    ],
+    "rules": [
+      [
+        "Sirilio in Melekhet Shelomoh",
+        "ר״ש שיריליו במלאכת שלמה",
+        "yn??"
+      ],
+      [
+        "Derekh Emunah in Ohalei Zeraim",
+        "דרך אמונה באהלי זרעים",
+        "yy??"
+      ]
+    ],
+    "limit": [
+      "The disagreement concerns wall height. HeAtid distinguishes tree and courtyard. The tithing rule for a landing reached by a fixed ladder leaves the status of the rung itself open.",
+      "המחלוקת נוגעת לגובה הכתלים. ערוך השולחן העתיד מבחין בין האילן לחצר. דין המרפסת שעולים אליה בסולם קבוע אינו מכריע בדין השלב עצמו."
+    ]
+  },
+  "yd-331-117": {
+    "ask": [
+      "May a trusted person send definitely untithed produce to another trusted person under these notice conditions?",
+      "האם חבר רשאי לשלוח טבל ודאי לחבר אחר בתנאי הודעה אלו?"
+    ],
+    "facts": [
+      [
+        "The sender explicitly discloses the untithed status orally",
+        "השולח מודיע בעל פה במפורש שהפירות טבל"
+      ],
+      [
+        "The sender explicitly discloses the untithed status in writing",
+        "השולח מוסר הודעה מפורשת בכתב שהפירות טבל"
+      ]
+    ],
+    "rules": [
+      [
+        "R. Yose in Rambam",
+        "ר׳ יוסי ברמב״ם",
+        "nyyy"
+      ],
+      [
+        "Rambam’s conclusion",
+        "מסקנת הרמב״ם",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "We assume either notice reaches the recipient and treat writing as equivalent by inference. Shoel uMeshiv helps explain reliance. A signed acceptance of responsibility is a further step.",
+      "מניחים שכל הודעה נמסרה לנמען. השוואת הכתב לדיבור היא הסקה. שואל ומשיב מסייע בביאור חשש ההסתמכות. קבלת אחריות בחתימה היא שאלה נוספת."
+    ]
+  }
+}

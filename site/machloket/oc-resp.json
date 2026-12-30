@@ -1,0 +1,132 @@
+{
+  "oc-12-1": {
+    "ref": "HaElef Lekha Shlomo, Orach Chayim 9:1",
+    "lookup": "Shulchan_Arukh,_Orach_Chayim.12",
+    "quote": "אבל אם כבר הי' כדינו הציצית וחזר ונפסק",
+    "edition": "HaElef Lekha Shlomo, Biłgoraj, 1933",
+    "license": "Public Domain",
+    "sha256": "f84354a90ed28b0c691f0856b3419daef76fa359ecefe8ef75845abd898572da",
+    "note": [
+      "HaElef Lekha Shlomo distinguishes a later break below the cloth from a defect during tying. The model assumes the fringe was valid at the outset. This answer concerns the break’s location and timing, leaving the thread count open.",
+      "האלף לך שלמה מבחין בין קרע מתחת לבגד לאחר הכשר הציצית לבין פגם בשעת הקשירה. כאן מניחים שהציצית הייתה כשרה בתחילה. התשובה עוסקת במקום הקרע ובזמנו ומשאירה את שאלת מספר החוטים פתוחה."
+    ],
+    "he": "האלף לך שלמה, אורח חיים ט׳:א׳"
+  },
+  "oc-162-8": {
+    "ref": "Maharach Or Zarua Responsa 135:1",
+    "lookup": "Chullin.107a",
+    "quote": "דמים הראשונים נטמאים מחמת הידים",
+    "edition": "Maharach Or Zarua Responsa, Leipzig, 1860",
+    "license": "Public Domain",
+    "sha256": "04ad33e39ab02157170cadad16e769b70adcb3c76cae8805944edbe75a8f2362",
+    "note": [
+      "Maharach Or Zarua explains R. Yose’s concern that the hands render the first water impure, alongside the issue of water left from a valid washing. The effect of drying remains a separate question.",
+      "מהר״ח אור זרוע מסביר את חששו של רבי יוסי שהידיים מטמאות את המים הראשונים ודן גם בשיירי טהרה. השפעת הניגוב היא שאלה נפרדת."
+    ],
+    "he": "תשובות מהר\"ח אור זרוע קל״ה:א׳"
+  },
+  "oc-249-1": {
+    "ref": "B'Mareh HaBazak Volume VII 58:6",
+    "lookup": "Chullin.105a",
+    "quote": "כדי שיוכלו לעסוק בצרכי שבת",
+    "edition": "B'Mareh HaBazak Machon Eretz Hemdah",
+    "license": "CC-BY",
+    "sha256": "715af6c3d9efd1af8ebb770ab0b2e67e40929c9b3b9e7201ee7824005c953111",
+    "note": [
+      "B’Mareh HaBazak cites the custom of avoiding Friday travel to Sidon’s market to leave time for Shabbat preparations. This explains the concern behind the timing test without fixing a cutoff for fast travel.",
+      "במראה הבזק מביא את מנהג בני ביישן להימנע מנסיעה לשוק בצידון בערב שבת כדי לפנות זמן להכנות. המנהג ממחיש את החשש שביסוד הגבלת הזמן בלי לקבוע שעה לנסיעה מהירה."
+    ],
+    "he": "שו\"ת במראה הבזק חלק שביעי נ״ח:ו׳"
+  },
+  "oc-314-5": {
+    "ref": "Be'er Yitzchak, Orach Chayim 13:43",
+    "lookup": "Beitzah.33b",
+    "quote": "אין בהם משום תיקון כלי לפי שאינו מתקיים",
+    "edition": "Königsberg, 1858",
+    "license": "Public Domain",
+    "sha256": "087f05de0ece948629d60b02b2d3d6303c19684274c47c890e278b6053f218ec",
+    "note": [
+      "Be’er Yitzchak cites Ran on why a makeshift implement of animal fodder lacks permanence. This analogy helps distinguish making a lasting tool from the separate concern that a leaf spout could encourage making one.",
+      "באר יצחק מביא את הר״ן על ארעיותו של כלי העשוי מאוכלי בהמה. ההשוואה מחדדת את ההבדל בין תיקון כלי של קיימא לבין החשש שמרזב מעלֶה יביא לתיקון כזה."
+    ],
+    "he": "באר יצחק, אורח חיים י״ג:מ״ג"
+  },
+  "oc-324-4": {
+    "ref": "Teshuvot Maharsham Volume I 164:3",
+    "lookup": "Shabbat.155a",
+    "quote": "ולשיטת ר\"ת אין בהתרת פקיעים טרחא",
+    "edition": "Warsaw, 1902",
+    "license": "unknown",
+    "sha256": "514a3fd5d3216b869c76d696172cc517adc70dbc6250c34e93819565dd5febd6",
+    "note": [
+      "Maharsham reports that Rabbenu Tam sees no undue effort in opening fodder bundles. The model separately asks whether a particular knot was meant to last.",
+      "המהרש״ם מביא שלרבנו תם אין טרחה בהתרת פקיעי עמיר. המודל בוחן בנפרד אם הקשר המסוים נועד להתקיים."
+    ],
+    "he": "שו\"ת מהרש\"ם חלק א קס״ד:ג׳"
+  },
+  "oc-370-7": {
+    "ref": "Chakham Tzvi 111:2",
+    "lookup": "Eruvin.85b",
+    "quote": "אינו עירוב והדר שם אינו אוסר",
+    "edition": "Debrecen, 1942",
+    "license": "unknown",
+    "sha256": "e36bc9aafd5466e250e23771828b8925ee994070d9108e9b485d6bc486a491d2",
+    "note": [
+      "Chakham Tzvi cites the rule that a gatehouse resident does not prevent others from carrying. His discussion of placing an eruv in a synagogue leaves open which houses in a row qualify as gatehouses.",
+      "החכם צבי מצטט את הדין שהדר בבית שער אינו אוסר על האחרים. הדיון בהנחת עירוב בבית כנסת משאיר פתוחה את השאלה אילו בתים בטור נחשבים בתי שער."
+    ],
+    "he": "חכם צבי קי״א:ב׳"
+  },
+  "oc-526-8": {
+    "ref": "Teshuvot HaRivash 116:2",
+    "lookup": "v3/Teshuvot_HaRivash.116",
+    "quote": "שלא יאמרו לעסקיהם ולדבר הרשות הם הולכין",
+    "edition": "Rivash Responsa, Vilna, 1879",
+    "license": "Public Domain",
+    "sha256": "2e437801cb0cca4b63375f48c7d551e4b8130aac5cefda0d9a228ba3b86fc719",
+    "note": [
+      "Rivash objects to leaving the boundary when the travelers will reach the deceased only after the festival. Observers could mistake the journey for private business. He distinguishes accompanying the deceased.",
+      "הריב״ש אוסר יציאה מחוץ לתחום כשיגיעו אל המת רק לאחר המועד, מחשש שהרואים יסברו שהולכים לעסקיהם. הוא מבחין בין יציאה זו לבין ליווי המת."
+    ],
+    "he": "שו״ת הריב״ש קט״ז:ב׳"
+  },
+  "oc-539-5": {
+    "ref": "Teshuvot HaRivash 320:2",
+    "lookup": "v3/Teshuvot_HaRivash.320",
+    "quote": "שהרי עתה שוה סחורתו כמה שנותנין בה",
+    "edition": "Rivash Responsa, Vilna, 1879",
+    "license": "Public Domain",
+    "sha256": "a801592984cf6a7269e88f406cbdde3744539ab32531dc4edfa6cae55767f505",
+    "note": [
+      "Rivash values goods already in hand at the price a buyer offers now. A definite drop can therefore reduce their present value. He records disagreement and advises caution. Applying the fair example to a weekly market is our inference.",
+      "הריב״ש מעריך סחורה שביד המוכר לפי המחיר שמציע הקונה כעת. ירידה ודאית במחיר עשויה אפוא לפגוע בערכה הנוכחי. הוא מביא מחלוקת וממליץ להחמיר. ההשלכה מיריד לשוק שבועי היא שלנו."
+    ],
+    "he": "שו״ת הריב״ש ש״כ:ב׳"
+  },
+  "oc-588-3": {
+    "ref": "Sefer HaTashbetz, Part III 306:2",
+    "lookup": "v3/Sefer_HaTashbetz,_Part_III.306",
+    "quote": "ויהיב דעתיה ושמע זה וזה ועולה לו לשנים",
+    "edition": "Sefer ha-tashbetz, Lemberg, 1891",
+    "license": "Public Domain",
+    "sha256": "dec2cc46bbca1f4415cd1e6683e91565601daca1b804d000ace189e9473dfce6",
+    "note": [
+      "Tashbetz quotes his correspondent Rivash counting two sequences when both blowers sound each stage together. Kaf HaChayim gives the three-blower example. The quotation belongs to the letter that Tashbetz answers.",
+      "התשב״ץ מצטט את מכתבו של הריב״ש המונה שני סדרים כששני התוקעים משמיעים יחד כל שלב כסדרו. כף החיים מביא את הדוגמה של שלושה תוקעים. הציטוט הוא מן המכתב שעליו משיב התשב״ץ."
+    ],
+    "he": "שו״ת התשב״ץ חלק ג ש״ו:ב׳"
+  },
+  "oc-658-9": {
+    "ref": "Shoel uMeshiv Mahadura II 3:24:2",
+    "lookup": "Sukkah.41b",
+    "quote": "דהרי מגו דבעי לקנות גמר ומקני",
+    "edition": "Lemberg, 1865-1890",
+    "license": "Public Domain",
+    "sha256": "24ce27b3e77cf377c6a433d4df99d3b11ccf743813f3a2f5573410d570f19af9",
+    "note": [
+      "Shoel uMeshiv explains how each participant’s wish to acquire an etrog can lead to a firm intent to transfer theirs. That argument concerns reciprocal gifts and leaves the precaution of announcing a communal gift open.",
+      "שואל ומשיב מסביר כיצד רצונו של כל משתתף לקנות אתרוג מביאו לגמירות דעת להקנות את שלו. הסברה עוסקת במתנות הדדיות ומשאירה פתוחה את שאלת ההכרזה ליתר ביטחון באתרוג הציבור."
+    ],
+    "he": "שואל ומשיב מהדורא תנינא ג׳:כ״ד:ב׳"
+  }
+}

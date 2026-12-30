@@ -2,6 +2,44 @@
 
 [למאגר](README.md) · [קריאות אורח חיים](results/details/README.md) · [מלאי לפי סעיף](results/details/inventory.csv) · [מקורות ומהדורות](SOURCES.md)
 
+## Five research phases · חמשת שלבי המחקר
+
+The edition and its import remain independent of every hypothesis below. Keep the Hebrew witness, attribution, evidence type, assumptions and unresolved cases visible throughout. Phase 1 is implemented. Phases 2–5 are proposals.
+
+### 1. Machloket Engine · מנוע המחלוקות
+
+[Open the playground](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket) or inspect [the models](site/machloket). Each of the 80 remaining questions has a bilingual proposition, facts, cited positions, scope limits and a downloadable Lean check. The engine finds a smallest change from every one of 324 settings. Opposite answers appear in 77 models. For the other three, compare what the sources leave open. Revisit these boundaries when closer evidence arrives.
+
+### 2. Compare principles across books · עקרונות משותפים
+
+Start with מצטער and איסטניס. Identify when a personal experience matters and when the text calls for a shared standard. Then compare majority in monetary disputes and prohibitions, presumptions about marriage, ownership and impurity, and the relationship between דברים שבלב and אומדנא.
+
+For each proposal, link the seifim and sources, declare which facts correspond and try a counterexample. Publish a shared Lean statement only with its domain restrictions. Keep at least one failed analogy alongside the successful examples.
+
+### 3. Map the history of each reading · תולדות השיטות
+
+Extend the [17 Discoveries studies](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace) with dated witnesses. Follow Tanakh, Mishnah, Gemara, Rishonim, Tur, Beit Yosef, Shulchan Aruch, Acharonim and responsa where the evidence permits. Mark direct citations, reported readings, historical hypotheses and modern analogies separately.
+
+Pilot a question with two competing transmission paths. Let readers filter by period, inspect the scanned passage and identify the first attested change in a condition. Record missing links and uncertain dates explicitly.
+
+### 4. Independent scholarly validation · ביקורת תורנית בלתי תלויה
+
+Use the 46 explicitly discussed *Beyond the Example* cases as candidates. Have an independent reviewer select and seal a test set, group related cases to prevent leakage, and remove later answers and identifying hints from the material supplied for prediction. Existing models already informed by those answers cannot count as blind predictions.
+
+Freeze predictions from earlier sources and allow abstention. Have scholars independently assess the predicted rule, attribution and scope before revealing the held-out discussion. Report agreement, disagreement, underdetermination, reviewer disagreements and exclusions with denominators. Preserve errors and corrections in a versioned record.
+
+### 5. Compare with Lean Israel Law · השוואה לדין הישראלי
+
+Begin with a custodian, a loss and a disputed standard of care. Supply identical facts to two independently sourced models. Record where the vocabulary, burden of proof, available remedy or triggering condition differs. Give each model its own source version and dates.
+
+Extend the pilot to sales, tenancy, negligence and employment. Publish paired examples, a smallest change that separates the results where possible, and cases where the questions are too different to compare. A structural similarity alone cannot establish historical influence or legal equivalence.
+
+---
+
+## Earlier research plan · התכנית המקורית
+
+The notes below preserve the starting questions for the original Orach Chayim review. See the [current scope](README.md) for subsequent work across all four books.
+
 נקודת המוצא היא [הסריקה הראשונה](results/consistency/oc/README.md). [הבודק](rules/consistency/README.md) מזהה חפיפות, מבחין בין שיטות ומחפש קלטים שאינם מקבלים תשובה בתחומי הבדיקה. [מקרי המבחן](ShulchanAruch/Consistency/Cases.lean) כוללים את האילוץ על דילוג בספירת העומר ואת ההבחנה בין שיטות בדין המחט. לכל קריאה מעשית באורח חיים יש מיפוי ראשוני. בדיקת המיפוי מול המקור נמשכת.
 
 **שאלת המחקר הראשונה היא מתי שתי תוצאות שונות מעידות על בעיה בקידוד.** כדי להשוות ביניהן צריך לזהות מי פועל, מה נעשה, מתי, לפי איזו שיטה ועל איזו שאלה עונה כל תוצאה. בכל שלב נפרסם לצד הממצאים גם את היקף הבדיקה ואת ההנחות שהשפיעו עליהם.

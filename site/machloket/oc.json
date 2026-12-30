@@ -1,0 +1,827 @@
+{
+  "oc-12-1": {
+    "ask": [
+      "Two marked ends on one side broke. Is the fringe still valid?",
+      "שני ראשים מסומנים בצד אחד נפסקו. האם הציצית עדיין כשרה?"
+    ],
+    "facts": [
+      [
+        "The third marked end also broke",
+        "גם הראש המסומן השלישי נפסק"
+      ],
+      [
+        "The fourth marked end also broke",
+        "גם הראש המסומן הרביעי נפסק"
+      ]
+    ],
+    "rules": [
+      [
+        "Rabbenu Tam",
+        "רבנו תם",
+        "ynnn"
+      ],
+      [
+        "Rambam and majority",
+        "רמב״ם ורוב הפוסקים",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "Each mark identifies a different thread. Every opposite end suffices for tying. Rabbenu Tam also requires two entirely intact threads.",
+      "כל סימן מזהה חוט אחר. בכל ראש נגדי יש כדי עניבה. רבנו תם דורש גם שני חוטים שלמים לגמרי."
+    ]
+  },
+  "oc-54-3": {
+    "ask": [
+      "After Yishtabbach and before Kaddish, does this interruption fit the recommended practice?",
+      "בין ישתבח לקדיש, האם ההפסק מתאים להנהגה המומלצת?"
+    ],
+    "facts": [
+      [
+        "The need is immediate",
+        "הצורך מיידי"
+      ],
+      [
+        "Announcing a lost item instead of explaining the prayer",
+        "הכרזה על אבדה במקום הסבר התפילה"
+      ]
+    ],
+    "rules": [
+      [
+        "B’Mareh HaBazak",
+        "במראה הבזק",
+        "nyny"
+      ],
+      [
+        "Kaf HaChayim",
+        "כף החיים",
+        "nnnn"
+      ]
+    ],
+    "limit": [
+      "Assume the other prayer conditions are met. Extending the responsum to an urgent announcement relies on Taz calling return of lost property a mitzvah elsewhere.",
+      "מניחים ששאר תנאי התפילה מתקיימים. הרחבת התשובה להכרזה דחופה נשענת על דברי הט״ז במקום אחר שהשבת אבדה היא מצווה."
+    ]
+  },
+  "oc-162-8": {
+    "ask": [
+      "After a first wash with less than a revi’it of valid leftover water, does drying substitute for the second rinse in this explanation?",
+      "לאחר שטיפה ראשונה בפחות מרביעית משיירי טהרה, האם הניגוב ממלא בהסבר זה את מקום המים השניים?"
+    ],
+    "facts": [
+      [
+        "A second rinse preceded drying",
+        "קדמה לניגוב שטיפה שנייה"
+      ],
+      [
+        "Dried on glass instead of a wall",
+        "ניגב על זכוכית במקום בכותל"
+      ]
+    ],
+    "rules": [
+      [
+        "Beit Yosef and Levush",
+        "בית יוסף ולבוש",
+        "nnnn"
+      ],
+      [
+        "Lechem Chamudot",
+        "לחם חמודות",
+        "ynyn"
+      ]
+    ],
+    "limit": [
+      "Beit Yosef and Levush credit the water’s origin. Lechem Chamudot credits drying. This comparison concerns the explanation before renewed contact. We assume glass leaves the same droplets.",
+      "הבית יוסף והלבוש מנמקים בשיירי טהרה ולחם חמודות בניגוב. ההשוואה היא בטעם הטהרה לפני המגע החוזר. הנחנו שעל הזכוכית נשארות אותן טיפות."
+    ]
+  },
+  "oc-249-1": {
+    "ask": [
+      "May a fast carriage travel six parasangs on Friday under this timing test?",
+      "האם עגלה מהירה רשאית לנסוע שש פרסאות בערב שבת לפי מבחן הזמן הזה?"
+    ],
+    "facts": [
+      [
+        "The ride ends after midday instead of within the first third",
+        "הנסיעה מסתיימת אחר חצות במקום בשליש הראשון"
+      ],
+      [
+        "The hosts received advance notice",
+        "המארחים קיבלו הודעה מראש"
+      ]
+    ],
+    "rules": [
+      [
+        "Mishnah Berurah · first test",
+        "משנה ברורה · מבחן ראשון",
+        "ynyy"
+      ],
+      [
+        "Bach",
+        "ב״ח",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "There is ample time to prepare and a safe place to stay at the point of departure. We apply the se’if’s notice exception to both readings. Six is illustrative.",
+      "נותר זמן רב להכנה ויש מקום בטוח לשבות בו בנקודת המוצא. החריג של הודעה מראש בסעיף חל במודל על שתי הקריאות. שש היא דוגמה."
+    ]
+  },
+  "oc-303-12": {
+    "ask": [
+      "For a removable wooden tooth, does the specified test raise a concern about taking it out on Shabbat?",
+      "בשן עץ נשלפת, האם המבחן הנדון מעלה חשש להסרתה בשבת?"
+    ],
+    "facts": [
+      [
+        "The mismatch invites ridicule",
+        "השוני במראה מעורר לעג"
+      ],
+      [
+        "The decoration invites showing it to friends",
+        "הקישוט מעורר רצון להראות לחברות"
+      ]
+    ],
+    "rules": [
+      [
+        "Tzedah LaDerekh",
+        "צדה לדרך",
+        "nnnn"
+      ],
+      [
+        "Ran citing Yerushalmi",
+        "ר״ן בשם הירושלמי",
+        "yyyy"
+      ],
+      [
+        "Rashi · ridicule",
+        "רש״י · לעג",
+        "nyny"
+      ],
+      [
+        "Uziel · display",
+        "הרב עוזיאל · הצגה",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "The first two views classify wood directly. The other tests apply the motives Rashi and Uziel discuss for gold to wood by analogy. Their answers isolate one motive each.",
+      "שתי הדעות הראשונות מסווגות עץ במפורש. בשאר המבחנים החַלנו על עץ בהיקש את מניעי ההסרה שרש״י והרב עוזיאל דנים בהם בזהב. כל מבחן בודק מניע אחד."
+    ]
+  },
+  "oc-314-5": {
+    "ask": [
+      "May a detached leaf be folded into a temporary wine spout on Shabbat?",
+      "האם אפשר לקפל בשבת עלה תלוש למרזב זמני ליין?"
+    ],
+    "facts": [
+      [
+        "Many detached leaves are available",
+        "יש הרבה עלים קטומים"
+      ],
+      [
+        "A grape leaf instead of myrtle",
+        "עלה גפן במקום הדס"
+      ]
+    ],
+    "rules": [
+      [
+        "Arukh HaShulchan · spout",
+        "ערוך השולחן · מרזב",
+        "nnnn"
+      ],
+      [
+        "Rosh and Tur · plucking",
+        "רא״ש וטור · קטימה",
+        "nyny"
+      ]
+    ],
+    "limit": [
+      "Arukh HaShulchan includes other trees. We assume the same channel and the same risk of plucking. The ready supply answers only the plucking concern.",
+      "ערוך השולחן כולל אילנות אחרים. הנחנו אותו מרזב ואותו חשש קטימה. ריבוי עלים מוכנים עונה רק לחשש הקטימה."
+    ]
+  },
+  "oc-319-3": {
+    "ask": [
+      "May equally good large pieces be picked by hand from every kind together, by size alone?",
+      "האם אפשר ליטול ביד חתיכות גדולות מכל המינים יחד לפי הגודל בלבד, כשהכול שווה באיכותו?"
+    ],
+    "facts": [
+      [
+        "Saving them for later instead of eating now",
+        "שמירה לאחר כך במקום אכילה מיד"
+      ],
+      [
+        "Three kinds instead of two",
+        "שלושה מינים במקום שניים"
+      ]
+    ],
+    "rules": [
+      [
+        "Taz via Mishnah Berurah",
+        "ט״ז במשנה ברורה",
+        "ynyn"
+      ],
+      [
+        "Later authorities with Rema",
+        "אחרונים כרמ״א",
+        "yyyy"
+      ],
+      [
+        "Taz · own words",
+        "ט״ז בלשונו",
+        "ynyn"
+      ],
+      [
+        "Terumat HaDeshen",
+        "תרומת הדשן",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "All kinds remain in both portions. The three-kind extension is inferred. The two Taz entries compare his own language with the report in Mishnah Berurah.",
+      "כל המינים נשארים בשתי הקבוצות. ההרחבה לשלושה מינים היא הסקה. שני הטורים של הט״ז משווים את לשונו למובא בשמו במשנה ברורה."
+    ]
+  },
+  "oc-320-17": {
+    "ask": [
+      "Does a handled wiping pad meet the proposed explanation for permitting a sponge?",
+      "האם כרית ניגוב בעלת ידית עומדת בטעם המוצע להיתר ספוג?"
+    ],
+    "facts": [
+      [
+        "Wiping necessarily squeezes the pad",
+        "הקינוח מחייב סחיטת הכרית"
+      ],
+      [
+        "The pad releases water like a vessel being emptied",
+        "יציאת המים דומה להרקה מכלי"
+      ]
+    ],
+    "rules": [
+      [
+        "Rambam and Rashi",
+        "רמב״ם ורש״י",
+        "ynyn"
+      ],
+      [
+        "Raavad · vessel test",
+        "ראב״ד · דימוי לכלי",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "These are tests of the analogy. Raavad treats squeezing a sponge as inevitable. Applying his vessel comparison to another pad is our inference. Uziel’s discussion of waste does not establish either condition.",
+      "אלה מבחנים להיקש. הראב״ד רואה סחיטה בספוג כהכרחית. החלת דימוי הכלי על כרית אחרת היא הסקתנו. הדיון של הרב עוזיאל במים ההולכים לאיבוד אינו מוכיח אף תנאי."
+    ]
+  },
+  "oc-324-4": {
+    "ask": [
+      "May a daily fodder bundle be untied to let the animal eat?",
+      "האם אפשר להתיר אגודת מספוא יומית כדי שהבהמה תוכל לאכול?"
+    ],
+    "facts": [
+      [
+        "Double knots instead of bows",
+        "קשרים כפולים במקום עניבות"
+      ],
+      [
+        "Four ties instead of three",
+        "ארבע קשירות במקום שלוש"
+      ]
+    ],
+    "rules": [
+      [
+        "Daily-use presumption",
+        "חזקת התרה יומית",
+        "yyyy"
+      ],
+      [
+        "Stricter knot test",
+        "דעה מחמירה בקשר",
+        "ynyn"
+      ]
+    ],
+    "limit": [
+      "Each tie blocks access. We extend the daily-use presumption to a fourth tie. The stricter account questions whether a double knot was intended to last.",
+      "כל קשירה מונעת גישה. הרחבנו את חזקת השימוש היומי לקשירה רביעית. הדעה המחמירה חוששת שמא הקשר הכפול נועד להתקיים."
+    ]
+  },
+  "oc-339-2": {
+    "ask": [
+      "In the pool discussion, has the movement called akirah occurred on this reading?",
+      "בסוגיית הבריכה, האם התרחשה התנועה המכונה עקירה לפי קריאה זו?"
+    ],
+    "facts": [
+      [
+        "Displaced water flows out across the courtyard",
+        "מים שנעקרו זורמים החוצה בחצר"
+      ],
+      [
+        "The bather lifts both feet from the bottom",
+        "הרוחץ עוקר את שתי רגליו מן הקרקע"
+      ]
+    ],
+    "rules": [
+      [
+        "Ramban · flowing water",
+        "רמב״ן · זרימת המים",
+        "nyny"
+      ],
+      [
+        "Baal HaMaor · feet",
+        "בעל המאור · רגליים",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "The tests isolate the disputed movement. A splash that flows out can occur while standing. Edri discusses a slope, but whether a slope alone supplies a rim remains open.",
+      "המבחנים מבודדים את התנועה שבמחלוקת. גם אדם עומד יכול להתיז מים שיזרמו החוצה. הרב אדרי דן בשיפוע, ועדיין יש לברר אם שיפוע לבדו נחשב לשפה."
+    ]
+  },
+  "oc-363-12": {
+    "ask": [
+      "Is a new lechi beside a four-cubit projection in a wide alley sufficiently distinct?",
+      "במבוי רחב, האם לחי חדש לצד בליטה של ארבע אמות ניכר דיו?"
+    ],
+    "facts": [
+      [
+        "Different thickness",
+        "עובי שונה"
+      ],
+      [
+        "Different height",
+        "גובה שונה"
+      ]
+    ],
+    "rules": [
+      [
+        "Rashi · first reading",
+        "רש״י · לשון ראשונה",
+        "nyyy"
+      ],
+      [
+        "Mechaber via Kaf HaChayim",
+        "מחבר לפי כף החיים",
+        "nyny"
+      ]
+    ],
+    "limit": [
+      "Both markers have the same color. Tashbetz doubts paint alone on a wall. The tests here concern the dimensions of a separate post.",
+      "הצבע זהה. התשב״ץ מסתפק בצבע בלבד על כותל. המבחנים כאן עוסקים במידות של עמוד נפרד."
+    ]
+  },
+  "oc-370-7": {
+    "ask": [
+      "Is this house exempt from contributing to the eruv as a shared passageway?",
+      "האם בית זה פטור מנתינת חלק בעירוב משום בית שער לרבים?"
+    ],
+    "facts": [
+      [
+        "Outermost house instead of third from the inside",
+        "הבית החיצוני ביותר במקום השלישי מבפנים"
+      ],
+      [
+        "Six houses instead of ten",
+        "שישה בתים במקום עשרה"
+      ]
+    ],
+    "rules": [
+      [
+        "Mishnah Berurah",
+        "משנה ברורה",
+        "yyyy"
+      ],
+      [
+        "Rabbenu Chananel",
+        "רבנו חננאל",
+        "nyny"
+      ]
+    ],
+    "limit": [
+      "All households share one way out. Six is our application. Biur Halacha records Rabbenu Chananel’s reading to explain another text and explicitly declines to adopt it in practice.",
+      "כל הדיירים יוצאים בדרך אחת. שישה בתים הם יישום שלנו. ביאור הלכה מביא את פירוש רבנו חננאל להסברת מקור אחר ונמנע במפורש מלאמצו למעשה."
+    ]
+  },
+  "oc-409-3": {
+    "ask": [
+      "Does the risk of snapping a thin reed invalidate an eruv placed on it at twilight?",
+      "האם חשש קטימת קנה דק פוסל עירוב המונח עליו בין השמשות?"
+    ],
+    "facts": [
+      [
+        "Rigid reed instead of a flexible one",
+        "קנה קשה במקום קנה רך וגמיש"
+      ],
+      [
+        "Detached and stuck into soil instead of rooted",
+        "תלוש ונעוץ במקום מחובר"
+      ]
+    ],
+    "rules": [
+      [
+        "Rashi · softness",
+        "רש״י · רכות",
+        "ynnn"
+      ],
+      [
+        "Ritva · rigidity",
+        "ריטב״א · קשיות",
+        "nynn"
+      ]
+    ],
+    "limit": [
+      "Exclude shoots as tender as vegetables. Rashi identifies the soft-reed risk. The hard-reed branch leaves that particular trigger absent. Ritva stresses inability to bend it. Both use the se’if’s detached exception.",
+      "אין מדובר ברכים כירק. רש״י מצביע על החשש בקנה רך. בקשה חסר טעם מסוים זה. הריטב״א מדגיש שאין אפשרות להטות את הקנה. בשתי הקריאות אימצנו את החריג שבסעיף לתלוש."
+    ]
+  },
+  "oc-438-1": {
+    "ask": [
+      "Do the crumbs left after a child brought in a loaf remove the need to search again?",
+      "האם הפירורים שנותרו לאחר שתינוק הכניס כיכר פוטרים מבדיקה חוזרת?"
+    ],
+    "facts": [
+      [
+        "Crumbs equal the entire loaf instead of only part",
+        "יש פירורים כדי כל הכיכר במקום מקצתה"
+      ],
+      [
+        "Enough time elapsed to eat and scatter crumbs",
+        "היה זמן לאכול ולפרר"
+      ]
+    ],
+    "rules": [
+      [
+        "Child may have eaten the rest",
+        "ייתכן שאכל את השאר",
+        "nnyy"
+      ],
+      [
+        "Whole loaf required",
+        "נדרשת כמות של כיכר שלמה",
+        "nnny"
+      ]
+    ],
+    "limit": [
+      "Both tests incorporate Radbaz’s time requirement. The disputed point is the quantity. Applying the child’s presumption to another creature would require independent evidence about its habits.",
+      "שני המבחנים כוללים את דרישת הזמן של הרדב״ז. המחלוקת נוגעת לכמות. הרחבה מתינוק ליצור אחר מצריכה ראיה נפרדת לדרכו לפרר."
+    ]
+  },
+  "oc-451-14": {
+    "ask": [
+      "In the Yoreh De’ah comparison, is this pot lid treated as used within the day?",
+      "בהשוואה ליורה דעה, האם הכיסוי נידון כבן יומו?"
+    ],
+    "facts": [
+      [
+        "Deep and narrow instead of shallow",
+        "עמוק וצר במקום שטוח"
+      ],
+      [
+        "Last hot use within 24 hours instead of earlier",
+        "השימוש החם האחרון בתוך יממה במקום לפני יותר מיממה"
+      ]
+    ],
+    "rules": [
+      [
+        "Stringent lid rule",
+        "הדעה המחמירה בכיסוי",
+        "nyyy"
+      ],
+      [
+        "Dissenters · ordinary time test",
+        "החולקים · מבחן הזמן הרגיל",
+        "nnyy"
+      ]
+    ],
+    "limit": [
+      "Arukh HaShulchan reports this dispute separately from Passover. The model isolates the age of absorbed taste. It leaves copper, returning steam and the required treatment for Passover undecided.",
+      "ערוך השולחן מביא מחלוקת זו בנפרד מפסח. המודל מבודד את גיל הבליעה ומשאיר לבירור את דין הנחושת, הזיעה החוזרת וההכשרה לפסח."
+    ]
+  },
+  "oc-498-16": {
+    "ask": [
+      "Is earth kept in a designated corner indoors available to cover blood on Yom Tov?",
+      "האם עפר השמור בקרן זווית מיוחדת בבית זמין לכיסוי הדם ביום טוב?"
+    ],
+    "facts": [
+      [
+        "A substantial intact heap instead of one basket",
+        "ציבור גדול שנותר שלם במקום קופה אחת"
+      ],
+      [
+        "Earmarked for the garden instead of unspecified use",
+        "יועד לגינה במקום שימוש סתמי"
+      ]
+    ],
+    "rules": [
+      [
+        "Mishnah Berurah · first reading",
+        "משנה ברורה · הסבר ראשון",
+        "yyny"
+      ],
+      [
+        "Other authorities cited there",
+        "פוסקים אחרים המובאים שם",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "The readings differ over a single basket designated for the garden but kept indoors. Grouping baskets as a heap depends on their use as one reserve. The text gives no basket count for that inference.",
+      "המחלוקת היא בקופה אחת שיועדה לגינה ונשארה בבית. צירוף כמה קופות לציבור תלוי בשימוש בהן כמלאי אחד. אין במקור מניין קופות להסקה זו."
+    ]
+  },
+  "oc-526-8": {
+    "ask": [
+      "May people set out on foot beyond the boundary on the second festival day for a delayed burial?",
+      "האם אפשר לצאת ברגל חוץ לתחום ביום טוב שני לצורך קבורה שהתעכבה?"
+    ],
+    "facts": [
+      [
+        "Leaving now hastens burial",
+        "יציאה עכשיו מזרזת את הקבורה"
+      ],
+      [
+        "A six-day journey instead of five days",
+        "מסע של שישה ימים במקום חמישה"
+      ]
+    ],
+    "rules": [
+      [
+        "Rivash",
+        "ריב״ש",
+        "nnnn"
+      ],
+      [
+        "Tashbetz",
+        "תשב״ץ",
+        "nyny"
+      ]
+    ],
+    "limit": [
+      "Burial will follow the festival. Onlookers may mistake the trip for personal travel. We extend the urgency test to six days and assume no other reason to travel.",
+      "הקבורה תהיה אחרי החג. הרואים עלולים לחשוב שהנסיעה לצורך אישי. הרחבנו את מבחן הזירוז לשישה ימים והנחנו שאין טעם נוסף ליציאה."
+    ]
+  },
+  "oc-539-3": {
+    "ask": [
+      "May a seller demand payment on Chol HaMoed for goods sold earlier?",
+      "האם מוכר רשאי לתבוע בחול המועד את דמי הסחורה שמכר קודם החג?"
+    ],
+    "facts": [
+      [
+        "A rare visit with real risk of loss instead of a reliably available buyer",
+        "ביקור נדיר עם חשש הפסד ממשי במקום קונה הזמין לגבייה"
+      ],
+      [
+        "The price was converted to a debt before the festival",
+        "הדמים נזקפו בחוב לפני המועד"
+      ]
+    ],
+    "rules": [
+      [
+        "First opinion",
+        "דעה ראשונה",
+        "nyny"
+      ],
+      [
+        "Beit Yosef",
+        "בית יוסף",
+        "nyyy"
+      ]
+    ],
+    "limit": [
+      "Rav Pealim explains the conversion into a loan. For the first test, applying the visitor exception to a departing local buyer requires a comparable threat to collection.",
+      "רב פעלים מסביר את הפיכת הדמים למלווה. במבחן הראשון ההרחבה לקונה מקומי העומד לנסוע מצריכה סיכון דומה לגבייה."
+    ]
+  },
+  "oc-539-5": {
+    "ask": [
+      "Does waiting for the next available market meet the loss test for selling on Chol HaMoed?",
+      "האם ההמתנה לשוק הזמין הבא מקיימת את תנאי ההפסד המתיר מכירה בחול המועד?"
+    ],
+    "facts": [
+      [
+        "Delay will reduce expected profit even if the goods keep",
+        "הדחייה תפחית את הרווח הצפוי גם אם הסחורה תישמר"
+      ],
+      [
+        "Spoilage before then will cut into principal",
+        "קלקול הסחורה עד אז יפגע בקרן"
+      ]
+    ],
+    "rules": [
+      [
+        "Yerushalmi · principal test",
+        "ירושלמי · פחת הקרן",
+        "nnyy"
+      ],
+      [
+        "Rivash · includes profit",
+        "ריב״ש · גם פחת הרווח",
+        "nyyy"
+      ]
+    ],
+    "limit": [
+      "Assume a definite reduction when indicated, ordinary weekly trade and no extra festival spending. Market cancellation matters insofar as it produces one of these losses.",
+      "מניחים הפסד ודאי כשסומן, מסחר שבועי רגיל וללא תוספת להוצאות החג. ביטול השוק חשוב ככל שהוא גורם לאחד ההפסדים."
+    ]
+  },
+  "oc-587-2": {
+    "ask": [
+      "When the blower exits the pit mid-blast, does the listener have reason to repeat because of possible echo?",
+      "כשהתוקע יוצא מן הבור באמצע התקיעה, האם יש לשומע טעם לחזור ולשמוע מחשש הברה?"
+    ],
+    "facts": [
+      [
+        "The listener stays inside instead of following the blower out",
+        "השומע נשאר בבור במקום לצאת עם התוקע"
+      ],
+      [
+        "Direct sound is uncertain instead of confirmed throughout",
+        "יש ספק אם נשמע קול שופר ממש במקום ודאות לאורך כל התקיעה"
+      ]
+    ],
+    "rules": [
+      [
+        "Lenient view",
+        "דעת המקילים",
+        "nn?n"
+      ],
+      [
+        "Mishnah Berurah · precaution",
+        "משנה ברורה · לחומרא",
+        "nn?y"
+      ]
+    ],
+    "limit": [
+      "The leniency concerns sound traveling into the pit. Mishnah Berurah recommends repetition without a blessing for the listener remaining below in doubt. Doubt while following and the reverse walk are separate questions.",
+      "הקולא נוגעת לקול הנכנס לבור. המשנה ברורה מציע לשומע הנשאר למטה ומסופק לחזור בלי ברכה. ספק אצל היוצא עם התוקע והליכה בכיוון ההפוך טעונים בירור נפרד."
+    ]
+  },
+  "oc-588-3": {
+    "ask": [
+      "Three blowers sound identical ordered sequences in unison. Does the listener receive credit for at least the selected number?",
+      "שלושה תוקעים משמיעים יחד סדרי תש״ת זהים. האם השומע יוצא ידי המספר הנבחר לפחות?"
+    ],
+    "facts": [
+      [
+        "Intended to count all three instead of focusing on one",
+        "התכוון לצאת בכולן במקום להתרכז באחת"
+      ],
+      [
+        "Test for three sequences instead of one",
+        "בודקים יציאה ידי שלושה סדרים במקום סדר אחד"
+      ]
+    ],
+    "rules": [
+      [
+        "Rivash",
+        "ריב״ש",
+        "yyny"
+      ],
+      [
+        "One sequence · Kaf HaChayim’s report",
+        "בבא אחת · מובא בכף החיים",
+        "yynn"
+      ],
+      [
+        "Biur Halacha · intent",
+        "ביאור הלכה · כוונה",
+        "ynnn"
+      ]
+    ],
+    "limit": [
+      "We credit at most the intended number. Biur Halacha reads the one-sequence view as requiring focus on one. This comparison excludes different stages sounded simultaneously.",
+      "במודל מזכים לכל היותר כמספר הסדרים שהתכוון אליהם. ביאור הלכה מפרש שהדעה המזכה באחת דורשת כוונה לאחת. אין כאן שלבים שונים הנשמעים בבת אחת."
+    ]
+  },
+  "oc-607-2": {
+    "ask": [
+      "Does this reading explain the public list of sins by treating common wording as a prayer formula?",
+      "האם קריאה זו מנמקת את אמירת רשימת החטאים בקול בכך שהנוסח המשותף נחשב לתפילה?"
+    ],
+    "facts": [
+      [
+        "Everyone recites the same words regardless of conduct",
+        "כולם אומרים את אותן מילים בלי קשר למעשיהם"
+      ],
+      [
+        "Another fixed list instead of Al Chet",
+        "רשימה קבועה אחרת במקום על חטא"
+      ]
+    ],
+    "rules": [
+      [
+        "Arukh HaShulchan",
+        "ערוך השולחן",
+        "nyny"
+      ],
+      [
+        "Torah Temimah",
+        "תורה תמימה",
+        "nnn?"
+      ]
+    ],
+    "limit": [
+      "Arukh HaShulchan’s reason is extended to another list only by analogy. Torah Temimah explains the practice through permission to give details. These are explanations, with no conclusion about changing the liturgy.",
+      "טעם ערוך השולחן הורחב לרשימה אחרת בהיקש בלבד. תורה תמימה מסביר את המנהג ברשות לפרט. המבחן עוסק בנימוק ואין בו הכרעה בשינוי נוסח התפילה."
+    ]
+  },
+  "oc-634-4": {
+    "ask": [
+      "In a large sukkah, does the concern about following the table still apply?",
+      "בסוכה גדולה, האם נותר החשש שיימשך אחר שולחנו?"
+    ],
+    "facts": [
+      [
+        "Enough of the table is inside the sukkah instead of all of it in the house",
+        "חלק מספיק מהשולחן בסוכה במקום כולו בבית"
+      ],
+      [
+        "The diner is entirely inside instead of head and most of the body",
+        "הסועד כולו בסוכה במקום ראשו ורובו"
+      ]
+    ],
+    "rules": [
+      [
+        "Many authorities via Magen Avraham",
+        "רבים המובאים במגן אברהם",
+        "nnnn"
+      ],
+      [
+        "Magen Avraham",
+        "מגן אברהם",
+        "ynyn"
+      ]
+    ],
+    "limit": [
+      "We compare dining at a table. A serving cart used only for deliveries may leave the diner with no reason to reach outside. Uziel discusses the size needed to fit a table.",
+      "ההשוואה היא בסעודה ליד שולחן. עגלת הגשה המשמשת רק להעברה עשויה לייתר את הושטת היד החוצה. הרב עוזיאל דן בשיעור המקום הדרוש לשולחן."
+    ]
+  },
+  "oc-658-9": {
+    "ask": [
+      "For a joint mitzvah purchase, does this account leave a reason to announce the gift as a precaution on day one?",
+      "בקנייה משותפת למצווה, האם לפי קריאה זו יש טעם להכריז על המתנה ליתר ביטחון ביום הראשון?"
+    ],
+    "facts": [
+      [
+        "All shares have already been given expressly on condition of return",
+        "כל החלקים כבר ניתנו במפורש במתנה על מנת להחזיר"
+      ],
+      [
+        "Two families instead of the whole congregation",
+        "שתי משפחות במקום כל הקהל"
+      ]
+    ],
+    "rules": [
+      [
+        "Rashba · designation",
+        "רשב״א · ברירה",
+        "nn?n"
+      ],
+      [
+        "Arukh HaShulchan · precaution",
+        "ערוך השולחן · ליתר ביטחון",
+        "ynyn"
+      ]
+    ],
+    "limit": [
+      "Rashba’s automatic designation addresses a congregation. We leave the two-family extension open for that account. Arukh HaShulchan also discusses partners. His precaution does not invalidate implied intent.",
+      "הברירה שבדברי הרשב״א עוסקת בציבור. השארנו פתוחה את הרחבתה לשתי משפחות. ערוך השולחן דן גם בשותפים. המלצתו להכריז אינה פוסלת כוונה משתמעת."
+    ]
+  },
+  "oc-690-18": {
+    "ask": [
+      "On the proper Megillah date, should each absentee try to gather ten for the reading?",
+      "ביום קריאת המגילה בזמנה, האם על כל מי שהחמיץ את הקריאה לחזר אחר עשרה?"
+    ],
+    "facts": [
+      [
+        "The town has already held a public reading",
+        "כבר קראו בציבור בעיר"
+      ],
+      [
+        "Two people missed it instead of one",
+        "שניים החמיצו את הקריאה במקום אחד"
+      ]
+    ],
+    "rules": [
+      [
+        "Mishnah Berurah · publicity",
+        "משנה ברורה · פרסום הנס",
+        "ynyn"
+      ],
+      [
+        "Dissent via Yad Ephraim",
+        "החולקים לפי יד אפרים",
+        "yyyy"
+      ]
+    ],
+    "limit": [
+      "Assume ten could be assembled with effort. We apply the publicity rationale to each absentee separately, following Benei Banim’s date limitation. Whether the two should read together is a separate question.",
+      "מניחים שאפשר לכנס עשרה במאמץ. החַלנו את טעם פרסום הנס על כל אחד בנפרד ולפי הגבלת בני בנים לקריאה בזמנה. העדפת קריאה משותפת לשניים היא שאלה נפרדת."
+    ]
+  }
+}
