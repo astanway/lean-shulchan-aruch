@@ -1,0 +1,23 @@
+{
+  "id":"tziduk-hadin",
+  "title":["Tziduk HaDin on festival days","צידוק הדין בימי מועד"],
+  "kind":"reported",
+  "ref":"yd-401-6",
+  "quote":"וכן המנהג פשוט במדינות אלו שלא לומר צדוק הדין בכל הימים שאין אומרים בהם תחנון",
+  "base":["Follow the main text on reciting Tziduk HaDin.","נלך לפי גוף הסעיף בדין אמירת צידוק הדין."],
+  "alternative":["Apply the custom Rema reports to omit it on days without Tachanun.","נחיל את המנהג שהרמ״א מביא שלא לאומרו בימים שאין אומרים בהם תחנון."],
+  "why":["Three passages in Orach Chayim refer to YD 401:6. Rema’s reported custom changes the recitation in those three settings. The main text already excludes the first festival day in the circumstances it gives.","שלושה סעיפים באורח חיים מפנים ליו״ד תא, ו. המנהג שמביא הרמ״א משנה את התוצאה בשלושתם. ביום טוב ראשון גוף הסעיף כבר שולל את האמירה בנסיבות המתוארות בו."],
+  "study":{
+    "id":"tziduk-hadin",
+    "title":["One custom, three references","מנהג אחד, שלוש הפניות"],
+    "question":["Is Tziduk HaDin recited for the deceased?","האם אומרים צידוק הדין על המת?"],
+    "limit":["Consider the daytime rule only, outside Friday afternoon. Compare Tziduk HaDin alone. Kaddish and the timing or permissibility of burial are separate questions.","ההשוואה עוסקת בדין היום בלבד, מחוץ לערב שבת אחר חצות. נבדקת רק אמירת צידוק הדין. דין קדיש, זמן הקבורה והיתר הקבורה הם שאלות נפרדות."],
+    "facts":[],
+    "sides":[
+      {"ref":"oc-420-2","quote":"אומרים צדוק הדין וקדיש: הגה ואין נוהגין כן","caption":["Rosh Chodesh","ראש חודש"],"reason":["The main text says to recite it. The gloss records a different practice and points directly to the gloss in YD.","גוף הסעיף אומר לאומרו. ההגהה מתעדת מנהג אחר ומפנה במפורש להגהה ביו״ד."],"answers":"y"},
+      {"ref":"oc-526-12","quote":"דין צדוק הדין ביום טוב עיין בי\"ד סימן ת\"א סעיף ו'","caption":["Second festival day","יום טוב שני"],"reason":["The gloss refers the question to YD. Its main text expressly includes the second day. We apply the custom to this day without Tachanun.","ההגהה מפנה ליו״ד. גוף הסעיף שם כולל במפורש יום טוב שני. אנו מחילים את המנהג על יום זה שאין אומרים בו תחנון."],"answers":"y"},
+      {"ref":"oc-547-12","quote":"דין צידוק הדין במועד עיין בי\"ד סי' ת\"א סעיף ו'","caption":["Chol HaMoed","חול המועד"],"reason":["The parenthesis directs the reader to YD. The main text there allows recitation during the festival and Rema reports dissent.","הסוגריים מפנים ליו״ד. גוף הסעיף שם מתיר את האמירה במועד והרמ״א מביא חולקים."],"answers":"y"},
+      {"ref":"yd-401-6","quote":"אומרים על המת צדוק הדין וקדיש כדרכן וכן ביום טוב שני אבל ביום טוב ראשון כיון שאין מתעסקים במת אין אומרים אותו","caption":["First festival day","יום טוב ראשון"],"reason":["Assume the situation described here, where they do not attend to the deceased. The main text already omits the recitation.","בהנחה המפורשת כאן שאין מתעסקים במת, כבר לפי גוף הסעיף אין אומרים צידוק הדין."],"answers":"n"}
+    ]
+  }
+}

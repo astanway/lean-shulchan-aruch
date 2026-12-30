@@ -14,6 +14,16 @@ The sixteen illustrated cases use the inputs defined in `build.py`. Each engravi
 
 [Compare the two courtyard readings](https://matanpaul.github.io/lean-shulchan-aruch/#en/play/courts/5/readings) · [השוואת הקריאות בשתי החצרות](https://matanpaul.github.io/lean-shulchan-aruch/#he/play/courts/5/readings). אוהב בן ינאי ([@ohavben](https://github.com/matanpaul/lean-shulchan-aruch/issues/1)) proposed the comparison and supplied the first Lean checks. The [bounded Lean model](../ShulchanAruch/External/Courtyards.lean) checks all nine positive splits of ten in the given layout. Arukh HaShulchan 55:22 addresses six and four directly. Reading “individual” as a strict numerical limit in Mishnah Berurah 55:55 and Levushei Serad 55:17 is a hypothesis. Compare is opt-in and never changes the score or the three printed examples.
 
+### Dependency graph · מפת התלויות
+
+[English](http://127.0.0.1:8741/#en/dependencies) · [עברית](http://127.0.0.1:8741/#he/dependencies) · [Principles, inputs and citations](dependencies)
+
+Choose a principle and switch between the original and alternative. The gold paths show changed answers. Choose a node to read its original passage. The fractions above the graph count settings affected by the alternative in each experiment. The checkboxes change the facts for both readings together. Copy the URL to share a setting. Every Across books experiment opens its graph with the same facts.
+
+**Rule inputs** lists Boolean and numeric inputs used by the Rule Lab. Filter for multiple books, pick an input and compare the before and after links. **Reviewed citations** connects passages in the direction of the printed references. Select a node to follow the connected passages or use Explorer’s **Trace citations** link.
+
+The build generates `Dependencies.lean` and checks it with the repository toolchain. For the optional end-to-end test run `node site/check-dependencies-browser.cjs` with Playwright and Chromium installed. Set `DEPENDENCIES_BASE` to a hosted URL ending in `#` to check a deployment.
+
 ### Across books · בין החלקים
 
 [Compare the four books](http://127.0.0.1:8741/#en/cross) · [השוואה בין ארבעת החלקים](http://127.0.0.1:8741/#he/cross) · [Model inventory](cross)
@@ -273,6 +283,7 @@ node site/check-preview.cjs
 node site/check-beyond.cjs
 node site/check-machloket.cjs
 node site/check-cross.cjs
+node site/check-dependencies.cjs
 node site/check-traces.cjs
 node site/check-community.cjs
 node site/check-studies.cjs

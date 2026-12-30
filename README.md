@@ -8,6 +8,19 @@
 
 [ערוך השולחן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/ahs) נבדק בנפרד בכל 213 השאלות. לכל שאלה מצורפים מובאה וקישור לסריקה. מצאנו 17 דיונים מפורשים, 184 מקרים שבהם היישום הוא הסקה שלנו ו־12 דיונים קרובים בלבד. ב[חמש השאלות שחזרנו לעיין בהן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/focus) מוצגים מקורות נוספים, [סריקות ערוך השולחן העתיד, זרעים ג](site/src/heatid-zeraim-iii.pdf) והספקות שנותרו.
 
+## Dependency graph · מפת התלויות
+
+[Change a principle](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies) · [מפת התלויות בעברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/dependencies) · [Models and verification](site/dependencies)
+
+[Who counts for zimun?](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/wedding-quorum/wedding-quorum/1/0) Start with nine eligible adults and a boy who understands whom they bless. Switch from the main text of OC 199:10 to the custom Rema reports. The group loses its zimun of ten. The answer for the full wedding blessings in EH 62:4 stays the same. Now add another eligible adult and try the switch again.
+
+The graph keeps the facts fixed while you replace one principle. It covers the 14 cross-book experiments and a [study of three references to YD 401:6](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/tziduk-hadin). Four alternatives draw on sources and eleven are explicit hypotheses. Lean checks 59 combinations of change, study and facts. In 24 combinations at least one answer changes. In 22 the comparison also switches between agreement and disagreement.
+
+* [Rule inputs](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/inputs) traces 51,855 connections from individual inputs to 30,138 conditional readings in 10,515 passages. Change one fact in each reading’s own example, then open the before and after states in Rule Lab.
+* [Reviewed citations](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/references) follows all 38 detected cross-book references that name a seif. Seven links remain uncertain. Citation arrows show where the text points. Only a declared model can carry a change to another conclusion.
+
+[מי מצטרף לזימון?](https://matanpaul.github.io/lean-shulchan-aruch/#he/dependencies/wedding-quorum/wedding-quorum/1/0) השוו בין גוף הסעיף למנהג שמביא הרמ״א. מה משתנה בזימון בעשרה ומה נשאר בעינו בברכת חתנים? במפת התלויות אפשר לשנות עיקרון אחד בלי לשנות את העובדות. ארבע חלופות מבוססות על מקורות ואחת עשרה הן השערות לצורך הבדיקה. אפשר גם [לשנות נתון](https://matanpaul.github.io/lean-shulchan-aruch/#he/dependencies/inputs) או [לעקוב אחר ההפניות](https://matanpaul.github.io/lean-shulchan-aruch/#he/dependencies/references).
+
 ## Across books · בין החלקים
 
 [Open the experiments](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross) · [לניסויים בעברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/cross) · [Sources and Lean checks](site/cross) · [Roadmap](ROADMAP.md)

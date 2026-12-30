@@ -1,0 +1,10 @@
+{
+  "id":"private-intent",
+  "title":["Can private intent suffice?","האם די בכוונה שבלב?"],
+  "kind":"hypothesis",
+  "base":["Keep each book’s own requirements for expressing intent.","נשמור על דרישת הביטוי המיוחדת לכל חלק."],
+  "alternative":["Extend the fast’s acceptance of silent intent to all four acts.","נרחיב את קבלת התענית בלב לשלושת המעשים הנוספים."],
+  "ref":"oc-562-6",
+  "quote":"ואם לא הוציא בפיו אם הרהר בלבו שהוא מקבל תעני' למחר הוי קבלה והוא שיהרהר כן בשעת תפלת המנחה",
+  "why":["Test a deliberately broad analogy. Recognize the person’s private decision in each act, even without words or outside evidence. OC concerns a fast at Mincha. No authority is credited with extending that rule to the other books.","נבדוק השוואה רחבה במכוון. נכיר בהחלטה שבלב בכל מעשה, גם בלי דיבור ובלי ראיה חיצונית. אורח חיים עוסק בקבלת תענית במנחה. אין אנו מייחסים לאחד הפוסקים את הרחבת הכלל לשאר החלקים."]
+}

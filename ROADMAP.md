@@ -6,7 +6,7 @@
 
 The edition and its import remain independent of every hypothesis below. Keep the Hebrew witness, attribution, evidence type, assumptions and unresolved cases visible throughout. [Version 1.0](https://github.com/matanpaul/lean-shulchan-aruch/releases/tag/v1.0) freezes phase 1 at source tag `v1.0` and site tag `v1.0-pages`. The release includes an offline ZIP. The research leads below remain on record. Reopen evidence questions when a specific new witness or a materially different argument emerges.
 
-The first post-release milestone implements phase 2. Phases 3–5 remain proposals.
+The first two post-release milestones implement the cross-book comparisons and dependency graph in phase 2. Phases 3–5 remain proposals.
 
 ### 1. Machloket Engine · מנוע המחלוקות
 
@@ -26,7 +26,15 @@ The [20-case review](site/machloket/README.md#open-answers-revisited) revisited 
 
 **Discovery.** Searching 61,140 readings found 145 complete conditions shared between books and 747 pairs of readings. We reviewed the six pairs with opposing terms individually. One prompted [a test of who may irrigate a field](https://matanpaul.github.io/lean-shulchan-aruch/#en/cross/preventing-loss/1). The citation index separately records 189 references, of which 38 specify a seif.
 
-**Next research steps.** Trace dependencies from individual claims through the 38 specific references first. Label each edge as an explicit citation, reported position or proposed analogy. Test how conclusions change when a reader replaces a premise, such as the main text’s quorum rule with the custom reported by Rema in OC 199:10. Record competing models alongside the original, then connect them to dated witnesses and independent review in phases 3 and 4.
+#### Dependency graph · מפת התלויות
+
+[Open the graph](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies) · [למפת התלויות](https://matanpaul.github.io/lean-shulchan-aruch/#he/dependencies) · [Verification and limits](site/dependencies)
+
+**Implemented.** Replace one principle and trace its effects at fixed facts. The 15 changes reach 21 combinations of principle and study. Lean checks all 59 corresponding settings. A change to one conclusion can leave the overall disagreement intact, as in [the sale without a declaration](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/proof-of-intent/words-and-intent/2/1). In [the quorum experiment](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/wedding-quorum), the reported custom changes which comparisons agree.
+
+The Rule Lab index covers each of 30,138 conditional readings. It keeps the effects of changing a local input separate from claims about shared principles. We also reviewed the 38 cross-book references to specific seifim individually. The [citation graph](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/references) records 12 applications, 11 parallels, eight contrasts and seven uncertain connections. The [Tziduk HaDin study](https://matanpaul.github.io/lean-shulchan-aruch/#en/dependencies/tziduk-hadin) models how the practice reported in YD 401:6 reaches three OC cases.
+
+**Next research steps.** Trace the history of the four source-based alternatives. Begin with the Rema’s reported customs on zimun and Tziduk HaDin. For the seven uncertain references, compare the local numbering with dated print witnesses and preserve both addresses if they differ. Identify a specific passage before promoting any of the other 151 siman-level references. Ask independent readers to challenge the assumptions and test a competing interpretation before extending the graph.
 
 ### 3. Map the history of each reading · תולדות השיטות
 

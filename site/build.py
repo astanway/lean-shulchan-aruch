@@ -27,6 +27,7 @@ import beyond
 import source_traces
 import machloket
 import cross_book
+import dependency_graph
 
 OUT = HERE / "dist"
 TRI = [True, False, None]
@@ -228,6 +229,11 @@ def export():
     models = machloket.export(survey, source_traces.ORDER, OUT)
     cross, cross_index = cross_book.export(books, OUT)
     emit("cross", cross)
+    graph = dependency_graph.export(books, cross, OUT)
+    emit("dependencies", graph)
+    premises = dependency_graph.premise_index(books)
+    emit("premises", premises)
+    citations = sorted({e[key] for e in graph["links"] for key in ("ref", "target")})
     emit("machloket", models)
     emit("traces", source_traces.export(books, questions))
     emit("beyond", survey)
@@ -241,7 +247,9 @@ def export():
                 group["differing"] += 1
     rules = generate_rules.catalog(books)
     emit("reviews", pair_reviews.export(books, info))
-    emit("meta", dict(cross=dict(count=len(cross["tests"]), byRef=cross_index,
+    emit("meta", dict(dependencies=len(graph["principles"]), inputs=len(premises),
+                      citationNodes=citations,
+                      cross=dict(count=len(cross["tests"]), byRef=cross_index,
                                 titles={k: v["title"] for k, v in cross["tests"].items()}),
                       beyond=questions, machloket=list(models), traces=source_traces.ORDER, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
                       rules=rules, comparisons=compare_data.export(books),

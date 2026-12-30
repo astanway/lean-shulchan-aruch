@@ -1,0 +1,174 @@
+{
+  "links": [
+    {
+      "ref": "eh-121-6",
+      "target": "cm-235-19",
+      "kind": "contrast",
+      "note": [
+        "EH distinguishes cases in which gestures can authorize a divorce. CM treats someone who hears loud speech as fully competent. The reference helps identify whose hearing is in question.",
+        "אבן העזר מבחין בין מקרים שבהם אפשר לגרש ברמיזה. חושן משפט דן במי ששומע כשמדברים אליו בקול ופוסק שהוא כפיקח. ההפניה מסייעת לברר את גבולות המונח חרש."
+      ]
+    },
+    {
+      "ref": "cm-30-1",
+      "target": "eh-17-21",
+      "kind": "parallel",
+      "note": [
+        "Rema directs the reader from civil testimony to testimony about a husband’s death. Both passages require closer questioning when fraud is suspected. The civil rule excludes injury claims.",
+        "הרמ״א מפנה מעדות בדיני ממונות לעדות על מות הבעל. בשני המקומות חשש מרמה מחייב דרישה וחקירה. הכלל בדיני ממונות מוציא מן הכלל עדי חבלות."
+      ]
+    },
+    {
+      "ref": "cm-60-5",
+      "target": "eh-114-7",
+      "kind": "parallel",
+      "note": [
+        "CM compares two people pledging support to two joint borrowers. EH extends the maintenance discussion to support for another person and points back to CM 60. The cited seif alone does not specify how to divide liability.",
+        "חושן משפט מדמה שניים שהתחייבו לזון אדם לשני לווים. אבן העזר מרחיב את הדיון למתחייב בפרנסת אדם אחר ומפנה חזרה לחו״מ ס. הסעיף המופנה לבדו אינו מפרט את חלוקת החיוב."
+      ]
+    },
+    {
+      "ref": "cm-73-6",
+      "target": "yd-228-42",
+      "kind": "uncertain",
+      "note": [
+        "CM cites §42 for an oath to repay by a deadline. In this edition §42 concerns release from a vow to fast or give charity. §41 discusses overdue repayment and is a possible lead. The original reference is preserved.",
+        "חושן משפט מפנה לסעיף מב בעניין שבועה לפרוע עד מועד מסוים. במהדורה זו סעיף מב עוסק בהתרת נדר תענית או צדקה. סעיף מא דן בפירעון לאחר המועד וראוי לבדיקה. ההפניה המקורית נשמרה."
+      ]
+    },
+    {
+      "ref": "cm-77-10",
+      "target": "eh-102-7",
+      "kind": "parallel",
+      "note": [
+        "In two rulings Rema reports from Rivash, a woman may collect after the other party dies despite wording requiring joint action. CM concerns a gift of a house and EH a dowry guarantee.",
+        "בשני דינים שהרמ״א מביא בשם הריב״ש האישה גובה לאחר מות הצד השני אף שנזכרה פעולה משותפת. בחושן משפט מדובר במתנת בית ובאבן העזר בערבות לנדוניה."
+      ]
+    },
+    {
+      "ref": "cm-163-3",
+      "target": "oc-53-23",
+      "kind": "contrast",
+      "note": [
+        "For the prayer leader’s pay, Rema in CM describes assessment by wealth. In OC he reports a communal custom of dividing half by wealth and half by headcount.",
+        "לעניין שכר החזן הרמ״א בחושן משפט מזכיר גבייה לפי ממון. באורח חיים הוא מביא את מנהג הקהילות לגבות חצי לפי ממון וחצי לפי נפשות."
+      ]
+    },
+    {
+      "ref": "cm-163-4",
+      "target": "yd-243-1",
+      "kind": "parallel",
+      "note": [
+        "Both passages exempt scholars from working in person alongside the townspeople. YD also exempts them from hiring substitutes. CM separately requires a financial contribution for road repairs.",
+        "שני הסעיפים פוטרים תלמידי חכמים מעבודה בגופם עם אנשי העיר. יורה דעה פוטר גם משכירת מחליפים. חושן משפט מחייב בנפרד השתתפות כספית בתיקון הדרכים."
+      ]
+    },
+    {
+      "ref": "cm-207-19",
+      "target": "yd-258-10",
+      "kind": "application",
+      "note": [
+        "Rema invokes YD for a contingent pledge to charity or a sacred purpose. YD expressly requires giving to charity once the specified act occurs. That example alone covers only the charity pledge.",
+        "הרמ״א מפנה ליורה דעה בנדר באסמכתא לצדקה או להקדש. יורה דעה מחייב במפורש לתת לצדקה כאשר הנודר עשה את המעשה שקבע. הדוגמה שם עוסקת בצדקה בלבד."
+      ]
+    },
+    {
+      "ref": "cm-243-2",
+      "target": "yd-258-12",
+      "kind": "application",
+      "note": [
+        "YD treats a promised gift to a poor person as a charity vow. This explains why the donor in CM cannot retract even before the messenger delivers the gift.",
+        "יורה דעה רואה הבטחת מתנה לעני כנדר צדקה. כך מובן מדוע בחושן משפט אין הנותן יכול לחזור בו אף לפני שמסר השליח את המתנה למקבל."
+      ]
+    },
+    {
+      "ref": "cm-283-3",
+      "target": "yd-253-6",
+      "kind": "contrast",
+      "note": [
+        "YD assigns surplus ransom money collected for a particular captive to that captive. In CM the ransom is still pending. When refunds are impossible, the fund remains available for ransom, with provision for her eventual redemption.",
+        "יורה דעה מייעד את מותר הכסף שנגבה לפדיון שבוי מסוים לאותו שבוי. בחושן משפט השבויה טרם נפדתה. כשאי אפשר להחזיר לתורמים הקרן נשמרת לפדיון שבויים, ואם יתאפשר לפדותה תפדה ממנה."
+      ]
+    },
+    {
+      "ref": "cm-334-4",
+      "target": "yd-248-5",
+      "kind": "contrast",
+      "note": [
+        "Rema points to a separate hiring question. YD weighs the husband’s informed silence against an immediate objection when his wife hires a teacher. CM addresses pay when the pupil falls ill.",
+        "הרמ״א מפנה לשאלה נפרדת על עצם השכירות. כשאישה שכרה מלמד לבנה יורה דעה מבחין בין בעל שידע ושתק לבעל שמחה מיד. חושן משפט דן בשכר כשהתלמיד חלה."
+      ]
+    },
+    {
+      "ref": "get-1-1",
+      "target": "yd-242-14",
+      "kind": "application",
+      "note": [
+        "The divorce appendix refers readers to YD for someone who acted without authorization. Rema there reports competing views and permits leniency after the fact where a woman risks remaining unable to remarry. Expertise is a separate issue.",
+        "סדר הגט מפנה ליורה דעה בעניין מי שפעל בלא רשות. הרמ״א שם מביא דעות שונות ומקל בדיעבד במקום עיגון. שאלת הבקיאות נידונה בנפרד."
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "id": "proof-of-intent",
+      "side": 0,
+      "title": ["Compelling evidence in a sale", "אומדנא דמוכח במכר"],
+      "base": ["Compelling evidence can establish the seller’s unstated purpose.", "אומדנא דמוכח יכולה להוכיח את מטרת המוכר גם כששתק."],
+      "alternative": ["Require the seller to state the purpose at the sale.", "נדרוש מהמוכר לפרש את מטרתו בשעת המכר."],
+      "why": [
+        "Set aside Rema’s exception as a test. Even compelling evidence alone then leaves the sale in force. This does not assume that the main text rejects Rema’s distinction.",
+        "לצורך הניסוי נשמיט את החריג של הרמ״א. גם באומדנא דמוכח לבדה המכר יעמוד בתוקפו. אין בכך הנחה שגוף הסעיף חולק על הבחנת הרמ״א."
+      ],
+      "kind": "hypothesis",
+      "ref": "cm-207-4",
+      "quote": "כיון דבשעת המכירה לא אמר אינו חוזר: הגה מיהו אי איכא אומדנא דמוכח נתבטל המקח",
+      "answers": "nn"
+    },
+    {
+      "id": "whose-condition",
+      "side": 1,
+      "title": ["A buyer’s condition", "תנאי של הקונה"],
+      "base": ["Either party can set a binding condition at the outset.", "כל אחד מהצדדים יכול להתנות תנאי מחייב מראש."],
+      "alternative": ["Give binding force only to a condition set by the seller.", "נייחס תוקף רק לתנאי שהתנה המוכר."],
+      "why": [
+        "CM expressly includes the buyer. If we ignore the buyer’s condition, the otherwise complete acquisition stands even when that condition fails.",
+        "חושן משפט כולל בפירוש את הקונה. אם נתעלם מתנאי הקונה, הקניין השלם מכל בחינה אחרת יחול גם כשהתנאי לא התקיים."
+      ],
+      "kind": "hypothesis",
+      "ref": "cm-207-1",
+      "quote": "והתנה תנאים שאפשר לקיימם בין שהתנה המקנה בין שהתנה הקונה",
+      "answers": "nyyy"
+    },
+    {
+      "id": "spoken-reservation",
+      "side": 1,
+      "title": ["Silence after hearing her acceptance", "שתיקה לאחר ששמע את הסכמתה"],
+      "base": ["Her express acceptance suffices if he hears and remains silent.", "די בהסכמתה המפורשת אם שמע ושתק."],
+      "alternative": ["Require him to agree aloud to waive the condition.", "נדרוש שגם הוא יסכים בפיו לוותר על התנאי."],
+      "why": [
+        "Rema, citing Tur, accepts his silence here. Under the stricter hypothetical rule, he never gives the required reply, so even her spoken acceptance cannot overcome the failed condition.",
+        "הרמ״א בשם הטור מסתפק כאן בשתיקתו. לפי ההנחה המחמירה שבניסוי הוא אינו משיב כנדרש, ולכן גם אמירתה המפורשת אינה מועילה כשהתנאי לא התקיים."
+      ],
+      "kind": "hypothesis",
+      "ref": "eh-38-24",
+      "quote": "הגה אא\"כ אמרה כן בפירוש בשעת הקדושין ושמע הבעל ושתק (טור)",
+      "answers": "nn"
+    },
+    {
+      "id": "silent-commitment",
+      "side": 0,
+      "title": ["Accepting a fast at Mincha", "קבלת תענית במנחה"],
+      "base": ["A firm decision at Mincha suffices for tomorrow’s private fast.", "די בגמירות דעת במנחה לקבלת תענית יחיד למחר."],
+      "alternative": ["Require spoken acceptance even at Mincha.", "נדרוש קבלה בפה גם בשעת מנחה."],
+      "why": [
+        "OC expressly recognizes a decision made in the heart at Mincha. Extending the speech requirement of YD 210:1 to this fast would exclude only the silent acceptance.",
+        "אורח חיים מכיר במפורש בקבלה בלב בשעת מנחה. החלת דרישת הביטוי בשפתיים שביו״ד רי, א גם על תענית זו תשלול רק את הקבלה שבלב."
+      ],
+      "kind": "hypothesis",
+      "ref": "oc-562-6",
+      "quote": "ואם לא הוציא בפיו אם הרהר בלבו שהוא מקבל תעני' למחר הוי קבלה והוא שיהרהר כן בשעת תפלת המנחה",
+      "answers": "ny"
+    }
+  ]
+}

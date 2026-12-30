@@ -1,0 +1,198 @@
+{
+  "links": [
+    {
+      "ref": "oc-90-24",
+      "target": "yd-242-16",
+      "kind": "parallel",
+      "note": [
+        "Both passages restrict where a student stands in prayer near a teacher and mention four cubits. OC also records a leniency for assigned places in communal prayer.",
+        "שני הסעיפים מגבילים את מקום תפילת התלמיד סמוך לרבו ומזכירים ארבע אמות. באורח חיים מובאת גם הקלה לפי סדר הישיבה בציבור."
+      ]
+    },
+    {
+      "ref": "oc-160-12",
+      "target": "yd-201-30",
+      "kind": "contrast",
+      "note": [
+        "OC describes snow crushed into water for washing or immersing hands. For a mikveh, Rema also reports a view allowing immersion in compacted snow, while recommending the stricter practice initially.",
+        "באורח חיים מדובר בשלג שרוסק ונעשה מים לנטילת ידיים או לטבילתן. במקווה הרמ״א מביא גם דעה המתירה לטבול בשלג דחוס וממליץ להחמיר לכתחילה."
+      ]
+    },
+    {
+      "ref": "oc-418-3",
+      "target": "yd-215-3",
+      "kind": "application",
+      "note": [
+        "OC applies the distinction to Rosh Chodesh. A vow requires release. Simple acceptance of a fast needs no release. YD gives that distinction for several days.",
+        "באורח חיים ההבחנה מיושמת בראש חודש. לשון נדר טעונה התרה וקבלת תענית בעלמא אינה טעונה התרה. ביורה דעה ההבחנה חלה על כמה מועדים."
+      ]
+    },
+    {
+      "ref": "oc-420-2",
+      "target": "yd-401-6",
+      "kind": "application",
+      "note": [
+        "On Rosh Chodesh the OC gloss departs from the opening ruling. Rema in YD describes the custom to omit Tziduk HaDin on days without Tachanun.",
+        "בראש חודש ההגהה באורח חיים מביאה מנהג שונה מדין המחבר. ביורה דעה הרמ״א מתאר את המנהג להשמיט צדוק הדין בימים שאין אומרים בהם תחנון."
+      ]
+    },
+    {
+      "ref": "oc-526-12",
+      "target": "yd-401-6",
+      "kind": "application",
+      "note": [
+        "OC gives the burial schedule and refers the question of Tziduk HaDin to YD. The main text there distinguishes the two festival days. Rema records a custom to omit it on both.",
+        "אורח חיים קובע את זמן הקבורה ומפנה בעניין צדוק הדין ליורה דעה. גוף הסעיף שם מבחין בין שני ימי החג. הרמ״א מביא מנהג להשמיטו בשניהם."
+      ]
+    },
+    {
+      "ref": "oc-547-12",
+      "target": "yd-401-6",
+      "kind": "application",
+      "note": [
+        "The reference concerns reciting Tziduk HaDin on Chol HaMoed. YD preserves differing practices. The separate OC rule about pulling grass in a cemetery stands on its own.",
+        "ההפניה עוסקת באמירת צדוק הדין בחול המועד. ביורה דעה מובאים מנהגים שונים. דין תלישת עשבים בבית הקברות באורח חיים עומד בפני עצמו."
+      ]
+    },
+    {
+      "ref": "oc-548-2",
+      "target": "yd-399-13",
+      "kind": "uncertain",
+      "note": [
+        "OC asks whether the second day of Rosh Hashanah counts toward shiva. YD discusses observing mourning that day. The cited gloss leaves the count implicit at best.",
+        "באורח חיים נשאל אם יום שני של ראש השנה עולה למניין שבעה. ביורה דעה דנים בנהיגת אבלות באותו יום. ההגהה המצוינת אינה מכריעה במפורש במניין הימים."
+      ]
+    },
+    {
+      "ref": "oc-570-1",
+      "target": "yd-215-2",
+      "kind": "uncertain",
+      "note": [
+        "The OC gloss signals disagreement. The cited §2 explains release from a vow. Compare §4 in the same siman, which discusses Hanukkah and Purim and explicitly points back to OC 570.",
+        "ההגהה באורח חיים מציינת מחלוקת. סעיף ב המצוין עוסק בהתרת נדר. ראו גם סעיף ד באותו סימן, הדן בחנוכה ופורים ומפנה במפורש לאורח חיים תק״ע."
+      ]
+    },
+    {
+      "ref": "yd-19-6",
+      "target": "oc-206-1",
+      "kind": "uncertain",
+      "note": [
+        "YD discusses additional animals brought for slaughter. The cited OC passage concerns blessing formulas for fruit. Compare §5 in that siman on more fruit arriving after a blessing.",
+        "ביורה דעה מדובר בבעלי חיים נוספים שהובאו לשחיטה. הסעיף המצוין באורח חיים עוסק בנוסח ברכות הפירות. השוו לסעיף ה באותו סימן על פירות נוספים שהובאו אחרי הברכה."
+      ]
+    },
+    {
+      "ref": "yd-104-2",
+      "target": "oc-124-12",
+      "kind": "uncertain",
+      "note": [
+        "The cited seif concerns the volume of the response Amen. A closer parallel to the mouse in fat appears in OC 154 §12, where a mouse is found in oil for synagogue lamps.",
+        "הסעיף המצוין עוסק בהגבהת הקול בעניית אמן. מקרה קרוב יותר לעכבר בשומן נמצא באורח חיים קנ״ד סעיף יב, בעכבר שנמצא בשמן של בית הכנסת."
+      ]
+    },
+    {
+      "ref": "yd-232-16",
+      "target": "cm-73-8",
+      "kind": "parallel",
+      "note": [
+        "Both glosses ask how a move affects an oath. YD considers taking a daughter to another town for marriage. CM considers how far a debtor must travel to pay.",
+        "שתי ההגהות בוחנות כיצד מעבר דירה משפיע על שבועה. ביורה דעה מדובר בהולכת הבת לעיר אחרת לנישואין ובחושן משפט במרחק שעל הלווה לעבור כדי לפרוע."
+      ]
+    },
+    {
+      "ref": "yd-245-7",
+      "target": "cm-163-3",
+      "kind": "application",
+      "note": [
+        "YD requires each town to provide a teacher. Rema in CM explains how to fund the salary when parents cannot afford it and the community must pay. Contributions follow wealth.",
+        "יורה דעה מחייב כל עיר להושיב מלמד. הרמ״א בחושן משפט מסביר כיצד לממן את השכר כשאין יד ההורים משגת והציבור צריך לשלם. הגבייה לפי ממון."
+      ]
+    },
+    {
+      "ref": "yd-246-25",
+      "target": "oc-307-17",
+      "kind": "parallel",
+      "note": [
+        "YD treats neglect of Torah study and idle talk. OC discusses studying other disciplines on Shabbat and festivals and includes a permissive opinion. The limits differ in time and subject.",
+        "יורה דעה עוסק בביטול תורה ובשיחת חולין. אורח חיים דן בלימוד חכמות אחרות בשבת וביום טוב ומביא גם דעה מקילה. גבולות הדיון שונים בזמן ובנושא."
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "id": "personal-distress",
+      "side": 0,
+      "title": ["Whose distress counts?", "צערו של מי קובע?"],
+      "base": ["The cause must ordinarily trouble people.", "דרוש דבר שדרך בני אדם להצטער בו."],
+      "alternative": ["Known personal sensitivity also suffices.", "די גם ברגישות אישית מוכרת."],
+      "why": [
+        "Try extending the sensitivity test for a mourner to the sukkah. This would exempt a known sensitive sleeper even when others sleep comfortably, going beyond our strict reading of Rema.",
+        "ננסה להחיל את מבחן האסטניס באבלות גם בסוכה. כך ייפטר אדם הידוע כאסטניס גם כשאחרים ישנים בנוחות, מעבר לקריאה המצמצמת שלנו ברמ״א."
+      ],
+      "kind": "hypothesis",
+      "ref": "yd-381-3",
+      "quote": "אלא דוקא שהוא ידוע שהוא אסטניס ומתנהג בנקיות ואם לא ירחץ יצטער הרבה ויבא לידי מיחוש",
+      "answers": "nyyy"
+    },
+    {
+      "id": "habit-and-aversion",
+      "side": 0,
+      "title": ["How steady must a habit be?", "עד כמה ההרגל צריך להיות קבוע?"],
+      "base": ["Occasional lapses still count as habitual washing.", "גם מי שמדלג לפעמים נחשב רגיל בנטילה."],
+      "alternative": ["Only an unbroken habit counts.", "דרוש הרגל ללא יוצא מן הכלל."],
+      "why": [
+        "Try applying the buyer’s absolute avoidance test to the diner. An occasional lapse would defeat the special washing requirement. OC itself says the diner is accustomed to washing.",
+        "ננסה להחיל על הסועד את מבחן ההימנעות המוחלטת של הקונה. דילוג מזדמן ישלול את החיוב המיוחד בנטילה. לשון אורח חיים היא ״רגיל ליטול״."
+      ],
+      "kind": "hypothesis",
+      "ref": "cm-233-1",
+      "quote": "שהלוקח איסטניס שאינו אוכל כלל בשר איל שאינו מסורס",
+      "answers": "yn"
+    },
+    {
+      "id": "wedding-quorum",
+      "side": 0,
+      "title": ["Who counts for zimun?", "מי מצטרף לזימון?"],
+      "base": ["The main text counts the boy who understands whom they bless.", "גוף הסעיף מצרף את הילד היודע למי מברכים."],
+      "alternative": ["Rema’s custom excludes the boy until thirteen.", "לפי המנהג שמביא הרמ״א אין מצרפים את הילד עד גיל שלוש עשרה."],
+      "why": [
+        "Rema records and endorses this custom. With nine adults and the boy alone, zimun with ten is lost. A tenth adult restores the quorum under either reading.",
+        "הרמ״א מביא מנהג זה ומורה שלא לשנותו. כשנמצאים רק תשעה גדולים והילד אין עוד זימון בעשרה. בהצטרף עשירי גדול יש מניין לפי שתי הקריאות."
+      ],
+      "kind": "reported",
+      "ref": "oc-199-10",
+      "quote": "הגה וי\"א דאין מצרפין אותו כלל עד שיהא בן שלש עשרה שנה דאז מחזקינן ליה כגדול שהביא שתי שערות (הרא\"ש ומרדכי פרק שלשה שאכלו וטור) וכן נוהגין ואין לשנות",
+      "answers": "nnyy"
+    },
+    {
+      "id": "washing-for-cleanliness",
+      "side": 1,
+      "title": ["Hot water for cleaning", "חמין להסרת לכלוך"],
+      "base": ["A mourner may wash off dirt in the usual way.", "אבל רשאי להסיר לכלוך ברחיצה כדרכו."],
+      "alternative": ["Require cold water even to remove dirt in mourning.", "נדרוש צונן באבלות גם להסרת לכלוך."],
+      "why": [
+        "Suppose the restriction on hot water also governs dirty hands. The mourner would lose the exception. This deliberately narrows the ordinary washing allowed by the text.",
+        "נניח שהגבלת הרחיצה בחמין חלה גם על ידיים מלוכלכות. האבל יאבד את ההיתר. זו הצרה מכוונת של היתר הרחיצה כדרכו שבסעיף."
+      ],
+      "kind": "hypothesis",
+      "ref": "yd-381-1",
+      "quote": "אבל פניו ידיו ורגליו בחמין אסור בצונן מותר ואם היה מלוכלך בטיט וצואה רוחץ כדרכו ואינו חושש",
+      "answers": "nn"
+    },
+    {
+      "id": "preventing-loss",
+      "side": 1,
+      "title": ["Who may prevent a loss?", "מי רשאי למנוע הפסד?"],
+      "base": ["The mourner must use the available helper.", "על האבל להיעזר באדם האחר הזמין."],
+      "alternative": ["Let either worker prevent the loss.", "נתיר לכל אחד מהם למנוע את ההפסד."],
+      "why": [
+        "Try extending the festival model to mourning. The owner could save the crop personally even with help available. Rema’s reported leniency concerns lack of help.",
+        "ננסה להחיל את מודל המועד על אבלות. הבעלים יוכל להציל את היבול בעצמו גם כשיש מי שיעזור לו. ההקלה שמביא הרמ״א עוסקת בהיעדר עזרה."
+      ],
+      "kind": "hypothesis",
+      "ref": "yd-380-5",
+      "quote": "הגה וי\"א דאם לא יוכל לעשות ע\"י אחרים והוא דבר האבד מותר לעשות האבל בעצמו",
+      "answers": "nyny"
+    }
+  ]
+}

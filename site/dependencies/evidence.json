@@ -1,0 +1,149 @@
+{
+  "links": [
+    {
+      "ref": "yd-254-2", "target": "oc-154-11", "kind": "uncertain",
+      "note": [
+        "Rema in YD distinguishes synagogue gifts from charity. OC restricts particular candles and donors. Its wording alone cannot establish the whole permission in YD.",
+        "הרמ״א ביו״ד מבחין בין תרומה לבית הכנסת לצדקה. באו״ח יש הגבלות על נרות ועל נותנים מסוימים. מלשון הסעיף שם לבדה אי אפשר ללמוד את מלוא ההיתר שביו״ד."
+      ]
+    },
+    {
+      "ref": "yd-285-1", "target": "oc-38-12", "kind": "parallel",
+      "note": [
+        "Both give tefillin priority when one cannot afford both tefillin and a mezuzah. Rema in YD explains that tefillin are a personal obligation.",
+        "כשאין ידו משגת לקנות תפילין ומזוזה, בשני המקומות תפילין קודמות. הרמ״א ביו״ד מנמק שזו חובת הגוף."
+      ]
+    },
+    {
+      "ref": "yd-340-35", "target": "cm-341-2", "kind": "contrast",
+      "note": [
+        "YD lets a visitor keep a borrowed robe through the mourning period. CM first allows a round trip, then reports a second view matching YD.",
+        "ביו״ד השואל חלוק לביקור בבית האבל מחזיק בו עד תום ימי האבל. בחו״מ השיעור הראשון הוא כדי שילך ויחזור, ואחריו מובאת דעה התואמת ליו״ד."
+      ]
+    },
+    {
+      "ref": "yd-384-4", "target": "oc-554-2", "kind": "parallel",
+      "note": [
+        "YD permits a mourner to read Job privately. OC permits studying the commentary on Job on Tisha B’Av. Only YD here distinguishes private and group study.",
+        "ביו״ד מותר לאבל לקרוא באיוב ביחידות. באו״ח מותר ללמוד פירוש איוב בתשעה באב. רק בסעיף שביו״ד מפורש כאן החילוק בין לימוד ביחידות ללימוד עם אחרים."
+      ]
+    },
+    {
+      "ref": "yd-402-12", "target": "oc-568-7", "kind": "contrast",
+      "note": [
+        "For a parent who died in an ordinary Adar, the main text in OC chooses Adar II for the anniversary fast in a leap year. Rema in both places favors Adar I.",
+        "כשנפטר הורה באדר בשנה פשוטה, המחבר באו״ח קובע את תענית יום המיתה בשנה מעוברת באדר שני. הרמ״א בשני המקומות מעדיף את אדר ראשון."
+      ]
+    },
+    {
+      "ref": "eh-25-5", "target": "oc-240-11", "kind": "parallel",
+      "note": [
+        "Both prohibit marital relations by candlelight even under a covering. In OC Rema separately discusses a partition in front of the candle and refers the Shabbat issue elsewhere.",
+        "בשני המקומות נאסר תשמיש לאור הנר גם בהאפלת טלית. באו״ח הרמ״א דן בנפרד במחיצה לפני הנר ומפנה את שאלת הקמתה בשבת למקום אחר."
+      ]
+    },
+    {
+      "ref": "eh-27-10", "target": "yd-294-6", "kind": "application",
+      "note": [
+        "The silver measure for betrothal matches the perutah for redeeming fourth-year fruit. One thirty-second of a ma’ah weighing sixteen barley grains equals half a grain.",
+        "שיעור הכסף בקידושין מתאים לשיעור פרוטה בפדיון רבעי. אחד משלושים ושניים ממעה שמשקלה שש עשרה שעורות הוא חצי שעורה."
+      ]
+    },
+    {
+      "ref": "eh-50-5", "target": "yd-228-43", "kind": "contrast",
+      "note": [
+        "EH discusses withdrawal from a match after misconduct. For the father’s oath, Rema in YD distinguishes repentance before the court hearing and separates release from the penalty from annulment of the oath.",
+        "באה״ע נדונה חזרה משידוך בעקבות קלקול המעשים. בשבועת האב הרמ״א ביו״ד מבחין אם המשודך חזר בתשובה לפני הפנייה לבית דין ומפריד בין פטור מקנס להתרת השבועה."
+      ]
+    },
+    {
+      "ref": "eh-51-1", "target": "cm-73-8", "kind": "application",
+      "note": [
+        "EH mentions a sworn dowry and a quarrelsome son-in-law. Rema in CM excuses payment if there is reason to fear that paying will worsen the quarrels.",
+        "באה״ע נזכרים שבועה לתת נדוניה וחתן המרגיל קטטה. הרמ״א בחו״מ פוטר מתשלום כשיש חשש שהנתינה תרבה את הקטטות."
+      ]
+    },
+    {
+      "ref": "eh-72-1", "target": "yd-235-3", "kind": "application",
+      "note": [
+        "EH refers the reader to YD for vows restricting food. YD distinguishes who made the vow and gives Rambam’s separate view when the husband confirmed her vow.",
+        "אה״ע מפנה ליו״ד בדין נדר המגביל אכילה. ביו״ד מבחינים בין נדר שלו לנדר שלה ומביאים את שיטת הרמב״ם כשהבעל קיים את נדרה."
+      ]
+    },
+    {
+      "ref": "eh-76-10", "target": "yd-234-67", "kind": "parallel",
+      "note": [
+        "Both distinguish a husband forbidding himself the benefit of intimacy from forbidding it to his wife. YD also examines the equivalent formulations by the wife.",
+        "בשני המקומות יש הבדל בין בעל האוסר הנאת תשמיש על עצמו לבעל האוסר אותה על אשתו. ביו״ד נידונות גם הלשונות המקבילות בפי האישה."
+      ]
+    },
+    {
+      "ref": "eh-93-1", "target": "cm-97-24", "kind": "application",
+      "note": [
+        "EH postpones collection of the ketubah until death or divorce. Rema in CM applies that timing when a creditor challenges the wife’s earlier recovery in another court.",
+        "אה״ע דוחה את גביית הכתובה עד המיתה או הגירושין. הרמ״א בחו״מ מיישם דין זה כשמלווה מערער על מה שכבר גבתה האישה בערכאות."
+      ]
+    },
+    {
+      "ref": "eh-102-5", "target": "cm-97-27", "kind": "uncertain",
+      "note": [
+        "EH asks whether a creditor may collect from an intact dowry. The cited CM 97:27 concerns assets reserved for a debtor. In this edition CM 97:26 discusses the dowry.",
+        "אה״ע שואל אם בעל חוב גובה מנדוניה שבעין. ההפניה לחו״מ צז, כז מובילה לדיני סידור לבעל חוב. במהדורה זו הנדוניה נידונה בסעיף כו."
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "id": "market-majority", "side": 0, "kind": "reported",
+      "title": ["Majority and found meat", "רוב בבשר שנמצא"],
+      "base": ["Apply the Torah rule for meat separated from its source.", "החילו את דין התורה בבשר שפרש ממקורו."],
+      "alternative": ["Include the rabbinic prohibition on found meat.", "החילו גם את איסור חכמים על בשר שנמצא."],
+      "why": [
+        "YD first follows the majority of sellers, then records a prohibition even when all sellers are Jewish. Applying that second stage removes the favorable result without changing the sellers.",
+        "ביו״ד הולכים תחילה אחר רוב המוכרים ואחר כך מובא איסור חכמים גם כשכל המוכרים ישראל. החלת השלב השני מבטלת את ההיתר בלי לשנות את הרכב המוכרים."
+      ],
+      "ref": "yd-63-1",
+      "quote": "וכבר אסרו חכמים כל הבשר הנמצא בין בשוק בין ביד עובד כוכבים אע\"פ שכל המוכרים וכל השוחטים ישראל",
+      "answers": "nn"
+    },
+    {
+      "id": "retracting-status", "side": 0, "kind": "hypothesis",
+      "title": ["Immediate retraction", "חזרה בתוך כדי דיבור"],
+      "base": ["Accept a prompt correction or a credible explanation.", "קבלו חזרה מיידית או אמתלה שיש בה ממש."],
+      "alternative": ["Require an explanation even for an immediate correction in YD.", "דרשו ביו״ד אמתלה גם בחזרה מיידית."],
+      "why": [
+        "The timing qualification in YD supports accepting a prompt correction. We test what happens if we set it aside and require a credible explanation at any time.",
+        "סייג הזמן שביו״ד תומך בקבלת חזרה מיידית. בניסוי נשמיט את הסייג ונדרוש אמתלה שיש בה ממש בכל עת."
+      ],
+      "ref": "yd-185-3",
+      "quote": "אינה נאמנת (אם הוא לאחר כדי דבור) (ב\"י בשם רבינו ירוחם) ואם נתנה אמתלא לדבריה",
+      "answers": "nnyy"
+    },
+    {
+      "id": "prior-status", "side": 1, "kind": "hypothesis",
+      "title": ["The force of current possession", "כוח ההחזקה הנוכחית"],
+      "base": ["Give proven prior possession priority over brief occupation.", "העדיפו חזקה קודמת מוכחת על החזקה קצרה."],
+      "alternative": ["Let the current occupant prevail even after brief possession.", "העדיפו את המחזיק הנוכחי גם לאחר זמן קצר."],
+      "why": [
+        "CM requires qualifying possession and a claim to resist proof of earlier possession. We test waiving the duration requirement while keeping Shimon’s purchase claim fixed.",
+        "בחו״מ דרושות חזקה כראוי וטענה כדי לגבור על הראיה לחזקה הקודמת. בניסוי נוותר על דרישת הזמן ונשאיר את טענת הקנייה של שמעון בעינה."
+      ],
+      "ref": "cm-140-1",
+      "quote": "אא\"כ החזיק בו שמעון כראוי ובטענה אז אין מוציאין אותו מידו",
+      "answers": "nn"
+    },
+    {
+      "id": "visible-loan", "side": 0, "kind": "reported",
+      "title": ["Ownership of visible funds", "בעלות על מעות גלויות"],
+      "base": ["Presume the money belongs to the husband even if visible.", "העמידו את המעות בחזקת הבעל גם כשהן גלויות."],
+      "alternative": ["Apply the reported exception for visible funds in CM.", "החילו בחו״מ את חריג המעות הגלויות המובא באה״ע."],
+      "why": [
+        "CM points to dissent in EH. Applying the view Rema reports there in the name of Tur allows recovery after divorce only for visible funds, assuming she did not manage his assets.",
+        "חו״מ מפנה לחולקים באה״ע. לפי הדעה שמביא שם הרמ״א בשם הטור, כשהאישה לא ניהלה את נכסי בעלה היא גובה לאחר הגירושין רק אם המעות היו גלויות."
+      ],
+      "ref": "eh-86-2",
+      "quote": "אבל לא היו המעות טמונים ולוה ממנה צריך לשלם לה אפילו לאחר שגירשה (טור)",
+      "answers": "ny"
+    }
+  ]
+}
