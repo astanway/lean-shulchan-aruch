@@ -7,8 +7,11 @@ namespace Machloket.cm_334_4
 
 def current (i : Nat) := position1 (i.testBit 0) (i.testBit 1) (i.testBit 2)
 
+/-- The fourth review left the combined setting open. -/
+def fourth (i : Nat) := if i = 5 then .unknown else current i
+
 /-- Prior to the Sema cross-reference, masks 1 and 4 were also open. -/
-def recorded (i : Nat) := if i = 1 ∨ i = 4 then .unknown else current i
+def recorded (i : Nat) := if i = 1 ∨ i = 4 then .unknown else fourth i
 
 def compatible (candidate : Nat → Answer) : Prop :=
   ∀ i, recorded i ≠ .unknown → candidate i = recorded i
@@ -37,27 +40,34 @@ theorem ordinaryRate :
 /-- Test our extension of R. Yoel via Tashbetz I §64. On a continuing
     lesson of unchanged effort, only prior knowledge changes this rate.
     We read Riva's assessment as following the individual pupil’s loss
-    of instruction. The amount deducted could be zero. Chatam Sofer’s
-    combined case remains open when work continues despite a wish to rest. -/
+    of instruction. The amount deducted could be zero. Our reading of
+    Chatam Sofer assumes the fee buys the entire shared lesson. -/
 theorem continuingClass (prefersRest knewRisk : Bool) :
     position5 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
-    position1 prefersRest false true = (if prefersRest then .unknown else .yes) ∧
+    position1 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
     position4 prefersRest false true = .no := by
   cases prefersRest <;> cases knewRisk <;> decide
 
-/-- The two conditional inferences leave the combined setting undecided.
+/-- The two fourth-review inferences left the combined setting undecided.
     These are possible completions, not additional attributed positions. -/
-def groupReading (a : Answer) (i : Nat) := if i = 5 then a else current i
+def groupReading (a : Answer) (i : Nat) := if i = 5 then a else fourth i
 
-theorem preservesCurrent (a : Answer) (i : Nat) (known : current i ≠ .unknown) :
-    groupReading a i = current i := by
+theorem preservesFourth (a : Answer) (i : Nat) (known : fourth i ≠ .unknown) :
+    groupReading a i = fourth i := by
   by_cases h : i = 5
   · subst i
     exact (known rfl).elim
   · simp [groupReading, h]
 
 theorem combinedPreference :
-    current 1 = .no ∧ current 4 = .yes ∧ current 5 = .unknown ∧
+    fourth 1 = .no ∧ fourth 4 = .yes ∧ fourth 5 = .unknown ∧ current 5 = .yes ∧
     groupReading .yes 5 ≠ groupReading .no 5 := by decide
+
+/-- Under the group-hour premise, a preference for rest changes our
+    reading only when the teacher actually rests and did not know the risk. -/
+theorem preferenceMatters (knewRisk continues : Bool) :
+    (position1 true knewRisk continues ≠ position1 false knewRisk continues ↔
+      knewRisk = false ∧ continues = false) := by
+  cases knewRisk <;> cases continues <;> decide
 
 end Machloket.cm_334_4

@@ -4,9 +4,9 @@
 
 These are optional research interpretations, prepared with AI assistance and subject to scholarly review. They have no effect on the edition import, the baseline consistency scan or practical halakhah.
 
-[Current review and answer index](#fourth-review) · [מפתח התשובות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/fourth)
+[Current review and answer index](#fifth-review) · [מפתח התשובות](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/fifth)
 
-The first three review tables record results at the time of each review. Their links open the current playground, where you can compare the earlier findings with the latest reading.
+The first four review tables record results at the time of each review. Their links open the current playground, where you can compare the earlier findings with the latest reading.
 
 ## Selection and evidence
 
@@ -40,7 +40,7 @@ The [bilingual review](../beyond-rechecks.json) and [source ledger](../beyond-re
 - In [Chatam Sofer CM §176, Vienna 5622, 66a](https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg), the shochet knew the mohel’s particular eagerness. The teacher supplies an analogy. The later discussion of judicial valuation under CM 382 concerns the lost mitzvah. In [§161, 61b](https://iiif.nli.org.il/IIIFv21/FL83595893/full/max/0/default.jpg), the interruption of an annual teaching contract raises the separate question of income forgone.
 - [Chatam Sofer on Bava Metzia 77b:3](https://www.sefaria.org/Chidushei_Chatam_Sofer_on_Bava_Metzia.77b.3) discusses the workers of Mehoza on 77a. Compare [Rosh and the adjacent Hagahot Ashri, PDF 308](https://www.ybt.org/Sources_Misc/Shas/16-Baba_Metziah-SHAS-small.pdf#page=308). After challenging the gloss he distinguishes compensation for other work forgone (שכר ביטול) from the premise of the analogy. CM 333:1 asks how much a worker would give up to avoid exertion. We checked the Chiddushim digitally only. None of the Chatam Sofer passages reviewed specifies the rate for a teacher known to prefer rest.
 
-The [additional Lean checks](Teacher.lean.inc) isolate these claims. `ordinaryRate` checks the two reported positions on the ordinary facts. `preferenceUnderdetermined` checks that either answer at setting 1 fits the earlier table, before applying Sema’s cross-reference. The updated `continuingClass` tests R. Yoel, Riva and Chatam Sofer separately. `combinedPreference` and `preservesCurrent` show that the new inferences at settings 1 and 4 still allow either completion at setting 5.
+The [additional Lean checks](Teacher.lean.inc) isolate these claims. `ordinaryRate` checks the two reported positions on the ordinary facts. `preferenceUnderdetermined` checks that either answer at setting 1 fits the earlier table, before applying Sema’s cross-reference. The updated `continuingClass` tests R. Yoel, Riva and Chatam Sofer separately. `combinedPreference` and `preservesFourth` show that the fourth review allowed either completion at setting 5. The [fifth review](#fifth-review) tests the purchase of a place in the shared lesson in `preferenceMatters`.
 
 The second CM 334:4 review added 13 digital citations and 11 print references. The seven bilingual sections pair all 19 follow-up citations with 17 print references. Several excerpts can come from the same page. Run `python3 site/check_beyond_sources.py --teacher-only --online --scans` for this case.
 
@@ -173,7 +173,7 @@ Run `python3 site/check_beyond_sources.py --third-only --online --scans` to veri
 
 [English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/fourth) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/fourth) · [Individual findings and scans](fourth.json) · [Digital source ledger](fourth.tsv)
 
-We rechecked all 26 open answers across 14 cases. Each link below selects the facts for a single position. The last column tests the proposed reading or identifies evidence still needed. **Eight conditional inferences leave 18 open answers across 12 cases.** Across all four reviews, 38 of the original 56 open answers now have conditional results. The filters for earlier reviews preserve their original counts.
+We rechecked all 26 open answers across 14 cases. Each link below selects the facts for a single position. The last column tests the proposed reading or identifies evidence still needed. Eight conditional inferences left 18 open answers across 12 cases. Across all four reviews, 38 of the original 56 open answers now have conditional results. The filters for earlier reviews preserve their original counts.
 
 בכל אחת מ־26 התשובות בדקנו גם מה עשוי לשנות את המסקנה. נוספו שמונה הסקות מותנות. נשארו פתוחות שבע תשובות ביורה דעה, חמש באבן העזר ושש בחושן משפט. הקישורים מובילים לצירוף העובדות המדויק. בחרו בעברית כדי לקרוא את הנימוקים בעברית.
 
@@ -216,6 +216,51 @@ We rechecked all 26 open answers across 14 cases. Each link below selects the fa
 The 78 digital citations include 28 responsa citations. The 33 print excerpts link to 25 distinct pages, including original printings, reprints and later reports. The scan labels identify the actual witnesses. Some responsa test an analogy or premise. The readings remain proposals for scholarly review.
 
 Run `python3 site/check_beyond_sources.py --fourth-only --online --scans` to check the digital passages and scan digests. Each fourth-review answer must link to commentary, a responsum and a scan. The compiler also requires a separate bilingual note and test for every previously open answer. The `fourthReview` theorems check the new table, including its unknowns. The browser test checks the text, citations, filters and results in both languages.
+
+## Fifth review
+
+[English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/fifth) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/fifth) · [Bilingual findings and witnesses](fifth.json) · [Digital source ledger](fifth.tsv)
+
+All 18 answers across 12 cases received individual readings and a second test. **Thirteen conditional results leave five open answers in five cases.** Across the five reviews, 51 of the original 56 gaps now have conditional answers. Each row links to the facts used. The result answers the question displayed there. For instance, a “No” on a particular description of a transaction need not invalidate the transaction.
+
+נבדקו בנפרד 18 תשובות ב־12 מקרים. נוספו 13 מסקנות מותנות. נותרו שתי שאלות ביורה דעה ושלוש באבן העזר. בכל אחת מהן אפשר לראות מה ישתנה אם נניח שהתשובה חיובית או שלילית. השוו גם את התעתיק של בית אפרים לעד הדפוס של בית שמואל באבן העזר יז כו.
+
+| Case and setting | Position | Result | Evidence and limits |
+|---|---|---|---|
+| [YD 87:3 · 4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-87-3/4) | Maharshal via Taz | Open | The common prohibition favors one rule. The extra concern about poultry could explain a stricter display there alone. Neither passage states where almonds must go with beef. |
+| [YD 87:3 · 5](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-87-3/5) | Maharshal via Taz | No | Bach’s “there” and Rav Pealim’s analogy leave room for an internal sign. Although §52 points forward to §101, the explicit return reference is in §102 and specifies the rim. |
+| [YD 94:1 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-94-1/2) | Strict view in Arukh HaShulchan | Open | Maharam reports purging pans with riveted rims by the way they absorbed. This tests a composite utensil, but leaves dry transfer between parts unmeasured. R. Peretz’s classification of this joint remains decisive. |
+| [YD 201:71 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-201-71/2) | Mishneh LaMelekh | Yes | Mishneh LaMelekh discusses public space when someone may have contracted impurity. We transfer only the fixed-contact test. The outcome for purification comes from his immersion discussion. He does not expressly address three pools. |
+| [YD 331:89 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-331-89/2) | Sirilio in Melekhet Shelomoh | Yes | Rav Pealim presumes a thrown object descended inside. The figs stay aloft. If low walls are only a prerequisite for exemption on the tree itself, Sirilio’s report leaves the rung undecided. |
+| [YD 331:89 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-331-89/2) | Derekh Emunah in Ohalei Zeraim | No | Schmidt expressly leaves a fixed ladder in doubt. Our inference assumes that fastening an access rung does not create a separate place. Derekh Emunah gives no explicit ladder ruling here. |
+| [YD 331:89 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-331-89/3) | Derekh Emunah in Ohalei Zeraim | No | Chatam Sofer considers a view treating rungs as the essential part of a ladder for utensil law. That need not give the rung independent space for tithes. Schmidt’s question about permanence still tests this assumption. |
+| [CM 67:20 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-67-20/2) | R. Yechiel | Yes | Paz §2 describes R. Yechiel as requiring a face-to-face declaration. Paz §4 cites Chatam Sofer, but §113 takes the letter as a request and requires the court to draw up a prozbul. That stricter test gives no for the letter alone. |
+| [CM 67:20 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-67-20/3) | R. Yechiel | Yes | Rivash says “said”. Chatam Sofer entertains a speech requirement. Beit Shmuel records disagreement over written instructions for divorce, where Paz identifies an additional requirement of specific intent. |
+| [CM 67:20 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-67-20/2) | Mordechai | Yes | Bach explains a spoken transfer before witnesses. Penei Yehoshua could mean a formal document. Chatam Sofer requires the judges to draw one up. Only the additional equivalence of writing and speech supports the lender’s letter alone. |
+| [CM 67:20 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-67-20/3) | Mordechai | Yes | The divorce analogy in Pitchei Teshuva concerns exceptional hardship. Paz’s broader argument rests on the absence of a special writing requirement here. If speech itself is indispensable, presence cannot replace it. |
+| [CM 321:1 · 0](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-321-1/0) | Ra’anach via Chatam Sofer | Yes | If “need” means indispensable, the conclusion fails. Rashi’s tree adds easy fruit, and his rent discussion concerns a premium. Taz tests extra work. Rashba allows custom to supply terms, but we assume no separate local rule. |
+| [CM 334:4 · 5](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/5) | Chatam Sofer · CM 176 | Yes | If the parent bought personal supervision (§161), teaching the others does not deliver it. Even equal effort could then produce full pay only after assessment. Chatam Sofer never decides this combination explicitly. |
+| [EH 2:11 · 2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-2-11/2) | Beit Meir’s proposal | Open | The sibling risk disappears. Yet B’Mareh HaBazak records a uniform-rule objection in another marriage safeguard involving an elderly woman. We need the scope of this particular decree. |
+| [EH 17:26 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-17-26/3) | Beit Shmuel | No | Beit Ephraim ultimately allows reliance with corroboration, including explicit testimony of no swelling. The hypothetical offers only cold and later ice. The timing extension is ours. |
+| [EH 22:8 · 1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-22-8/1) | Tosafot via Beit Shmuel | Open | The school example concerns a wife guarding her husband. Tosafot reject Rashi’s result, but the text does not say whether they also reject his explanation. |
+| [EH 64:3 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-64-3/3) | Students of Rabbeinu Yonah | No | An individual-risk reading would allow a fully prepared meal. Shoel uMeshiv considers dispensing with a meal by consent. That is a different case and the students never specify this exception. |
+| [EH 119:7 · 3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3) | Terumat HaDeshen | Open | If distance alone controlled, permission would persist. If suspicion indicated more frequent contact, the village rationale might apply. The index records no test for suspicion. |
+
+### What the sources establish
+
+- **YD 87:3.** In [§52](https://books.google.com/books?id=EDZnAAAAcAAJ&pg=PP149) the heading and body use different conjunctions. In [§102](https://books.google.com/books?id=EDZnAAAAcAAJ&pg=PP172) Maharshal refers back to §52 and specifies the rim for chicken. Compare the [Stettin text](https://www.sefaria.org/Yam_shel_Shelomoh_on_Chullin.8.102.2) and [three placement tests](Almonds.lean.inc). Applying this to beef would require an additional premise.
+- **YD 201:71 and 331:89.** We apply the fixed-contact analogy to the bather only where the deficiency was already identifiable. For the fig picker, Sirilio’s low walls delimit protected space on our reading. In the reading through Derekh Emunah, a bare rung provides access without a separate landing. Permanent attachment remains an explicit objection in [Ohalei Zeraim 148](https://drive.google.com/file/d/1YHJJh53N25am8lzdkSr3ommUkkLjPuBM/view).
+- **CM 67:20.** [R. Baruch Paz, §§2–4](https://www.yeshiva.org.il/Psakim/File/13815) distinguishes delivery of the lender’s own writing from an agent speaking. We apply that reasoning to a scholar whose declaration reaches a consenting court in time. [Chatam Sofer §113](https://iiif.nli.org.il/IIIFv21/FL83595861/full/max/0/default.jpg) had the court issue a document. A stricter physical-presence requirement changes [one setting](Prozbul.lean.inc).
+- **CM 321:1 and 334:4.** Under [Ra’anach §38](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_44359_147.pdf) we separate the spring normally used from the availability of rent relief. In [Chatam Sofer §1](https://iiif.nli.org.il/IIIFv21/FL83595773/full/max/0/default.jpg) an unavoidable interruption does not itself constitute performance. We read [§176](https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg) on the premise that a purchased group hour was fully delivered. A contract for personal supervision could differ.
+- **EH 17:26 and 64:3.** Beit Shmuel’s strict treatment of doubtful delay and Beit Ephraim’s distinction between early and late evidence of freezing inform the first inference. For the second, we read the [students of Rabbeinu Yonah](https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_14108_46.pdf) as distinguishing nights even if a particular meal is ready but has yet to be served.
+
+### Verification and remaining gaps
+
+The ledger has 60 citations, including 17 responsa. We also read the Paz article manually. The 26 printed excerpts cover 22 distinct pages, including original printings, reprints and later reports. Three other excerpts come from a digital transcription of Beit Ephraim EH I §14. We could not verify the Lemberg printing of that responsum. The accompanying printed pages in EH 17:26 are Beit Shmuel.
+
+Run `python3 site/check_beyond_sources.py --fifth-only --online --scans` to verify the ledger and file digests. Paz’s article blocks automated retrieval. The evidence digest pins the manually reviewed reference and wording. Each note must include a commentary, a responsum and print evidence. The new `fifthReview` theorems check the individual results.
+
+For each open position, `openEffect` checks both hypothetical replacements in its row. The two YD rows already contain opposing answers. In each of the three EH rows, Yes would produce opposition and No would leave agreement. The actual table retains all five unknowns.
 
 ## Verification
 

@@ -31,6 +31,9 @@ SCAN = "https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-fi
 HB_PAGE = re.compile(r"https://beta\.hebrewbooks\.org/pagefeed/hebrewbooks_org_[0-9]+_[0-9]+\.pdf")
 
 
+# Digital transcription of Beit Ephraim EH I §14, distinct from the printed witness.
+BEIT_EPHRAIM = "https://or-breslev.co.il/wp-content/uploads/%D7%A9%D7%95%D7%AA-%D7%91%D7%99%D7%AA-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%90%D7%91%D7%9F-%D7%94%D7%A2%D7%96%D7%A8-%D7%97%D7%9C%D7%A7-%D7%90-%D7%A8%D7%91%D7%99-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%96%D7%9C%D7%9E%D7%9F-%D7%9E%D7%A8%D7%92%D7%9C%D7%99%D7%95%D7%AA.pdf"
+
 # Specific public issues and pages of Ohalei Zeraim. Digests cover each full PDF.
 OHALEI_PAGES = {
     "https://drive.google.com/uc?id=1UIeVP9-_YbwN2cF5k9d3foE8q68F1Amc&export=download#page=17",
@@ -40,7 +43,7 @@ OHALEI_PAGES = {
 
 BOOK_PAGES = re.compile(r"https://books\.google\.com/books\?id=([A-Za-z0-9_-]+)&pg=(P[APT]\d+)")
 PRINTS = {"mqusNKmryn0C": {"PT31", "PT98", "PT120", "PT134"},
-          "IKr9QJmD__wC": {"PA69", "PA70"}, "fKXKWdZdwisC": {"PA3"}, "EDZnAAAAcAAJ": {"PP149"}}
+          "IKr9QJmD__wC": {"PA69", "PA70"}, "fKXKWdZdwisC": {"PA3"}, "EDZnAAAAcAAJ": {"PP149", "PP172"}}
 
 
 def book_page(url):
@@ -81,6 +84,7 @@ def check_scans(scans, online=False, hebrewbooks_dir=None):
                 and re.search('[A-Za-z]', scan['en']) and re.search('[א-ת]', scan['he'])
                 and re.search('[א-ת]', scan['quote']) and re.fullmatch('[0-9a-f]{64}', scan['sha256'])
                 and (HB_PAGE.fullmatch(url) or book_page(url) or url in OHALEI_PAGES
+                     or url in (BEIT_EPHRAIM + "#page=206", BEIT_EPHRAIM + "#page=209")
                      or url == "https://www.ybt.org/Sources_Misc/Shas/16-Baba_Metziah-SHAS-small.pdf#page=308"
                      or re.fullmatch(r'https://iiif\.nli\.org\.il/IIIFv21/FL[0-9]+/full/max/0/default\.jpg', url)
                      or re.fullmatch(r'https://upload\.wikimedia\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%-]+\.pdf#page=[1-9][0-9]*', url)),
@@ -215,9 +219,21 @@ def load_answers(online=False, scans=False, hebrewbooks_dir=None, name="open"):
     answers = json.loads((HERE / f"machloket/{name}.json").read_text())
     check_scans([s for item in answers.values() for s in item["scans"]], scans, hebrewbooks_dir)
     verify(answers, {}, online, f"machloket/{name}.tsv", print_types={})
-    if name == "fourth":
+    if name == "fifth" and "cm-67-20" in answers:
+        reading = answers["cm-67-20"]["supplement"]
+        require(set(reading) == {"en", "he", "quote", "url"}
+                and reading["url"] == "https://www.yeshiva.org.il/Psakim/File/13815"
+                and re.search("[א-ת]", reading["he"]) and re.search("[A-Za-z]", reading["en"])
+                and re.search("[א-ת]", reading["quote"]), "Check the prozbul reading")
+        # The publisher blocks automated retrieval. We checked §4 visually.
+        # The evidence digest pins the reviewed wording and its attribution.
+        if online:
+            print("Paz §4 is a manual comparison:", reading["url"])
+    if name in ("fourth", "fifth"):
         for key, item in answers.items():
             for note in item["notes"]:
+                require(any(not item["scans"][i]["url"].startswith(BEIT_EPHRAIM)
+                            for i in note["pages"]), f"Missing printed witness at {key} {note['cells']}")
                 kinds = {item["sources"][i]["category"] for i in note["texts"]}
                 require("Responsa" in kinds and "Commentary" in kinds,
                         f"Missing commentary or responsum at {key} {note['cells']}")
@@ -236,6 +252,8 @@ if __name__ == "__main__":
                         help="only the second Machloket answer review")
     review.add_argument("--third-only", dest="layer", action="store_const", const="third",
                         help="only the third Machloket answer review")
+    review.add_argument("--fifth-only", dest="layer", action="store_const", const="fifth",
+                        help="only the fifth Machloket answer review")
     review.add_argument("--fourth-only", dest="layer", action="store_const", const="fourth",
                         help="only the fourth Machloket answer review")
     parser.add_argument("--hebrewbooks-dir", type=Path,
@@ -251,11 +269,14 @@ if __name__ == "__main__":
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
     if args.layer or not (args.rechecks_only or args.teacher_only):
-        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth")):
+        for name in ([args.layer] if args.layer else ("open", "deeper", "third", "fourth", "fifth")):
             answers = load_answers(args.online, args.scans, args.hebrewbooks_dir, name)
+            pages = [s for a in answers.values() for s in a["scans"]]
+            transcripts = sum(s["url"].startswith(BEIT_EPHRAIM) for s in pages)
             print(name, len(answers), "Machloket cases,",
                   sum(len(x["sources"]) for x in answers.values()), "digital citations,",
-                  sum(len(x["scans"]) for x in answers.values()), "print references")
+                  len(pages) - transcripts, "print references" +
+                  (f", {transcripts} transcript excerpts" if transcripts else ""))
         if args.layer:
             sys.exit(0)
 

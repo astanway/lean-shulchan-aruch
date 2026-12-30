@@ -42,16 +42,21 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    assert.deepEqual(await tally(),[26,8,18,12])
    assert.equal(await page.locator('.mk-grid a[href$="/oc-587-2/2"]').count(),1)
    await fits()
-   await page.selectOption('#mk-mode','open')
+   await page.selectOption('#mk-mode','fifth')
+   assert(page.url().endsWith('/machloket/fifth'))
    assert.equal(await page.locator('.mk-grid a').count(),12)
+   assert.deepEqual(await tally(),[18,13,5,5])
    assert.equal(await page.locator('.mk-grid a[href$="/cm-334-4/5"]').count(),1)
+   await fits()
+   await page.selectOption('#mk-mode','open')
+   assert.equal(await page.locator('.mk-grid a').count(),5)
    assert.deepEqual(await tally(),[])
-   assert.equal(await page.locator('.mk-grid a[href*="cm-334-4"]').count(),1)
+   assert.equal(await page.locator('.mk-grid a[href*="cm-334-4"]').count(),0)
    assert.equal(await page.locator('.mk-grid a[href*="cm-312-7"]').count(),0)
    assert.equal(await page.locator('.mk-grid a[href$="/yd-87-3/4"]').count(),1)
    assert.equal(await page.locator('.mk-grid a[href*="yd-84-12"]').count(),0)
    await page.selectOption('#mk-mode','complete')
-   assert.equal(await page.locator('.mk-grid a').count(),68)
+   assert.equal(await page.locator('.mk-grid a').count(),75)
    assert.equal(await page.locator('.mk-grid a[href*="cm-312-7"]').count(),1)
    assert.equal(await page.locator('.mk-grid a[href*="yd-84-12"]').count(),1)
    await page.selectOption('#mk-mode','')
@@ -101,17 +106,28 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    assert(page.url().endsWith('/1'))
    await page.waitForSelector('#mk-answer-1 [data-answer=n]')
    await page.waitForSelector('#mk-answer-2 [data-answer=n]')
-   await page.click('[data-setting="5"][data-further][data-third][data-fourth]')
+   await page.click('[data-setting="5"][data-further][data-third][data-fourth][data-fifth]')
    await page.waitForSelector('#mk-answer-0 [data-answer=y]')
    await page.waitForSelector('#mk-answer-2 [data-answer=y]')
    await page.waitForSelector('.mk-followup [data-answer=y]')
    await page.waitForSelector('.mk-third [data-answer=y]')
    await page.waitForSelector('#mk-answer-5 [data-answer=y]')
    await page.waitForSelector('#mk-answer-4 [data-answer=n]')
-   await page.waitForSelector('#mk-answer-1 [data-answer="?"]')
+   await page.waitForSelector('#mk-answer-1 [data-answer=y]')
+   await page.waitForSelector('.mk-fifth [data-answer=y]')
+   await page.waitForSelector('.mk-fourth.mk-history [data-answer="?"]')
    assert.equal(await page.locator('.mk-fourth .mk-test').count(),2)
    await page.click('.mk-findings article:first-child summary')
    await page.waitForSelector('.mk-findings .bx-excerpts blockquote')
+   await fits()
+   await go('machloket/fifth','#mk-query')
+   assert.equal(await page.inputValue('#mk-mode'),'fifth')
+   await page.fill('#mk-query','CM 67:20')
+   assert.deepEqual(await tally(),[4,4,0,0])
+   await page.locator('.mk-grid a').first().click()
+   await page.waitForSelector('.mk-fifth [data-answer=y]')
+   await page.click('.mk-fifth article:first-child summary')
+   await page.waitForSelector('.mk-fifth details[open] a[href*="/Psakim/File/13815"]')
    await fits()
    await go('machloket/fourth','#mk-query')
    assert.deepEqual(await tally(),[26,8,18,12])
@@ -159,6 +175,8 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
    await fits()
    await page.click('[data-setting="5"][data-third]')
    assert(page.url().endsWith('/yd-87-3/5'))
+   await page.waitForSelector('.mk-fifth [data-answer=n]')
+   await page.waitForSelector('#mk-answer-0 [data-answer=n]')
    await page.waitForSelector('.mk-third [data-answer="?"]')
    assert.equal(await page.locator('.mk-third [data-answer=y]').count(),0)
    await go('machloket/cm-312-7/1','[data-setting="1"][data-third][aria-pressed=true]')
@@ -173,8 +191,8 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
     const stats=await page.evaluate(async()=>{
      const errors=[]
      let rows=0
-     const reviewed={audit:0,deeper:0,third:0,fourth:0}
-     const layers=[['audit','.mk-findings',''],['deeper','.mk-followup','[data-further]'],['third','.mk-third','[data-third]'],['fourth','.mk-fourth','[data-fourth]']]
+     const reviewed={audit:0,deeper:0,third:0,fourth:0,fifth:0}
+     const layers=[['audit','.mk-findings',''],['deeper','.mk-followup','[data-further]'],['third','.mk-third','[data-third]'],['fourth','.mk-fourth','[data-fourth]'],['fifth','.mk-fifth','[data-fifth]']]
      for(const [id,m] of Object.entries(library.machloket)){
       await machloket.open(['machloket',id],token)
       for(const el of document.querySelectorAll('.mk>details'))el.open=true
@@ -197,9 +215,11 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
          const n=expected[j]
          if(!n)return
          if(n.test&&el.querySelector('.mk-test')?.textContent!==n.test[document.documentElement.lang==='he'?1:0])errors.push(where+' counterreading')
+         const effect=el.querySelector('.mk-effect')
+         if(!!effect!==(field==='fifth'&&!n.answer))errors.push(where+' open answer test')
          reviewed[field]+=n.cells.filter(c=>c[1]===i).length
          el.querySelector('details').open=true
-         const refs=[...n.texts.map(k=>layer.sources[k]),...n.pages.map(k=>layer.scans[k])]
+         const refs=[...n.texts.map(k=>layer.sources[k]),...(layer.supplement?[layer.supplement]:[]),...n.pages.map(k=>layer.scans[k])]
          const links=el.querySelectorAll('a'),quotes=el.querySelectorAll('blockquote')
          if(links.length!==refs.length||quotes.length!==refs.length||
             refs.some((r,k)=>links[k].getAttribute('href')!==r.url||quotes[k].textContent!==r.quote)||
@@ -214,7 +234,7 @@ const base=process.env.MACHLOKET_BASE||pathToFileURL(__dirname+'/dist/index.html
      }
      return {errors,rows,reviewed}
     })
-    assert.deepEqual(stats,{errors:[],rows:328,reviewed:{audit:56,deeper:35,third:30,fourth:26}})
+    assert.deepEqual(stats,{errors:[],rows:328,reviewed:{audit:56,deeper:35,third:30,fourth:26,fifth:18}})
    }
    console.log(lang,width,'passed')
    await page.close()

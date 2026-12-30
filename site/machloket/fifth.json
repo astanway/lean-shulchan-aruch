@@ -1,0 +1,1115 @@
+{
+  "yd-87-3": {
+    "sources": [
+      {
+        "ref": "Rabbeinu Gershom on Keritot 21b:13",
+        "he": "רבינו גרשום על כריתות כ״א ב:י״ג",
+        "quote": "דאית ביה בדם קשקשים דניכר דשל דגים הוא",
+        "url": "https://www.sefaria.org/Rabbeinu_Gershom_on_Keritot.21b.13"
+      },
+      {
+        "ref": "Responsa Rav Pealim, Volume III, Orach Chayim 11:3",
+        "he": "רב פעלים ג אורח חיים יא ג",
+        "quote": "כיון שהצמוקים עומדין בתוכם",
+        "url": "https://www.sefaria.org/Responsa_Rav_Pealim%2C_Volume_III%2C_Orach_Chayim.11.3"
+      },
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 87:7:1",
+        "he": "שפתי כהן על שולחן ערוך יורה דעה פ״ז:ז׳:א׳",
+        "quote": "ודוחק גדול לומר דבשעת בישול היה מניח שקדים אצל הקדירה",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Yoreh_De%27ah.87.7.1"
+      },
+      {
+        "ref": "Bach, Yoreh De'ah 87:4:1",
+        "he": "ב\"ח, יורה דעה פ״ז:ד׳:א׳",
+        "quote": "לשום שם שקדים ושרי ליה מאריה",
+        "url": "https://www.sefaria.org/Bach%2C_Yoreh_De%27ah.87.4.1"
+      },
+      {
+        "ref": "Arukh HaShulchan, Yoreh De'ah 87:16",
+        "he": "ערוך השולחן, יורה דעה פ״ז:ט״ז",
+        "quote": "אלא שאוכלים הבשר עם החלב שקדים",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Yoreh_De%27ah.87.16"
+      },
+      {
+        "ref": "Yam shel Shelomoh on Chullin 8:52:1",
+        "he": "ים של שלמה חולין ח נב כותרת",
+        "quote": "שקדים קלופין בתוכן או בצידן",
+        "url": "https://www.sefaria.org/Yam_shel_Shelomoh_on_Chullin.8.52.1"
+      },
+      {
+        "ref": "Yam shel Shelomoh on Chullin 8:52:2",
+        "he": "ים של שלמה חולין ח נב גוף הסימן",
+        "quote": "שקדים קלופין בתוכן ובצידן",
+        "url": "https://www.sefaria.org/Yam_shel_Shelomoh_on_Chullin.8.52.2"
+      },
+      {
+        "ref": "Yam shel Shelomoh on Chullin 8:102:2",
+        "he": "ים של שלמה חולין ח קב",
+        "quote": "קליפים מונחין בשפת הקערה",
+        "url": "https://www.sefaria.org/Yam_shel_Shelomoh_on_Chullin.8.102.2"
+      },
+      {
+        "ref": "Yam shel Shelomoh on Chullin 8:100:2",
+        "he": "ים של שלמה חולין ח ק",
+        "quote": "אבל הלכה דבשר חיה ועוף בחלב דאורייתא",
+        "url": "https://www.sefaria.org/Yam_shel_Shelomoh_on_Chullin.8.100.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Arukh HaShulchan · YD 87:16, I, p. 55, left, serving beef · PDF 405",
+        "he": "ערוך השולחן · יו״ד פז טז, א, עמ׳ 55, משמאל, הגשת בשר בהמה · עמ׳ 405 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/AHS-YD-A-HB14242-9106.pdf#page=405",
+        "quote": "ולכן בבשר בהמה אף דבלא בישול הוי ג״כ רק איסור דרבנן",
+        "sha256": "11a5125150eef15ef3333920d6d79f9b4fdbbf6b9ab5e5dba209da9b0c1875b0"
+      },
+      {
+        "en": "Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right, closing rationale",
+        "he": "ים של שלמה, פיורדא · חולין ח נב, עג ע״א, מימין למעלה, נימוקו בסוף הסימן",
+        "url": "https://books.google.com/books?id=EDZnAAAAcAAJ&pg=PP149",
+        "quote": "לומר בשר עוף שרי בחלב",
+        "sha256": "098416796e89849bf6c6d19abcf759c50636254472b7e4be77ee2c562bf0eea1"
+      },
+      {
+        "en": "Jerusalem 5718 · YD II, Shakh 87:6, right, Purim setting · PDF 112",
+        "he": "ירושלים תשי״ח · יו״ד ב, ש״ך פז ו, מימין, מנהג פורים · עמ׳ 112 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=112",
+        "quote": "דבפורים וכיוצא בו שרגילים לאכול תרנגולת בחלב שקדים",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      },
+      {
+        "en": "Yam Shel Shlomo, Fürth · Chullin 8:102, 84b, left, closing reference to §52",
+        "he": "ים של שלמה, פיורדא · חולין ח קב, פד ע״ב, משמאל, ההפניה לסימן נב בסוף הדברים",
+        "url": "https://books.google.com/books?id=EDZnAAAAcAAJ&pg=PP172",
+        "quote": "בשפת הקערה",
+        "sha256": "cd3a2a5d47831c782373359adf4cf6e28a6bd1a7971063c2101d38160382db52"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            4
+          ]
+        ],
+        "en": "In §100 Maharshal treats poultry with milk as a Torah prohibition too. But §52 singles out an extra risk of error with poultry, and his rim instruction in §102 again names chicken. Shakh distinguishes serving from cooking. Rabbeinu Gershom’s scales in the blood and Rav Pealim’s raisins in water support an internal sign without fixing Maharshal’s rule for beef.",
+        "he": "בסימן ק המהרש״ל רואה גם בעוף בחלב איסור תורה. אך בסימן נב הוא מייחד חשש נוסף לטעות בעוף, ובסימן קב הוא מזכיר שוב תרנגולת בהוראה להניח בשפה. הש״ך מבחין בין הגשה לבישול. הקשקשים בדם אצל רבנו גרשום והצימוקים במים אצל רב פעלים תומכים בהיכר בפנים בלי להכריע את דין הבהמה למהרש״ל.",
+        "texts": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7,
+          8
+        ],
+        "pages": [
+          0,
+          1,
+          3
+        ],
+        "test": [
+          "The common prohibition favors one rule. The extra concern about poultry could explain a stricter display there alone. Neither passage states where almonds must go with beef.",
+          "האיסור המשותף תומך בכלל אחיד. החשש הנוסף בעוף עשוי להסביר דרישת היכר מחמירה דווקא בו. בשני הקטעים לא פורש היכן להניח שקדים בבשר בהמה."
+        ]
+      },
+      {
+        "cells": [
+          [
+            0,
+            5
+          ]
+        ],
+        "en": "For chicken we read Taz’s short report through Maharshal’s own restatement. The heading of §52 gives alternatives and the body uses a conjunction. In the Fürth print §102 explicitly refers back to §52 and requires almonds on the rim of the bowl. The Stettin text agrees. We infer that almonds inside alone fail this test.",
+        "he": "בתרנגולת אנו קוראים את קיצור הט״ז לפי דברי המהרש״ל עצמו במקום אחר. בכותרת סימן נב נאמר ״או״ ובגוף הסימן וי״ו החיבור. בדפוס פיורדא בסימן קב המהרש״ל מפנה במפורש לסימן נב ומצריך שקדים בשפת הקערה. כך גם בנוסח שטטין. מכאן הסקנו ששקדים בפנים בלבד אינם מספיקים.",
+        "texts": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "test": [
+          "Bach’s “there” and Rav Pealim’s analogy leave room for an internal sign. Although §52 points forward to §101, the explicit return reference is in §102 and specifies the rim.",
+          "לשון ״שם״ בב״ח ומשלו של רב פעלים משאירים מקום להיכר בפנים. אף שסימן נב מפנה קדימה לסימן קא, ההפניה המפורשת בחזרה נמצאת בסימן קב ומציינת את שפת הקערה."
+        ],
+        "answer": "n"
+      }
+    ]
+  },
+  "yd-94-1": {
+    "sources": [
+      {
+        "ref": "Rabbi Akiva Eiger on Shulchan Arukh, Orach Chayim 451:9",
+        "he": "הגהות רבי עקיבא איגר על שלחן ערוך אורח חיים תנ״א:ט׳",
+        "quote": "הרי דאם חם בכולו צריך ס' נגד כולו",
+        "url": "https://www.sefaria.org/Rabbi_Akiva_Eiger_on_Shulchan_Arukh%2C_Orach_Chayim.451.9"
+      },
+      {
+        "ref": "Arukh HaShulchan, Yoreh De'ah 92:54",
+        "he": "ערוך השולחן יו״ד צב נד",
+        "quote": "דאין בלוע יוצא מקדירה לקדירה בלא רוטב",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Yoreh_De%27ah.92.54"
+      },
+      {
+        "ref": "Arukh HaShulchan, Yoreh De'ah 105:42",
+        "he": "ערוך השולחן יו״ד קה מב",
+        "quote": "ומכלי לכלי ודאי דאין הבליעה הולכת בלא רוטב",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Yoreh_De%27ah.105.42"
+      },
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Yoreh De'ah 92:41",
+        "he": "ביאור הגר\"א על שולחן ערוך יורה דעה צ״ב:מ״א",
+        "quote": "בשתי קדירות שהן אצל האש ונוגעות זו בזו",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Yoreh_De%27ah.92.41"
+      },
+      {
+        "ref": "Teshuvot Maharam, Lemberg Edition 117:1",
+        "he": "תשובות מהר\"ם, דפוס לבוב קי״ז:א׳",
+        "quote": "אין שום מחבת שאינה מחוברת לשפתה במסמרים",
+        "url": "https://www.sefaria.org/Teshuvot_Maharam%2C_Lemberg_Edition.117.1"
+      },
+      {
+        "ref": "Yam shel Shelomoh on Chullin 7:41:2",
+        "he": "ים של שלמה חולין ז מא",
+        "quote": "נגד כל הכף חוץ מהבית יד שלו",
+        "url": "https://www.sefaria.org/Yam_shel_Shelomoh_on_Chullin.7.41.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Arukh HaShulchan · YD 92:54, I, p. 84, right, dry contact · PDF 434",
+        "he": "ערוך השולחן · יו״ד צב נד, א, עמ׳ 84, מימין, נגיעה יבשה · עמ׳ 434 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/AHS-YD-A-HB14242-9106.pdf#page=434",
+        "quote": "דאין בלוע יוצא מקדירה לקדירה בלא רוטב",
+        "sha256": "11a5125150eef15ef3333920d6d79f9b4fdbbf6b9ab5e5dba209da9b0c1875b0"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            2
+          ]
+        ],
+        "en": "R. Akiva Eiger reads R. Peretz as counting the whole spoon if hot throughout. Yet even pots touching over a fire fall under the separate-vessel rule of the Gra and Arukh HaShulchan. Taking Eiger’s suggestion in the preceding gloss that a pinned handle is a second vessel would exclude it here despite heat. Maharshal quotes R. Peretz, then adopts the competing view. His exclusion of the handle concerns unknown immersion depth.",
+        "he": "רבי עקיבא איגר קורא את רבנו פרץ כמצריך שיעור כנגד כל הכף אם כולה חמה. אולם גם קדרות נוגעות אצל האש כפופות לדין כלים נפרדים שבגר״א ובערוך השולחן. אם נקבל את האפשרות שבהגהה הקודמת שיד המחוברת ביתדות נחשבת לכלי נפרד, לא נצרף אותה כאן אף שהיא חמה. המהרש״ל מביא את רבנו פרץ אך מכריע כדעה החולקת. הוא מוציא את היד מן החשבון כשהיקף התחיבה אינו ידוע.",
+        "texts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pages": [
+          0
+        ],
+        "test": [
+          "Maharam reports purging pans with riveted rims by the way they absorbed. This tests a composite utensil, but leaves dry transfer between parts unmeasured. R. Peretz’s classification of this joint remains decisive.",
+          "המהר״ם מביא הגעלת מחבתות ששפתן מחוברת במסמרים לפי הכלל כבולעו כך פולטו. זהו כלי מורכב, אך לא נמדד מעבר יבש בין חלקיו. עדיין נחוץ סיווגו של החיבור לדעת רבנו פרץ."
+        ]
+      }
+    ]
+  },
+  "yd-201-71": {
+    "sources": [
+      {
+        "ref": "Meiri on Ketubot 15a:4",
+        "he": "מאירי על כתובות ט״ו א:ד׳",
+        "quote": "ואפילו במקום רוב אחד שהוא קבוע",
+        "url": "https://www.sefaria.org/Meiri_on_Ketubot.15a.4"
+      },
+      {
+        "ref": "Chidushei Chatam Sofer on Ketubot 15a:5",
+        "he": "חידושי חתם סופר על כתובות ט״ו א:ה׳",
+        "quote": "שנשאר הקבוע במקומו. והוא נגע בהם במקומם",
+        "url": "https://www.sefaria.org/Chidushei_Chatam_Sofer_on_Ketubot.15a.5"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura VI 61:5",
+        "he": "שואל ומשיב מהדורא שתיתאה ס״א:ה׳",
+        "quote": "דבקבוע אזלינן בתרא אף להקל",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.61.5"
+      },
+      {
+        "ref": "Rash MiShantz on Mishnah Tahorot 5:1:4",
+        "he": "ר\"ש משאנץ על משנה טהרות ה׳:א׳:ד׳",
+        "quote": "תשעה צפרדעים ושרץ אחד ברה״י ונגע באחד מהן",
+        "url": "https://www.sefaria.org/Rash_MiShantz_on_Mishnah_Tahorot.5.1.4"
+      },
+      {
+        "ref": "Mishneh LaMelech on Mishneh Torah, Other Sources of Defilement 19:1:1",
+        "he": "משנה למלך הלכות שאר אבות הטומאות יט א א",
+        "quote": "שתי בבות הללו דהיינו שני שבילין והשרץ והצפרדע",
+        "url": "https://www.sefaria.org/Mishneh_LaMelech_on_Mishneh_Torah%2C_Other_Sources_of_Defilement.19.1.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Jerusalem reprint · YD III, 201:71, center, continuing presumption · PDF 361",
+        "he": "דפוס ירושלים · יו״ד ג, רא עא, במרכז, המשך החזקה · עמ׳ 361 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=361",
+        "quote": "שהטמא בחזקתו עד שיודע שטבל כראוי",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      },
+      {
+        "en": "Jerusalem 5718 · YD II, 110:3, center, finding away from the source · PDF 242",
+        "he": "ירושלים תשי״ח · יו״ד ב, קי ג, במרכז, מציאה לאחר פרישה · עמ׳ 242 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=242",
+        "quote": "כל דפריש מרובא פריש",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            1,
+            2
+          ]
+        ],
+        "en": "Rash and Meiri discuss touching one of nine frogs and one impure creature. Chatam Sofer explains that the objects stay fixed and the person touches one in place. Shoel uMeshiv invokes the converse majority. We apply that contact test to immersion where the deficient pool was identifiable in advance. With the majority neutralized, Mishneh LaMelekh’s rule for prior Torah impurity leaves it in force.",
+        "he": "הר״ש והמאירי דנים בנגיעה באחד מתוך תשעה צפרדעים ושרץ טמא. החתם סופר מפרש שהפרטים נשארו קבועים והאדם נגע באחד במקומו. שואל ומשיב מביא את הרוב ההפוך. אנו מחילים מבחן מגע זה על טבילה כשהמקווה החסר היה ניכר מראש. משבטל יתרון הרוב נותרת חזקת הטומאה מן התורה לפי שיטת המשנה למלך.",
+        "texts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "test": [
+          "Mishneh LaMelekh discusses public space when someone may have contracted impurity. We transfer only the fixed-contact test. The outcome for purification comes from his immersion discussion. He does not expressly address three pools.",
+          "המשנה למלך דן ברשות הרבים בספק אם נטמא. ההשוואה היא רק לדין מגע בקבוע. את התוצאה לעניין טהרה למדנו מדיונו בטבילה. הוא אינו דן במפורש בשלושה מקוואות."
+        ],
+        "answer": "y"
+      }
+    ]
+  },
+  "yd-331-89": {
+    "sources": [
+      {
+        "ref": "Rambam on Mishnah Maasrot 3:5:1",
+        "he": "רמב\"ם על משנה מעשרות ג׳:ה׳:א׳",
+        "quote": "ובתנאי שלא תהיה החצר פתוחה כאילו היא הפקר שתהיה נשמרת",
+        "url": "https://www.sefaria.org/Rambam_on_Mishnah_Maasrot.3.5.1"
+      },
+      {
+        "ref": "Tosafot on Gittin 79a:4:1",
+        "he": "תוספות על גיטין ע״ט א:ד׳:א׳",
+        "quote": "ולענין קנין עד דמטי לתוך המחיצות",
+        "url": "https://www.sefaria.org/Tosafot_on_Gittin.79a.4.1"
+      },
+      {
+        "ref": "Responsa Rav Pealim, Volume I, Even HaEzer 11:22",
+        "he": "שו\"ת רב פעלים, חלק א, אבן העזר י״א:כ״ב",
+        "quote": "דלא ידעו אם נפלו תוך חלל המחיצות",
+        "url": "https://www.sefaria.org/Responsa_Rav_Pealim%2C_Volume_I%2C_Even_HaEzer.11.22"
+      },
+      {
+        "ref": "Rashba on Eruvin 77b:5",
+        "he": "רשב״א על עירובין ע״ז ב:ה׳",
+        "quote": "ששליבותיו עשוין כעין מקלות וארוכין ארבעה ואינן רחבין ארבעה",
+        "url": "https://www.sefaria.org/Rashba_on_Eruvin.77b.5"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume III 97:2",
+        "he": "שו\"ת מהרש\"ם חלק ג צ״ז:ב׳",
+        "quote": "ולא חזו לתשמיש כפתח לאו פתחא מיקרי",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.97.2"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Yoreh De'ah 206:9",
+        "he": "שו\"ת חתם סופר, יורה דעה ר״ו:ט׳",
+        "quote": "ובסולם הלך אחר שליבותי'",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Yoreh_De%27ah.206.9"
+      },
+      {
+        "ref": "Mishnat Eretz Yisrael on Mishnah Maasrot 3:6:2",
+        "he": "משנת ארץ ישראל על משנה מעשרות ג׳:ו׳:ב׳",
+        "quote": "המרפסת היא בדרך כלל בליטה מהקיר ששימשה למעבר לחדרים בקומה העליונה",
+        "url": "https://www.sefaria.org/Mishnat_Eretz_Yisrael_on_Mishnah_Maasrot.3.6.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Ohalei Zeraim 156 · p. 17, upper left, height of walls in Sirilio",
+        "he": "אהלי זרעים 156 · עמ׳ 17, משמאל למעלה, גובה הכתלים לשיריליו",
+        "quote": "שאין גובה כותלי החצר עולה עד כנגד נופה של תאנה",
+        "url": "https://drive.google.com/uc?id=1UIeVP9-_YbwN2cF5k9d3foE8q68F1Amc&export=download#page=17",
+        "sha256": "72f1a873a2f0da5dc74e0091a61ccd303e9f9c51f7ce7c83358d1611a848d3f8"
+      },
+      {
+        "en": "Ohalei Zeraim 158 · p. 14, right §3, where the picker stands",
+        "he": "אהלי זרעים 158 · עמ׳ 14, מימין אות ג, מקום העמידה",
+        "quote": "דלאו דווקא לראש התאנה, אלא שעומד על גבי העץ",
+        "url": "https://drive.google.com/uc?id=1YLIYUNAxuvNIqPfq90RvzNr1dkY7kvVT&export=download#page=14",
+        "sha256": "25f42fdff444c999c21e5c5de98fe35bf3c0352362246349d5ac9d2304afa0c1"
+      },
+      {
+        "en": "Ohalei Zeraim 158 · p. 14, right §3, ordinary airspace",
+        "he": "אהלי זרעים 158 · עמ׳ 14, מימין אות ג, אוויר החצר",
+        "quote": "אבל באוויר החצר סתמא, וודאי קובע",
+        "url": "https://drive.google.com/uc?id=1YLIYUNAxuvNIqPfq90RvzNr1dkY7kvVT&export=download#page=14",
+        "sha256": "25f42fdff444c999c21e5c5de98fe35bf3c0352362246349d5ac9d2304afa0c1"
+      },
+      {
+        "en": "Ohalei Zeraim 148 · p. 30, upper right §2, open qualification",
+        "he": "אהלי זרעים 148 · עמ׳ 30, מימין למעלה אות ב, הספק בקביעות",
+        "quote": "ויל״ע האם חלוק היכא שהסולם קבוע או לא",
+        "url": "https://drive.google.com/uc?id=1YHJJh53N25am8lzdkSr3ommUkkLjPuBM&export=download#page=30",
+        "sha256": "cc9dbd4c10772e63380274dff7110feab3876beb1f2426b455808cbebff9aea7"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            2
+          ]
+        ],
+        "en": "We read Sirilio’s low walls as marking the boundary of the protected courtyard. Rambam makes protection relevant to tithes. Tosafot distinguish acquisition within the walls from Shabbat jurisdiction above them. On the protected-space analogy the picker gathers and eats above the enclosure, even on a rung. We therefore infer exemption.",
+        "he": "אנו קוראים את תנאי הכתלים הנמוכים של שיריליו כמציין את גבול החצר המשתמרת. הרמב״ם מצריך שמירה לעניין מעשר. התוספות מבדילים בין קניין בתוך המחיצות לרשות שבת שמעליהן. לפי ההשוואה למקום המשתמר הקוטף מצרף ואוכל מעל לתחום המוקף גם בעומדו על שלב, ומכאן הסקנו פטור.",
+        "texts": [
+          0,
+          1,
+          2
+        ],
+        "pages": [
+          0
+        ],
+        "test": [
+          "Rav Pealim presumes a thrown object descended inside. The figs stay aloft. If low walls are only a prerequisite for exemption on the tree itself, Sirilio’s report leaves the rung undecided.",
+          "רב פעלים מסתמך על חזקה שהחפץ שנזרק ירד פנימה. התאנים נשארו למעלה. אם כתלים נמוכים הם רק תנאי לפטור על האילן עצמו, אין בדברי שיריליו הכרעה בשלב."
+        ],
+        "answer": "y"
+      },
+      {
+        "cells": [
+          [
+            1,
+            2
+          ]
+        ],
+        "en": "Schreiber reports that standing on the tree counts even below its top. The support matters more than height. Rashba describes stick-like rungs. Maharsham discusses a tree as a means of access for an eruv. We treat this fixed rung without a landing as access only, still in ordinary courtyard air even above low walls. On this reading the exemption does not apply.",
+        "he": "שרייבר מביא שעמידה על האילן מועילה אף מתחת לראשו. מקום העמידה חשוב מהגובה. הרשב״א מתאר שלבים כמקלות והמהרש״ם דן באילן כאמצעי מעבר לעניין עירוב. אנו מחשיבים את השלב הקבוע ללא משטח כאמצעי עלייה בלבד, באוויר החצר הרגיל אף מעל לכתלים נמוכים. לפי קריאה זו אין פטור.",
+        "texts": [
+          3,
+          4
+        ],
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "test": [
+          "Schmidt expressly leaves a fixed ladder in doubt. Our inference assumes that fastening an access rung does not create a separate place. Derekh Emunah gives no explicit ladder ruling here.",
+          "שמידט מסתפק במפורש בסולם קבוע. ההסקה מניחה שקיבוע שלב לעלייה אינו יוצר מקום לעצמו. אין כאן הכרעה מפורשת בדרך אמונה בעניין הסולם."
+        ],
+        "answer": "n"
+      },
+      {
+        "cells": [
+          [
+            1,
+            3
+          ]
+        ],
+        "en": "Within high walls, the report expressly distinguishes the tree from ordinary courtyard air. Mishnat Eretz Yisrael describes a projecting landing. The ladder here has none. Reading its rung as a means of access within that air, we infer no exemption despite the height.",
+        "he": "בתוך כתלים גבוהים הדיווח מבחין במפורש בין האילן לאוויר החצר הרגיל. משנת ארץ ישראל מתארת מרפסת הבולטת מן הקיר. לסולם הנדון אין משטח כזה. בקריאת השלב כאמצעי גישה בתוך אוויר החצר הסקנו שאין פטור למרות הגובה.",
+        "texts": [
+          3,
+          5,
+          6
+        ],
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "test": [
+          "Chatam Sofer considers a view treating rungs as the essential part of a ladder for utensil law. That need not give the rung independent space for tithes. Schmidt’s question about permanence still tests this assumption.",
+          "החתם סופר דן בדעה הרואה בשלבים את עיקר הסולם בדיני כלים. מכאן אין הכרח שהשלב הוא רשות לעצמו למעשר. שאלת שמידט על קביעות עדיין מעמידה הנחה זו למבחן."
+        ],
+        "answer": "n"
+      }
+    ]
+  },
+  "cm-67-20": {
+    "sources": [
+      {
+        "ref": "Teshuvot HaRivash 382:4",
+        "he": "תשובות הריב\"ש שפ״ב:ד׳",
+        "quote": "והפרוזבול שחותמין בו אינו אלא לראיה בעלמא",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.382.4"
+      },
+      {
+        "ref": "Meiri on Gittin 33a:1",
+        "he": "מאירי על גיטין ל״ג א:א׳",
+        "quote": "שאין זה אלא כעין הודעה",
+        "url": "https://www.sefaria.org/Meiri_on_Gittin.33a.1"
+      },
+      {
+        "ref": "Meiri on Gittin 37a:4",
+        "he": "מאירי על גיטין ל״ז א:ד׳",
+        "quote": "יודעים הם כונת הענין והן הן אצלם דברים הנקנין באמירה",
+        "url": "https://www.sefaria.org/Meiri_on_Gittin.37a.4"
+      },
+      {
+        "ref": "Penei Yehoshua on Gittin 36b:4",
+        "he": "פני יהושע על גיטין לו ע״ב ד",
+        "quote": "והב\"ד בירושלים יכול לכתוב מוסרני לכם הדיינים שבמקום פלוני",
+        "url": "https://www.sefaria.org/Penei_Yehoshua_on_Gittin.36b.4"
+      },
+      {
+        "ref": "Bach, Choshen Mishpat 67:22:1",
+        "he": "ב\"ח, חושן משפט ס״ז:כ״ב:א׳",
+        "quote": "שמסר בע\"פ בפניהם לדיינים שהם ממקום אחר",
+        "url": "https://www.sefaria.org/Bach%2C_Choshen_Mishpat.67.22.1"
+      },
+      {
+        "ref": "Beit Shmuel 120:8",
+        "he": "בית שמואל ק״כ:ח׳",
+        "quote": "ופקח י\"א דיכול לגרש על פי כתבו והרכנו",
+        "url": "https://www.sefaria.org/Beit_Shmuel.120.8"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Even HaEzer 120:18",
+        "he": "פתחי תשובה על שולחן ערוך אבן העזר ק״כ:י״ח",
+        "quote": "יש לסמוך אדברי המקילים בכת\"י גם בפקח",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Even_HaEzer.120.18"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 113:2",
+        "he": "שו״ת חתם סופר חו״מ קי״ג ב",
+        "quote": "ושם כתוב לאמור נוסח מסירת שטרותיו לפנינו",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.113.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Rivash §382 to Ran · Constantinople 1546–47, lower right, declaration · HebrewBooks 25011, p. 389",
+        "he": "ריב״ש שפ״ב לר״ן · קושטא ש״ו–ש״ז, מימין למטה, ההצהרה · היברובוקס 25011, עמ׳ 389",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_389.pdf",
+        "quote": "כיון שאמר לפני בית דין מוסרני לכם פלוני ופלוני הדיינין הרי נגמר",
+        "sha256": "ceb19341158ce2d5194c485b798c1cc9d9553e73d76acf59de53e59163106540"
+      },
+      {
+        "en": "Rivash §382 to Ran · Constantinople 1546–47, lower right, purpose of signatures · HebrewBooks 25011, p. 389",
+        "he": "ריב״ש שפ״ב לר״ן · קושטא ש״ו–ש״ז, מימין למטה, מטרת החתימות · היברובוקס 25011, עמ׳ 389",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25011_389.pdf",
+        "quote": "שחותמין בו אינו אלא לראיה בעלמא",
+        "sha256": "ceb19341158ce2d5194c485b798c1cc9d9553e73d76acf59de53e59163106540"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595861/full/max/0/default.jpg",
+        "sha256": "09baf03e85590484c1a7d3140639a72488c56e6ae09925e37a3f6256353d26da",
+        "en": "Chatam Sofer CM §113 · Vienna 5622, 45b, top right, receipt",
+        "he": "חתם סופר חו״מ קי״ג · וינה תרכ״ב, מה ע״ב, מימין למעלה, הגעת הכתב",
+        "quote": "אלא שבא להודיע לנו רצונו וחפצו לעשות פרוזבל"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595861/full/max/0/default.jpg",
+        "sha256": "09baf03e85590484c1a7d3140639a72488c56e6ae09925e37a3f6256353d26da",
+        "en": "Chatam Sofer CM §113 · Vienna 5622, 45b, top right, possibility of required speech",
+        "he": "חתם סופר חו״מ קי״ג · וינה תרכ״ב, מה ע״ב, מימין למעלה, ספק בחיוב אמירה",
+        "quote": "אפשר דבעי׳ דוקא אמירה לפני ב״ד"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            2
+          ]
+        ],
+        "en": "We apply R. Baruch Paz §4 to R. Yechiel’s requirement of direct address. The willing judges actually receive the scholar’s handwritten transfer in time. Paz counts that delivery as addressing them in person. We combine Meiri’s notification model and Rivash’s evidentiary reading of the signed record with the scholar’s exemption discussed by Paz. On this reading the transfer takes effect on receipt.",
+        "he": "אנו מחילים את סברת הרב ברוך פז בסעיף ד על דרישת ר׳ יחיאל לפנייה ישירה. הדיינים המסכימים מקבלים בעוד מועד את נוסח המסירה בכתב ידו של תלמיד החכם. הרב פז מחשיב מסירה זו כאמירה בפניהם. אנו מצרפים את לשון ההודעה במאירי ואת דברי הריב״ש על השטר כראיה לפטור תלמיד החכם הנדון אצל הרב פז. בקריאה זו המסירה מועילה בהגיע הכתב.",
+        "texts": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "pages": [
+          0,
+          2
+        ],
+        "test": [
+          "Paz §2 describes R. Yechiel as requiring a face-to-face declaration. Paz §4 cites Chatam Sofer, but §113 takes the letter as a request and requires the court to draw up a prozbul. That stricter test gives no for the letter alone.",
+          "בסעיף ב הרב פז מתאר את דעת ר׳ יחיאל כמחייבת מסירה פנים אל פנים. בסעיף ד הוא מציין לחתם סופר, אך בתשובה קי״ג המכתב נחשב בקשה ובית הדין נדרש לכתוב פרוזבול. לפי מבחן מחמיר זה אין די במכתב לבדו."
+        ],
+        "answer": "y"
+      },
+      {
+        "cells": [
+          [
+            0,
+            3
+          ]
+        ],
+        "en": "The scholar writes the declaration in front of the judges. R. Yechiel’s location requirement is met. Meiri grounds the scholars’ concession in their understanding. On Rivash’s distinction between act and evidence, we apply R. Baruch Paz §4 and count the deliberate written statement as the act.",
+        "he": "תלמיד החכם כותב את נוסח המסירה לעיני הדיינים ומקיים את דרישת המקום של ר׳ יחיאל. המאירי תולה את ההקלה לתלמידי חכמים בהבנתם. לפי הבחנת הריב״ש בין המעשה לראיה אנו מיישמים את דברי הרב ברוך פז בסעיף ד ומחשיבים את הכתיבה המכוונת כמעשה המסירה.",
+        "texts": [
+          0,
+          2,
+          5
+        ],
+        "pages": [
+          0,
+          3
+        ],
+        "test": [
+          "Rivash says “said”. Chatam Sofer entertains a speech requirement. Beit Shmuel records disagreement over written instructions for divorce, where Paz identifies an additional requirement of specific intent.",
+          "הריב״ש אומר ״שאמר״. החתם סופר מעלה אפשרות שצריך דיבור. בית שמואל מביא מחלוקת על הוראות בכתב לגט, שם מדגיש הרב פז את הדרישה הנוספת של כתיבה לשמה."
+        ],
+        "answer": "y"
+      },
+      {
+        "cells": [
+          [
+            1,
+            2
+          ]
+        ],
+        "en": "Penei Yehoshua uses the very Rome passage invoked by Mordechai to say that a lender in Rome can write the formula to judges in Jerusalem. Rivash distinguishes the declaration from its later proof. With actual delivery, R. Baruch Paz §4 supplies the further premise that the scholar’s own writing counts as declaration.",
+        "he": "הפני יהושע לומד מאותו מאמר בירושלמי שהביא המרדכי כי מלוה ברומי יכול לכתוב את נוסח המסירה לדיינים שבירושלים. הריב״ש מבחין בין ההצהרה לראיה עליה. כשהכתב מגיע בפועל, דברי הרב ברוך פז בסעיף ד מספקים את ההנחה הנוספת שכתב ידו של תלמיד החכם נחשב כהצהרה.",
+        "texts": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "pages": [
+          1,
+          2
+        ],
+        "test": [
+          "Bach explains a spoken transfer before witnesses. Penei Yehoshua could mean a formal document. Chatam Sofer requires the judges to draw one up. Only the additional equivalence of writing and speech supports the lender’s letter alone.",
+          "הב״ח מסביר מסירה בעל פה בפני עדים. ייתכן שהפני יהושע מתאר שטר ערוך כדין. החתם סופר דורש מהדיינים לערוך שטר כזה. רק בתוספת ההנחה שכתיבה כאמירה יש יסוד למכתב המלוה לבדו."
+        ],
+        "answer": "y"
+      },
+      {
+        "cells": [
+          [
+            1,
+            3
+          ]
+        ],
+        "en": "Penei Yehoshua’s reading of the Rome passage allows writing even from afar. Here the judges see the scholar write. Combining Meiri on the scholar’s understanding, Rivash on the function of signatures and R. Baruch Paz §4 on written address, we count this as a declaration under Mordechai’s reading.",
+        "he": "לפי קריאת הפני יהושע במאמר על רומי אפשר לכתוב אפילו מרחוק. כאן הדיינים רואים את תלמיד החכם כותב. בצירוף דברי המאירי על הבנת החכם, הריב״ש על תפקיד החתימות והרב ברוך פז בסעיף ד על פנייה בכתב, אנו מחשיבים זאת כהצהרה לפי קריאת המרדכי.",
+        "texts": [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        "pages": [
+          1,
+          3
+        ],
+        "test": [
+          "The divorce analogy in Pitchei Teshuva concerns exceptional hardship. Paz’s broader argument rests on the absence of a special writing requirement here. If speech itself is indispensable, presence cannot replace it.",
+          "ההשוואה לגט בפתחי תשובה עוסקת בעיגון קשה. ההרחבה של הרב פז נשענת על כך שכאן אין דין כתיבה לשמה. אם הדיבור עצמו מעכב, נוכחות אינה תחליף לו."
+        ],
+        "answer": "y"
+      }
+    ],
+    "supplement": {
+      "url": "https://www.yeshiva.org.il/Psakim/File/13815",
+      "en": "R. Baruch Paz, Prozbul before a standing court (5782), §§2–4",
+      "he": "הרב ברוך פז, נוסח פרוזבול תשפ״ב בבית דין קבוע, סעיפים ב–ד",
+      "quote": "ודינו כאילו המלוה אמר דברים אלו לפני בית הדין בעצמו, וזה מועיל לכל השיטות."
+    }
+  },
+  "cm-321-1": {
+    "sources": [
+      {
+        "ref": "Rashi on Bava Metzia 103b:13:1",
+        "he": "רש\"י על בבא מציעא ק״ג ב:י״ג:א׳",
+        "quote": "קרקע יבישה דלא דייה במי הגשמים וממעיין שבה משקה אותה",
+        "url": "https://www.sefaria.org/Rashi_on_Bava_Metzia.103b.13.1"
+      },
+      {
+        "ref": "Rashi on Bava Metzia 103b:13:2",
+        "he": "רש\"י על בבא מציעא ק״ג ב:י״ג:ב׳",
+        "quote": "חלק בפירות בלא טורח",
+        "url": "https://www.sefaria.org/Rashi_on_Bava_Metzia.103b.13.2"
+      },
+      {
+        "ref": "Rashi on Bava Metzia 103b:13:3",
+        "he": "רש\"י על בבא מציעא ק״ג ב:י״ג:ג׳",
+        "quote": "דמעיקרא לא גלי דעתיה דמשום מעיין או אילן טפי לה בחכירותה",
+        "url": "https://www.sefaria.org/Rashi_on_Bava_Metzia.103b.13.3"
+      },
+      {
+        "ref": "Teshuvot haRashba part IV 125:3",
+        "he": "שו\"ת הרשב\"א חלק ד קכ״ה:ג׳",
+        "quote": "וכל דברים מה שנהגו בהם הרבים סתם, הרי הוא כתנאי מפורש",
+        "url": "https://www.sefaria.org/Teshuvot_haRashba_part_IV.125.3"
+      },
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Choshen Mishpat 321:2",
+        "he": "טורי זהב על שולחן ערוך חושן משפט שכ״א:ב׳",
+        "quote": "כיון דאפשר לתקנו ע\"י טורח",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Choshen_Mishpat.321.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Ra’anach I §38 · Constantinople 5370, 68a, upper left, defect in the leased object · HebrewBooks 44359, p. 147",
+        "he": "ראנ״ח א ל״ח · קושטא ש״ע, סח ע״א, למעלה משמאל, פגם במושכר · היברובוקס 44359, עמ׳ 147",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_44359_147.pdf",
+        "quote": "בגוף הדבר הנשכר",
+        "sha256": "36c96e31e312dab83abe048046faadeb8fd8f146081c9029f1a9159b5e7e30bf"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595892/full/max/0/default.jpg",
+        "sha256": "66acb1dd31fae645c741252774ee0eae354b9b1f0f90aa9dd50ca61e479651cb",
+        "en": "Chatam Sofer CM §161 · Vienna 5622, 61a, lower left, conclusion after the comparison with the shop",
+        "he": "חתם סופר חו״מ קס״א · וינה תרכ״ב, סא ע״א, משמאל למטה, המסקנה אחרי ההשוואה לחנות",
+        "quote": "ומ״מ מבואר דמעיין ומכ״ש אילן היינו שדה"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            1,
+            0
+          ]
+        ],
+        "en": "Assume the field normally draws from this spring but could use another source with extra work. Rashi describes irrigation beyond rain and actual use of the spring. Ra’anach treats its failure as a defect in the leased object, then separately limits rent relief. Chatam Sofer concludes that the spring and, all the more, the tree count as the field. We infer inclusion even with a backup source.",
+        "he": "מניחים שהשדה מושקה בדרך כלל ממעיין זה ואפשר להשקות ממקור אחר בטורח. רש״י מתאר צורך בהשקיה מעבר לגשם ושימוש בפועל במעיין. הראנ״ח מונה את ייבוש המעיין בין הפגמים בגוף המושכר, ובנפרד מגביל את הניכוי. החתם סופר מסיק שהמעיין וכל שכן האילן הם בכלל השדה. מכאן הסקנו הכללה גם כשיש מקור חלופי.",
+        "texts": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "test": [
+          "If “need” means indispensable, the conclusion fails. Rashi’s tree adds easy fruit, and his rent discussion concerns a premium. Taz tests extra work. Rashba allows custom to supply terms, but we assume no separate local rule.",
+          "אם ״צורך״ פירושו שאי אפשר בלעדיו, ההסקה אינה עומדת. האילן ברש״י מוסיף פירות בלא טורח, ודיון החכירות נוגע לתוספת במחיר. הט״ז בוחן טורח נוסף. הרשב״א נותן למנהג תוקף כתנאי, אך כאן לא הנחנו מנהג מקומי מיוחד."
+        ],
+        "answer": "y"
+      }
+    ]
+  },
+  "cm-334-4": {
+    "sources": [
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 1:5",
+        "he": "חתם סופר חו״מ א ה",
+        "quote": "לא יחייבנו האונס ולא יזכנו",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.1.5"
+      },
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 335:8",
+        "he": "סמ״ע חו״מ שלה ח",
+        "quote": "דלא שכרוהו אלא למהלך זה",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.335.8"
+      },
+      {
+        "ref": "Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 335:2",
+        "he": "נתיבות המשפט ביאורים שלה ב",
+        "quote": "משלם שכרו משלם רק שמנכה לו מה שיש הפרש בין בא טעון לבא ריקם",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Beurim_on_Shulchan_Arukh%2C_Choshen_Mishpat.335.2"
+      },
+      {
+        "ref": "Arukh HaShulchan, Choshen Mishpat 334:8",
+        "he": "ערוך השולחן חו״מ שלד ח",
+        "quote": "והלך בטל או שלימודו היה קל יותר מכשלמד עם הבן",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Choshen_Mishpat.334.8"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Chatam Sofer CM · Vienna 5622, §1, 1b, right, the shipowner",
+        "he": "חתם סופר חו״מ · וינה תרכ״ב, א, א ע״ב, מימין, בעל הספינה",
+        "quote": "וכן הספן לא יפסיד משלו ולא יזכה במעותיו של הלה",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595773/full/max/0/default.jpg",
+        "sha256": "ba865aaed112abaeb3fdfd7455112bd897e8bd398f306001d60207fa024a4a13"
+      },
+      {
+        "en": "Chatam Sofer CM · Vienna 5622, §176, 66a, right, the opening of the wage comparison",
+        "he": "חתם סופר חו״מ · וינה תרכ״ב, קעו, סו ע״א, מימין, תחילת ההשוואה לשכר",
+        "quote": "השוכר הפועל לעשות לו מלאכה ונמצא שאין לו",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg",
+        "sha256": "63830976315f8cdec40fc1704fc756db3c3de12fe250355d0ac74a530930c3eb"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            1,
+            5
+          ]
+        ],
+        "en": "Assume the fee bought a place in this group hour and the teacher saved no time or effort, including supervision. In §176 the teacher analogy starts with work that was unavailable. In §1 Chatam Sofer denies that an unavoidable interruption itself counts as performance. Here the teacher actually gave the entire lesson. Sema distinguishes a completed errand from unworked hours. Netivot deducts for effort saved. Arukh HaShulchan requires actual idleness or easier work. On this reading of the service purchased, we infer full pay without valuing a break the teacher never got.",
+        "he": "נניח שהשכר נקבע בעד מקום בשיעור הקבוצתי הזה ולא נחסכו למלמד זמן או טורח, לרבות בהשגחה. בסימן קעו ההשוואה למלמד מתחילה כשאין מלאכה לפועל. בסימן א החתם סופר שולל את זיהוי האונס עצמו עם ביצוע המלאכה. כאן המלמד העביר את כל השיעור בפועל. הסמ״ע מבחין בין שליחות שהושלמה לשעות בטלה. הנתיבות מנכה את הטורח שנחסך. ערוך השולחן מצריך בטלה בפועל או הקלה בלימוד. לפי הגדרה זו של השירות הסקנו שכר מלא בלי לשום מנוחה שלא היתה.",
+        "texts": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "answer": "y",
+        "test": [
+          "If the parent bought personal supervision (§161), teaching the others does not deliver it. Even equal effort could then produce full pay only after assessment. Chatam Sofer never decides this combination explicitly.",
+          "אם ההורה שכר השגחה אישית (סימן קסא), הוראת האחרים אינה מספקת אותה. גם במאמץ שווה ייתכן שיוחלט על שכר מלא רק לאחר שומה. החתם סופר אינו מכריע בצירוף זה במפורש."
+        ]
+      }
+    ]
+  },
+  "eh-2-11": {
+    "sources": [
+      {
+        "ref": "Beit Meir on Shulchan Arukh, Even HaEzer 1:1",
+        "he": "בית מאיר אה״ע א א",
+        "quote": "דנקיט טעם השייך אף בזקינ'",
+        "url": "https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh%2C_Even_HaEzer.1.1"
+      },
+      {
+        "ref": "Tosafot Yeshanim on Yoma 18b:1",
+        "he": "תוספות ישנים יומא יח ע״ב א",
+        "quote": "ואם היו באין עליהן היו מוליכין אותם לעירם",
+        "url": "https://www.sefaria.org/Tosafot_Yeshanim_on_Yoma.18b.1"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume IV 82:6",
+        "he": "במראה הבזק ד פב ו",
+        "quote": "יש לומר שלא פלוג רבנן",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IV.82.6"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Jerusalem 5720 · Beit Meir EH 1, first comment, upper right · PDF 343",
+        "he": "ירושלים תש״כ · בית מאיר אה״ע א, דיבור ראשון, מימין למעלה · עמ׳ 343 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=343",
+        "quote": "טעם השייך אף בזקינה",
+        "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            1,
+            2
+          ]
+        ],
+        "en": "In the opening comment of EH 1, Beit Meir tests a reason for marriage by asking if it applies even in old age. Tosafot Yeshanim bring the women back with the travelers, avoiding separate households. Neither passage shows that Beit Meir tests the second wife’s fertility once the two households remain in different regions.",
+        "he": "בתחילת סימן א בית מאיר בוחן אם הטעם לנישואין שייך אף בזקנה. בתוספות ישנים הנשים חוזרות עם הנוסעים, כך שאין שני בתים נפרדים. אין מכאן ראיה שבית מאיר בודק אם השנייה יכולה ללדת כשהבתים נשארים בשתי מדינות.",
+        "texts": [
+          0,
+          1,
+          2
+        ],
+        "pages": [
+          0
+        ],
+        "test": [
+          "The sibling risk disappears. Yet B’Mareh HaBazak records a uniform-rule objection in another marriage safeguard involving an elderly woman. We need the scope of this particular decree.",
+          "חשש נישואי אחים מתבטל. אולם במראה הבזק מביאים סברת לא פלוג בתקנה אחרת הקשורה לנישואי זקנה. דרוש בירור היקף הגזרה המסוימת הזאת."
+        ]
+      }
+    ]
+  },
+  "eh-17-26": {
+    "sources": [
+      {
+        "ref": "Beit Shmuel 17:83",
+        "he": "בית שמואל יז פג",
+        "quote": "אבל אם אמרו ס\"מ א\"צ שראו לאלתר",
+        "url": "https://www.sefaria.org/Beit_Shmuel.17.83"
+      },
+      {
+        "ref": "Noda BiYehudah I, Even HaEzer 40:5",
+        "he": "נודע ביהודה קמא אה״ע מ ה",
+        "quote": "אבל בודאי אחר ג\"י אע\"פ שנראה להם בט\"ע דאין בו שינוי",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Even_HaEzer.40.5"
+      },
+      {
+        "ref": "Noda BiYehudah I, Even HaEzer 40:7",
+        "he": "נודע ביהודה קמא אה״ע מ ז",
+        "quote": "אפילו מכירין ורואין כל הפנים שלם ולא נשתנה כלל",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Even_HaEzer.40.7"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Jerusalem 5720 · EH 17:26, Beit Shmuel §82, center of page width, above Be’er Hetev · PDF 88",
+        "he": "ירושלים תש״כ · אה״ע יז כו, בית שמואל ס״ק פב מעל באר היטב · עמ׳ 88 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=88",
+        "quote": "ספק אם נשתהה",
+        "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      },
+      {
+        "en": "Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 206",
+        "he": "בית אפרים אה״ע א יד · תעתיק דיגיטלי, אור ברסלב, עמ׳ 206 בקובץ",
+        "url": "https://or-breslev.co.il/wp-content/uploads/%D7%A9%D7%95%D7%AA-%D7%91%D7%99%D7%AA-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%90%D7%91%D7%9F-%D7%94%D7%A2%D7%96%D7%A8-%D7%97%D7%9C%D7%A7-%D7%90-%D7%A8%D7%91%D7%99-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%96%D7%9C%D7%9E%D7%9F-%D7%9E%D7%A8%D7%92%D7%9C%D7%99%D7%95%D7%AA.pdf#page=206",
+        "quote": "לא נתברר לנו שהי' קרוש בשעה שעלה מן המים",
+        "sha256": "0f99caf17a3f6d878397465f10089b0b9ba942ffa7139c40c8cafa6a228b44c0"
+      },
+      {
+        "en": "Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 209",
+        "he": "בית אפרים אה״ע א יד · תעתיק דיגיטלי, אור ברסלב, עמ׳ 209 בקובץ",
+        "url": "https://or-breslev.co.il/wp-content/uploads/%D7%A9%D7%95%D7%AA-%D7%91%D7%99%D7%AA-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%90%D7%91%D7%9F-%D7%94%D7%A2%D7%96%D7%A8-%D7%97%D7%9C%D7%A7-%D7%90-%D7%A8%D7%91%D7%99-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%96%D7%9C%D7%9E%D7%9F-%D7%9E%D7%A8%D7%92%D7%9C%D7%99%D7%95%D7%AA.pdf#page=209",
+        "quote": "דאז הו״ל כספק אשתהי",
+        "sha256": "0f99caf17a3f6d878397465f10089b0b9ba942ffa7139c40c8cafa6a228b44c0"
+      },
+      {
+        "en": "Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 209",
+        "he": "בית אפרים אה״ע א יד · תעתיק דיגיטלי, אור ברסלב, עמ׳ 209 בקובץ",
+        "url": "https://or-breslev.co.il/wp-content/uploads/%D7%A9%D7%95%D7%AA-%D7%91%D7%99%D7%AA-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%90%D7%91%D7%9F-%D7%94%D7%A2%D7%96%D7%A8-%D7%97%D7%9C%D7%A7-%D7%90-%D7%A8%D7%91%D7%99-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-%D7%96%D7%9C%D7%9E%D7%9F-%D7%9E%D7%A8%D7%92%D7%9C%D7%99%D7%95%D7%AA.pdf#page=209",
+        "quote": "שהעידו בבירור שלא היה נפוח",
+        "sha256": "0f99caf17a3f6d878397465f10089b0b9ba942ffa7139c40c8cafa6a228b44c0"
+      },
+      {
+        "en": "Jerusalem 5720 · Beit Shmuel EH 17:82, 42a, upper left, continuation · PDF 89",
+        "he": "ירושלים תש״כ · בית שמואל אה״ע יז פב, מב ע״א למעלה משמאל, המשך · עמ׳ 89 בקובץ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8.pdf#page=89",
+        "quote": "מודים כאן דאזלינן לחומר׳ משום אחר השעה מתקלקל",
+        "sha256": "317b5265a63559b4b500426d065f729d16f4f40b2e8ae77d5d83ff69e070f285"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            3
+          ]
+        ],
+        "en": "We read Beit Shmuel’s frost exception through the Mas’at Binyamin he cites. Beit Ephraim §14 applies that argument to a delay after recovery. Ice observed after transport cannot establish when freezing began. He treats uncertainty about ice at recovery as a doubtful delay. Beit Shmuel §82 treats doubtful delay strictly. Combining these readings, with no independent marks under §83, we infer that frost and ice seen the next morning alone do not suffice. Noda BiYehudah also distinguishes looking unchanged from proof of timing.",
+        "he": "אנו קוראים את חריג הקור של הבית שמואל על פי המשאת בנימין שהוא מביא. בית אפרים בסימן יד מחיל את הסברה על שהייה אחרי הוצאה מהמים. הקרח שנצפה לאחר ההעברה אינו מוכיח מתי החלה הקפיאה. הוא מדמה ספק קפיאה בשעת ההוצאה לספק שהייה. הבית שמואל מחמיר בספק שהייה בס״ק פב. בצירוף שתי הקריאות ובלי סימנים עצמאיים כבס״ק פג הסקנו שאין די בקור ובקרח שנראה למחרת בבוקר. גם הנודע ביהודה מבחין בין מראה שלא השתנה לראיית הזמן.",
+        "texts": [
+          0,
+          1,
+          2
+        ],
+        "pages": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "test": [
+          "Beit Ephraim ultimately allows reliance with corroboration, including explicit testimony of no swelling. The hypothetical offers only cold and later ice. The timing extension is ours.",
+          "בית אפרים מצרף לבסוף ראיות נוספות, ובהן עדות מפורשת שלא הייתה נפיחות. כאן נתונים רק הקור והקרח שנראה למחרת. החלת מבחן הזמן היא הסקה שלנו."
+        ],
+        "answer": "n"
+      }
+    ]
+  },
+  "eh-22-8": {
+    "sources": [
+      {
+        "ref": "Rashi on Kiddushin 81a:7:1",
+        "he": "רש״י קידושין פא ע״א ז א",
+        "quote": "דמסתפי מבעל השתא אתי",
+        "url": "https://www.sefaria.org/Rashi_on_Kiddushin.81a.7.1"
+      },
+      {
+        "ref": "Beit Shmuel 22:22",
+        "he": "בית שמואל כב כב",
+        "quote": "בכל עת תבא אליו ושייך לומר היא משמרתו",
+        "url": "https://www.sefaria.org/Beit_Shmuel.22.22"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume VII 93:21",
+        "he": "במראה הבזק ז צג כא",
+        "quote": "ותגיע לדירה לעתים בלא התראה מוקדמת",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_VII.93.21"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume V 111:12",
+        "he": "במראה הבזק ה קיא יב",
+        "quote": "משמע ששומר מהני גם בנכנס ויוצא",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_V.111.12"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Beit Shmuel · Dyhernfurth 1689, EH 22, gloss 10, right column · HebrewBooks 8454, p. 59",
+        "he": "בית שמואל · דיהרנפורט תמ״ט, אה״ע כב ס״ק י, טור ימני · היברובוקס 8454, עמ׳ 59",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_8454_59.pdf",
+        "quote": "היינו כשיטת תוס׳ דליכא איסור",
+        "sha256": "47ab402106f6c7f0779e73142f517491d22a0b59ce71a208f4a0194044ae8def"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            1
+          ]
+        ],
+        "en": "The early Beit Shmuel prints the Tosafot reading in gloss 10, numbered 12 in later editions. Rashi fears an immediate return. In the school case Beit Shmuel allows for a wife’s unexpected visit, a mechanism B’Mareh HaBazak also uses for supervision. That argument depends on access to a known place.",
+        "he": "בבית שמואל בדפוס הראשון קריאת התוספות מופיעה בס״ק י, לעומת יב בדפוסים מאוחרים. רש״י חושש לבוא הבעל מיד. בבית הספר בית שמואל דן באפשרות שהאישה תבוא במפתיע. גם במראה הבזק משתמשים באפשרות זאת לשמירה. טעם זה תלוי בגישה למקום ידוע.",
+        "texts": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "pages": [
+          0
+        ],
+        "test": [
+          "The school example concerns a wife guarding her husband. Tosafot reject Rashi’s result, but the text does not say whether they also reject his explanation.",
+          "דוגמת בית הספר עוסקת באישה המשמרת את בעלה. תוספות חולקים על מסקנת רש״י בלי להבהיר אם חלקו גם על טעמו."
+        ]
+      }
+    ]
+  },
+  "eh-64-3": {
+    "sources": [
+      {
+        "ref": "Ritva on Ketubot 5a:1",
+        "he": "ריטב״א כתובות ה ע״א א",
+        "quote": "משום דשחיטה דבר קל ולא דכור",
+        "url": "https://www.sefaria.org/Ritva_on_Ketubot.5a.1"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura II 4:132:1",
+        "he": "שואל ומשיב מהדורה תניינא ד קלב א",
+        "quote": "לא טרחנא וכנסנא בלא סעודה כל שהיא מסכמת",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.132.1"
+      },
+      {
+        "ref": "Rashi on Ketubot 5a:4:1",
+        "he": "רש״י כתובות ה ע״א ד א",
+        "quote": "שיהא טרוד וישכח שהוא שבת",
+        "url": "https://www.sefaria.org/Rashi_on_Ketubot.5a.4.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Shita Mekubetzet · Jerusalem 1952, Ketubot 5a, 24a, left, students of Rabbeinu Yonah · HebrewBooks 14108, p. 46",
+        "he": "שיטה מקובצת · ירושלים תשי״ב, כתובות ה ע״א, כד ע״א משמאל, תלמידי רבנו יונה · היברובוקס 14108, עמ׳ 46",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_14108_46.pdf",
+        "quote": "האיך אפשר דבע״ש יהיה מותר ובמוצאי שבת יהא אסור",
+        "sha256": "1c096715c6cbc2efca38d1c051fef068aabc8c82cfc9aeabfa5a4874dc8b668a"
+      },
+      {
+        "en": "Shita Mekubetzet · Jerusalem 1952, Ketubot 5a, 24a, left, reason for the decree · HebrewBooks 14108, p. 46",
+        "he": "שיטה מקובצת · ירושלים תשי״ב, כתובות ה ע״א, כד ע״א משמאל, טעם הגזרה · היברובוקס 14108, עמ׳ 46",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_14108_46.pdf",
+        "quote": "אף על פי שיתקן בע״ש לא יגמור התיקון",
+        "sha256": "1c096715c6cbc2efca38d1c051fef068aabc8c82cfc9aeabfa5a4874dc8b668a"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            3
+          ]
+        ],
+        "en": "We read the students’ decree by night of the week. In print they ask how Friday can be allowed and Saturday night barred. The expectation of unfinished work explains that distinction in advance. Here the feast still awaits serving. On 3a they expressly credit prior preparation for a different rule. Here we infer that individual preparation leaves the Saturday-night restriction in force. Rashi and Ritva explain how easily distraction could lead to slaughter.",
+        "he": "אנו קוראים את גזרת התלמידים לפי הלילה בשבוע. בדפוס הם שואלים איך ייתכן להתיר בליל שבת ולאסור במוצאי שבת. ההנחה שיותיר מלאכה מסבירה את ההבדל מראש. כאן הסעודה טרם הוגשה. בדף ג הם מתחשבים במפורש בהכנה מראש לדין אחר. כאן אנו מסיקים שהכנה פרטית אינה מבטלת את האיסור במוצאי שבת. רש״י והריטב״א מסבירים כיצד הטרדה עלולה להביא בקלות לשחיטה.",
+        "texts": [
+          0,
+          1,
+          2
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "test": [
+          "An individual-risk reading would allow a fully prepared meal. Shoel uMeshiv considers dispensing with a meal by consent. That is a different case and the students never specify this exception.",
+          "לפי קריאה התלויה בחשש הפרטי היה מקום להתיר בסעודה מוכנה לגמרי. שואל ומשיב דן בוויתור בהסכמה על הסעודה עצמה. זה מקרה אחר, והתלמידים אינם מפרשים חריג להכנה מראש."
+        ],
+        "answer": "n"
+      }
+    ]
+  },
+  "eh-119-7": {
+    "sources": [
+      {
+        "ref": "Tosafot on Ketubot 28a:1:1",
+        "he": "תוספות כתובות כח ע״א א א",
+        "quote": "כדי שכונה דהיינו ג' בתים",
+        "url": "https://www.sefaria.org/Tosafot_on_Ketubot.28a.1.1"
+      },
+      {
+        "ref": "Tosafot on Ketubot 28a:1:2",
+        "he": "תוספות כתובות כח ע״א א ב",
+        "quote": "לפי שאין בני אדם מצוין שם ורגיל יותר לבא אצלה",
+        "url": "https://www.sefaria.org/Tosafot_on_Ketubot.28a.1.2"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part II 37:1",
+        "he": "תרומת הדשן פסקים וכתבים לז",
+        "quote": "אלא בנתגרשה מן הנישואין שלבו גס בה",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_II.37.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "Terumat HaDeshen · Venice 1519, index to §243, lower right · HebrewBooks 11932, p. 118",
+        "he": "תרומת הדשן · ונציה רע״ט, מפתח לסימן רמג מימין למטה · היברובוקס 11932, עמ׳ 118",
+        "url": "https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_11932_118.pdf",
+        "quote": "בעיר קטנה ואין שום יהודים אחרים דרים שם",
+        "sha256": "d3a22561328c2f5c1b1d57a2c3b4c54207d66ba30b5a227bd4cde8e5d0557d6a"
+      }
+    ],
+    "notes": [
+      {
+        "cells": [
+          [
+            0,
+            3
+          ]
+        ],
+        "en": "The Venice index highlights two Jewish households and entry into the other home. Tosafot distinguish the distance standard from the small-village exception based on likely visits. Terumat HaDeshen’s separate ruling on witnesses to seclusion already presumes familiarity after marriage. Suspicion adds a fact beyond that ordinary familiarity.",
+        "he": "המפתח בדפוס ונציה מבליט את מיעוט היהודים ואת הכניסה לבית האחר. תוספות מבחינים בין שיעור המרחק לחריג בכפר קטן המבוסס על תדירות הביקורים. בפסקים וכתבים תרומת הדשן מניח לעניין עדי ייחוד שלבו גס בגרושתו מן הנישואין. חשד מוסיף פרט על הקִרבה הרגילה הזאת.",
+        "texts": [
+          0,
+          1,
+          2
+        ],
+        "pages": [
+          0
+        ],
+        "test": [
+          "If distance alone controlled, permission would persist. If suspicion indicated more frequent contact, the village rationale might apply. The index records no test for suspicion.",
+          "אם המרחק לבדו קובע, ההיתר יעמוד בעינו. אם החשד מעיד על קשר תכוף יותר, ייתכן שיחול טעם הכפר. במפתח אין מבחן לחשד."
+        ]
+      }
+    ]
+  }
+}

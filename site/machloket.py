@@ -21,6 +21,7 @@ REVIEWS = (
     ("deeper", "deeper", "furtherReview", "Further review"),
     ("third", "third", "thirdReview", "Third review"),
     ("fourth", "fourth", "fourthReview", "Fourth review"),
+    ("fifth", "fifth", "fifthReview", "Fifth review"),
 )
 
 
@@ -75,7 +76,7 @@ def review_answers(key, model, audit, layer="audit"):
                 and re.fullmatch(r"https://www\.sefaria\.org/[A-Za-z0-9_%.,()'-]+", s["url"])):
             raise ValueError(f"Malformed citation at {key}")
     for note in audit["notes"]:
-        if layer == "fourth" and (len(note["cells"]) != 1 or not bilingual(note.get("test"))):
+        if layer in ("fourth", "fifth") and (len(note["cells"]) != 1 or not bilingual(note.get("test"))):
             raise ValueError(f"Expected an individual answer and bilingual test at {key}")
         answer = note.get("answer", "?")
         if not (note["cells"] and note["texts"] and note["pages"] and answer in ANSWERS
@@ -95,6 +96,8 @@ def review_answers(key, model, audit, layer="audit"):
 def review_lean(audit, rules, theorem, title):
     """Keep the source of each inference and its exact checks in the download."""
     lines = ["", f"-- {title}. Checks use current answers. Inferences for study only."]
+    if supplement := audit.get("supplement"):
+        lines += ["-- " + supplement[field] for field in ("en", "he", "quote", "url")]
     checks = []
     for note in audit["notes"]:
         lines += ["-- " + note["en"], "-- " + note["he"]]
@@ -139,11 +142,22 @@ def lean_case(key, case, review):
     for _, field, theorem, title in REVIEWS:
         if field in case:
             lines += review_lean(case[field], case["rules"], theorem, title)
+    # Compare hypothetical completions without adding a view or changing the table.
+    for j, (_, _, table) in enumerate(case["rules"]):
+        for i, value in enumerate(table):
+            if value != "?":
+                continue
+            other = {r[2][i] for k, r in enumerate(case["rules"]) if k != j}
+            lines += ["", "-- Hypothetical completions only. Does this row contain opposing answers?",
+                      f"theorem openEffect_{j}_{i} :",
+                      f"    (run {i})[{j}]? = some .unknown ∧",
+                      f"    opposition ((run {i}).set {j} .yes) = {str('n' in other).lower()} ∧",
+                      f"    opposition ((run {i}).set {j} .no) = {str('y' in other).lower()} := by decide"]
     lines += ["", f"theorem checked : certificate {width} run", "    [" + ",\n     ".join(rows) + "]",
               f"    {str(case['split']).lower()} {case['nearest']} = true := by decide",
               "", f"end {ns}", ""]
     # Alternative readings stay outside the attributed position table.
-    supplement = {"cm-334-4": "Teacher", "yd-87-3": "Almonds", "oc-587-2": "Shofar"}.get(key)
+    supplement = {"cm-334-4": "Teacher", "cm-67-20": "Prozbul", "yd-87-3": "Almonds", "oc-587-2": "Shofar"}.get(key)
     if supplement:
         lines.append((MODELS / (supplement + ".lean.inc")).read_text())
     return "\n".join(lines)
