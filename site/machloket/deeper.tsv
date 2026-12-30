@@ -1,0 +1,81 @@
+id	position	ref	category	lookup	edition	license	sha256
+oc-587-2	0	Mishnah Berurah 587:7	Commentary	v3/Mishnah_Berurah.587	On Your Way	Public Domain	f9e5baabffe3a2060b2473f7ca0c3eccc817c7e15363fbbcaae03e0ae0638550
+oc-587-2	1	Mishnah Berurah 587:14	Commentary	v3/Mishnah_Berurah.587	On Your Way	Public Domain	b48aeccefcb4afb7f424d00addbc9c8639b37b54d4b220a473e53d9c78f248a0
+oc-587-2	2	Biur Halacha 587:1:2	Commentary	v3/Biur_Halacha.587	Biur Halacha	Public Domain	dd9fb76ebd8564df4da5f399ab40eeb5f8c44d8204382ae4c3d7bf555c3642d5
+oc-587-2	3	Turei Zahav on Shulchan Arukh, Orach Chayim 587:3	Commentary	Shulchan_Arukh,_Orach_Chayim.587	Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893	Public Domain	967abdeecc14466aeef316b0fa319282d205e934958da09ff2c4c842303baee2
+oc-587-2	4	Mishpetei Uziel, Volume IX, Orach Chayim 2:38	Responsa	v3/Mishpetei_Uziel,_Volume_IX,_Orach_Chayim.2	Mishpetei Uziel, Jerusalem, 1995-2005	CC-BY-NC	ff2898fc6fb5024f27bdde7fde307de29ff4e2015347099ddf90afa71a2176c2
+yd-84-12	0	Teshuvot haRashba Meyuchas LehaRamban 171:2	Responsa	v3/Teshuvot_haRashba_Meyuchas_LehaRamban.171	Warsaw 1883	Public Domain	51770de222adabaf1b74b8e9f8ad7359ba9db3d254a23bcf4aba0362f5ff8938
+yd-84-12	1	Kereti on Shulchan Arukh, Yoreh De'ah 84:20	Commentary	Shulchan_Arukh,_Yoreh_De'ah.84	Kereti u'Peleti, Warsaw, 1878	Public Domain	3bc795efcf1c857bf5178c07f6bb840bfe950e8b3790985f963dba7d84a6b25b
+yd-84-12	2	Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 84:27	Commentary	Shulchan_Arukh,_Yoreh_De'ah.84	Torat Emet 357	CC-BY-NC	1fa3336cdd1f3aefd28cc5a54f7cdacf7ac579a54ad4d1975fc9d3c0ed33d92c
+yd-87-3	0	Darkhei Moshe, Yoreh De'ah 66:9:1	Commentary	Tur,_Yoreh_De'ah.66	Tur Yoreh Deah, Vilna, 1923	Public Domain	86d3dd552f3f9ac7678c6aec055d009e365047134ade112e44dc6345c330f418
+yd-87-3	1	Rashi on Keritot 21b:17:1	Commentary	Keritot.21b	Vilna Edition	Public Domain	05a30b12becfe30aeb4d390f03347f8d2cdaa98c885a639227a24ff6f9eaf69a
+yd-87-3	2	Mishpetei Uziel, Volume I, Orach Chayim 17:7	Responsa	Keritot.21b	Mishpetei Uziel, Jerusalem, 1995-2005	CC-BY-NC	ad2759e2969eeb4afdfa1b7d4c2a5f849525d2b9a829f5367951b07075c84f7f
+yd-87-3	3	Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 87:6	Commentary	Shulchan_Arukh,_Yoreh_De'ah.87.3	Torat Emet 357	CC-BY-NC	1cfe130dcf808c3f31230a20be4fcba44e8f4e9b525708e98f15adaa2df91ef4
+yd-87-3	4	Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 87:10	Commentary	Shulchan_Arukh,_Yoreh_De'ah.87.3	Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888	Public Domain	af73f1b32a314caa3cedeae4cde037e5c7356c114d2dae8a10b5f56f015731a2
+yd-94-1	0	Prisha, Yoreh De'ah 94:2:1	Commentary	Tur,_Yoreh_De'ah.94	Tur Yoreh Deah, Vilna, 1923	Public Domain	9476efa0dd2efcda0f8d64a6cead624e1c22ba60065e24dea32bcfdbce4783a4
+yd-94-1	1	Magen Avraham 451:5	Commentary	Shulchan_Arukh,_Orach_Chayim.451.3	Magen Avraham	Public Domain	db9b5f8c0fdeda8b062d73788f52d80fcb4f08f4990d8b1419047157cd9e3386
+yd-94-1	2	Siftei Kohen on Shulchan Arukh, Yoreh De'ah 94:28:1	Quoting Commentary	Shulchan_Arukh,_Yoreh_De'ah.94.1	Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888	Public Domain	c646e9ef6d72d5951f0cfa67cd41873cc9c4e9936ae026caf1994a0104125dec
+yd-94-1	3	Teshuvot Rabbi Akiva Eiger 26:1	Responsa	Zevachim.96b	Warsaw, 1901	Public Domain	b62e5bfbafe366bbf682bf95b2ba1f97d66ed4859556a95fc31a10f809aa449d
+yd-94-1	4	Teshuvot HaRadbaz Volume 6 2308:1	Responsa	v3/Teshuvot_HaRadbaz_Volume_6.2308	Teshuvot HaRadbaz, Warsaw 1882	Public Domain	571ac8cc7c82f3b033769ab0db93308dd1c23c99b41766095a207a92bfed3cc2
+yd-201-71	0	Rashash on Ketubot 15a:3	Commentary	Ketubot.15a	Vilna Edition	Public Domain	7d99ccdb0c84f191a5b940f102ecd852375b7713c432c3bf3b78f67f4a527069
+yd-201-71	1	Sheilat Yaavetz, Volume I 60:5	Responsa	Mishnah_Tahorot.6	Sheilat Yaavetz, Altona, 1738-1759	unknown	0f5a426e244361551244acb430bfbb2b62122d2fb0b77d2d7eb0d2bdd9440546
+yd-201-71	2	Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:5	Commentary	Shulchan_Arukh,_Yoreh_De'ah.110	Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888	Public Domain	725d673aa75efd6bffd2542f18882053a9f71a72a87fc6a2336c1e0a3c445751
+yd-201-71	3	Turei Zahav on Shulchan Arukh, Orach Chayim 439:1	Commentary	v3/Turei_Zahav_on_Shulchan_Arukh,_Orach_Chayim.439	Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893	Public Domain	e15839a1580858ce910ebd943e9c39f85b835b13381e25688d738cc72492c689
+yd-201-71	4	Noda BiYehudah II, Orach Chaim 45:4	Responsa	Mishnah_Mikvaot.2.2	Noda Bi-Yehudah Part II; Warsaw, 1880	Public Domain	ef77714a924da05becba6b7d4c68a188d649c7827e724535454116cc323d431c
+yd-201-71	5	Mishneh LaMelech on Mishneh Torah, Immersion Pools 10:7:1	Quoting Commentary	Mishnah_Mikvaot.2	Warsaw, 1881	Public Domain	632a048e5b9ba97cf3e8906aa500c0edc82bd2bd9549ce111a9b88ad2fe598dd
+yd-201-71	6	Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 2:10:1	Commentary	v3/Mishneh_LaMelech_on_Mishneh_Torah,_Leavened_and_Unleavened_Bread.2	Warsaw, 1881	Public Domain	c9ea8b8be729e59e6832205c20be66d13b7e13e5bb9fc049f52fd79e2bbb90c1
+yd-201-71	7	Teshuvot HaRadbaz Volume 6 2171:2	Responsa	Mishneh_Torah,_Other_Sources_of_Defilement.19	Teshuvot HaRadbaz, Warsaw 1882	Public Domain	9acf29219aefcd851125db9ce32ce8dca316f03bff7bd1d0dbd91b7c1880376d
+yd-331-89	0	Rambam on Mishnah Maasrot 3:8:1	Commentary	Mishnah_Maasrot.3.8	Vilna Edition	Public Domain	9003bddf61cf36725c8f08aa0dfdf1f1d127962b2734528e3540c9629fb351a7
+yd-331-89	1	Yachin on Mishnah Maasrot 3:40:1	Commentary	Mishnah_Maasrot.3.6	Mishnah, ed. Romm, Vilna 1913	Public Domain	c9432cbf41e2c2f4528ade63255889191facb70dda39b44b12a6278cf722abef
+yd-331-89	2	Tosafot on Eruvin 77b:8:1	Commentary	Eruvin.77b	Vilna Edition	Public Domain	9413b1d1e2753ed3eb32486d3cc0f2a2b0c8cc825057d98252a6919ce1077ffe
+yd-331-89	3	Noda BiYehudah II, Orach Chaim 40:6	Responsa	Eruvin.78b	Noda Bi-Yehudah Part II; Warsaw, 1880	Public Domain	7e7ed24d4cba417ef59f18e565cd6cff783666970240ac2e0740c7e573d5fe12
+yd-331-89	4	Rashi on Eruvin 77b:9:1	Commentary	Eruvin.77b	Vilna Edition	Public Domain	7ae77dcefc24f7674193efe00f77fa01c8bfea060d3e24615c2d3a1fe2a08e55
+cm-67-20	0	Beit Yosef, Choshen Mishpat 67:22:1	Commentary	v3/Beit_Yosef,_Choshen_Mishpat.67	Tur Choshen Mishpat: Vilna, 1923	Public Domain	df9320f8f04a6244c9b68131be070aaeb5958b0bfbcb839481bed69601c1dbe5
+cm-67-20	1	Sirilio on Jerusalem Talmud Sheviit 10:2:4:1	Commentary	Jerusalem_Talmud_Sheviit.10.2	Jerusalem, 1934-1967	unknown	62f5ef998dcc4a928168876d8842c1c1886b73a9dfb8716bdc9a5c8bed719a68
+cm-67-20	2	Penei Moshe on Jerusalem Talmud Sheviit 10:2:4:1	Commentary	Jerusalem_Talmud_Sheviit.10.2	Piotrków, 1898-1900	Public Domain	b182e3537914bd306be97bbd9d84497be5f318a20443943860b3b0af6c6217a6
+cm-67-20	3	Mareh HaPanim on Jerusalem Talmud Sheviit 10:2:4:1	Commentary	Jerusalem_Talmud_Sheviit.10.2	Piotrków, 1898-1900	Public Domain	5103e9c53b21474be371913ab47496be1ac197b87498ce646b6d7c050359848d
+cm-67-20	4	Korban Netanel on Gittin 72:3	Quoting Commentary	Jerusalem_Talmud_Sheviit.10.2	Vilna Edition	Public Domain	f3a05d7ae439ee648fead9a80a583483899d38a3e2a7193f414a939b08a7340d
+cm-67-20	5	Teshuvot HaRan 77:4	Responsa	v3/Teshuvot_HaRan.77	Warsaw, 1882	Public Domain	5eb18400c258d69f9af06eac80aca6f76da9fc83a2833827be60beadde308f3c
+cm-67-20	6	Tosafot on Gittin 71a:5:2	Commentary	Gittin.71a	Vilna Edition	Public Domain	965ec5ee0f3dcc17d0f55f7fa7d10f6ab90e2b49ad04011c367b6896d78751ee
+cm-67-20	7	Responsa Chatam Sofer, Even HaEzer 1:44:9	Responsa	Gittin.71a	Pressburg, 1855-1864	Public Domain	5c7b3d8cc8e3b1b601f7bac76f5311627f2cbd9aad548bd4e03cc3bf631aff8a
+cm-209-2	0	Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 209:2	Commentary	Shulchan_Arukh,_Choshen_Mishpat.209.2	Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898	Public Domain	608d38564a396203c099af42c7f9030ad19878d0df2b93e811fc531f0f53496f
+cm-209-2	1	B'Mareh HaBazak Volume X 23:6	Responsa	Shulchan_Arukh,_Choshen_Mishpat.209.2	Machon Eretz Hemdah -- Vol. 10	unknown	872021e820231dfe98eddd9c70838d6698106a67ce747b30c820069286056fdd
+cm-209-2	2	Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 12:9	Quoting Commentary	Shulchan_Arukh,_Choshen_Mishpat.200.7	Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898	Public Domain	7c1e90748f4d26e63f207c79a44b95734354a5a1cf6c22ed8f1ccbad41424cf6
+cm-312-7	0	Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 316:2	Commentary	Shulchan_Arukh,_Choshen_Mishpat.316.1	Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898	Public Domain	01a41411b68f9209da8934f340e524c6c4522f6f15a533205bbaf801436e306a
+cm-312-7	1	Arukh HaShulchan, Choshen Mishpat 316:5	Halakhah	v3/Arukh_HaShulchan,_Choshen_Mishpat.316	Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29	Public Domain	414ea9376a1e46319f7fca1d03f257e22374341810bd64abcdad76fe5593be8c
+cm-312-7	2	Teshuvot HaRadbaz Volume 1 139:2	Responsa	v3/Teshuvot_HaRadbaz_Volume_1.139	Teshuvot HaRadbaz, Warsaw 1882	Public Domain	87744dfcd4ebacc1ad98d6cff7e1809df6d2c7e94cca7c1324585ca853ec5b1f
+cm-321-1	0	Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 321:1	Commentary	Shulchan_Arukh,_Choshen_Mishpat.321.1	Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898	Public Domain	188f09af0d07ef2be45f908d30ddda132747db7d9a8a48422bd54675ddda1b0d
+cm-321-1	1	Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 321:1	Commentary	Shulchan_Arukh,_Choshen_Mishpat.321.1	Torat Emet 357	CC-BY-NC	03d47d6296b4e4617670e40b8a0697bf42924e369fd133ec1834f32cc90c4fe0
+cm-321-1	2	Rashba on Bava Metzia 103b:1	Commentary	Bava_Metzia.103b	Gerlitz edition, published by Oraita	Public Domain	0be0b495f4d1f5df7ef863a6726de0486e6ad75ca4a564f49332c3eefda55123
+cm-321-1	3	Teshuvot HaRivash 426:4	Responsa	v3/Teshuvot_HaRivash.426	Rivash Responsa, Vilna, 1879	Public Domain	ed3b12bb7e84d94e7221ebce7230477c98279cc152b55fcb0324754815d3de29
+cm-334-4	0	Tur, Choshen Mishpat 334:5	Halakhah	v3/Tur,_Choshen_Mishpat.334	Choshen Mishpat, Vilna, 1923	Public Domain	8c4911bf8a2b3929818c746f58459012218cce1cca22f653ffc268204394f8ca
+cm-334-4	1	Tur, Choshen Mishpat 334:6	Halakhah	v3/Tur,_Choshen_Mishpat.334	Choshen Mishpat, Vilna, 1923	Public Domain	40af1f31f4da3c616bf811ff428b13c72dbc558446f91ffe47153e35d752ecad
+cm-334-4	2	Prisha, Choshen Mishpat 334:6:1	Commentary	v3/Prisha,_Choshen_Mishpat.334	Tur Choshen Mishpat: Vilna, 1923	Public Domain	20f768e0b41fc7c61d571fb5a0fefb405c0ffcc8ce82f2e7a609045ae8ee38bc
+cm-334-4	3	Drisha, Choshen Mishpat 334:6:1	Commentary	v3/Drisha,_Choshen_Mishpat.334	Tur Choshen Mishpat: Vilna, 1923	Public Domain	3a0c6dfda23d2d631e58b7b69a1324618e2c30d43d50e59a7b06da0d8d886893
+cm-334-4	4	Teshuvot Maharam, Lemberg Edition 157:3	Responsa	Bava_Metzia.77a	Teshuvot Maharam bar Barukh, Lemberg, 1860	Public Domain	aa3cfd441a57d58ef2852598e81e5814b4cbf35a36925d84df98e5e53b54b415
+cm-334-4	5	Teshuvot Maharam, Cremona Edition 2:1	Responsa	Bava_Metzia.77a	Sefer She'elot uTeshuvot, Kremonah, 1557	Public Domain	d2b4054ff35f7055528a4fe19844361b27cfe064273ed8a7ac089565691f26d0
+cm-334-4	6	Responsa Chatam Sofer, Choshen Mishpat 161:7	Responsa	v3/Responsa_Chatam_Sofer,_Choshen_Mishpat.161	Pressburg, 1855-1864	Public Domain	57e6340e5cef718226852622082d033075d6cf14b9d7333a150ca921a8e19ad1
+eh-2-11	0	Meiri on Yoma 18b:1	Commentary	Yoma.18b	Meiri on Shas	unknown	54c0f32e1cc03b6a388a80a04b499c03f7827b9429624a6d08812b0fb60b8ff5
+eh-2-11	1	Teshuvot HaRosh 43:7:2	Responsa	Yoma.18b	She'elot u'Teshuvot haRosh, Vilna, 1881	Public Domain	62a1115bf0c28ef57d35662e0a6d5a9e733674fb25174cb4d45bfe9985c40bce
+eh-2-11	2	Chiddushei Hilkhot Niddah on Shulchan Arukh, Yoreh De'ah 192:1	Commentary	v3/Chiddushei_Hilkhot_Niddah_on_Shulchan_Arukh,_Yoreh_De'ah.192	Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888	Public Domain	bbe785f649eff8b9f5e613f5123c86dba18a2b1689667826c10d3c2dfe0b02b3
+eh-2-11	3	Beit Shmuel 2:23	Commentary	Shulchan_Arukh,_Even_HaEzer.2.11	Vilna, 1876	Public Domain	8f58b8b9b3518ab7c1aa19bcd013230d8d9ed4dfb26ed7f4818125ba34d5eb01
+eh-17-26	0	Beit Shmuel 17:84	Commentary	v3/Beit_Shmuel.17	Vilna, 1876	Public Domain	987aa4c4020ba270079ae2bf2c7cc9ab9735398bc37fb6e46717c84e9d07da70
+eh-17-26	1	Beit Shmuel 17:86	Commentary	v3/Beit_Shmuel.17	Vilna, 1876	Public Domain	6015d4ca46308a86451d11947fea9f4a3ec5f9af1b976127e90373959fb7164b
+eh-17-26	2	Teshuvot HaRivash 377:5	Responsa	v3/Teshuvot_HaRivash.377	Rivash Responsa, Vilna, 1879	Public Domain	865b58e49d7475d1cc7476be06a6f67e52587f49cc1ffee657dd1a03fb093fec
+eh-17-26	3	Responsa Chatam Sofer, Even HaEzer 1:73:17	Responsa	v3/Responsa_Chatam_Sofer,_Even_HaEzer.1.73	Pressburg, 1855-1864	Public Domain	52e79f7351f7d6651c7911d7646025d47040aaf9e26a7b9093d66a11f0a7dfe7
+eh-17-26	4	Arukh HaShulchan, Even HaEzer 17:197	Halakhah	v3/Arukh_HaShulchan,_Even_HaEzer.17	Aruch HaShulchan, Vilna 1923-29	Public Domain	ea8561f2f699b8f7a978f2e54775ae44dbb5959c82c2fe29dca59f1bf72da222
+eh-22-8	0	Chokhmat Adam 126:6	Halakhah	v3/Chokhmat_Adam.126	Hokhmat Adam, Vilna, 1844	Public Domain	a46386db202e46646513084c5d09e13ecd8b2d50a6957c6ef44de3ec784898be
+eh-22-8	1	Teshuvot HaRadbaz Volume 3 919:2	Responsa	v3/Teshuvot_HaRadbaz_Volume_3.919	Teshuvot HaRadbaz, Warsaw 1882	Public Domain	74a6fb7d130997373fd4808b8ccbe4dd9bd9c02f1a221164aa55190769756886
+eh-22-8	2	B'Mareh HaBazak Volume V 111:13	Responsa	v3/B'Mareh_HaBazak_Volume_V.111	B'Mareh HaBazak Machon Eretz Hemdah -- Vol. 5	CC-BY	8599ba545a9a8cc378598560f1a8d2fcff5a040098a1c125445fbd6c25fbdb57
+eh-22-8	3	Chelkat Mechokek 22:12	Commentary	Shulchan_Arukh,_Even_HaEzer.22.8	Vilna, 1876	Public Domain	f867b250b247397896379a95bd9c1cc6e9da3f3b6424428b9b6c8683241d439c
+eh-22-8	4	Bach, Even HaEzer 22:10:1	Commentary	v3/Bach,_Even_HaEzer.22	Tur Even HaEzer, Vilna, 1923	Public Domain	825ff9df7e56342c2e1a72b1b48c6388d6b423b83791ad92b4853d76f1088f59
+eh-64-3	0	Shita Mekubetzet on Ketubot 3a:19	Talmud	v3/Shita_Mekubetzet_on_Ketubot.3a	Shita Mekubetzet on Ketubot	unknown	bfca6a3c30d74a826bd0fda4a3bbad6534d567f48815fa774541a9e06259f2f8
+eh-64-3	1	Yam shel Shelomoh on Ketubot 1:7:1	Talmud	v3/Yam_shel_Shelomoh_on_Ketubot.1.7	Shtettin, 1861	-	7ddcb71dd46c428c1e3103eed16960bd7b1d2109830288c3979f8e5b6225cc9f
+eh-64-3	2	Penei Yehoshua on Ketubot 5a:3	Talmud	v3/Penei_Yehoshua_on_Ketubot.5a	Penei Yehoshua, Warsaw 1861	Public Domain	3f7a1b6e13b7af2003e73ee9879f74e2901f88b90aa54fdf13e9e02664ab6e6f
+eh-64-3	3	Mishpetei Uziel, Volume IX, Yoreh De'ah 30:12	Responsa	v3/Mishpetei_Uziel,_Volume_IX,_Yoreh_De'ah.30	Mishpetei Uziel, Jerusalem, 1995-2005	CC-BY-NC	de52927196bd0757588d53aa9acc1d80bff53b8be0aaa6a6d2c89685729d1b61
+eh-64-3	4	Arukh HaShulchan, Even HaEzer 64:7	Halakhah	v3/Arukh_HaShulchan,_Even_HaEzer.64	Aruch HaShulchan, Vilna 1923-29	Public Domain	f32ea275285e0c14c29d24e6354cf04a4692d88a9ffcffcb795de5e625a5e288
+eh-64-3	5	Shita Mekubetzet on Ketubot 5a:4	Commentary	Ketubot.5a	Shita Mekubetzet on Ketubot	unknown	c4c71817c7e5ddf19b56b80f6b943acc3aac4cd949714274b39b44e06bc434af
+eh-119-7	0	Terumat HaDeshen, Part I 244:2	Responsa	v3/Terumat_HaDeshen,_Part_I.244	Warsaw 1882	Public Domain	e4c90d569a9511e86d523aa909033287d5e5b21cc6cfc8398036ec59bfb1f278
+eh-119-7	1	Beit Yosef, Even HaEzer 119:18:1	Commentary	v3/Beit_Yosef,_Even_HaEzer.119	Tur Even HaEzer, Vilna, 1923	Public Domain	1edcb81bc856cc842a707d1a82071b23490592cff8f64b3b1577af19dc310b89
+eh-119-7	2	B'Mareh HaBazak Volume IX 45:8	Responsa	v3/B'Mareh_HaBazak_Volume_IX.45	B'Mareh HaBazak Machon Eretz Hemdah	CC-BY	6911f6eba1aa8a0a26d10e00f5e92312db3273ca22703e229c29e73e7f119c21
+eh-119-7	3	Arukh HaShulchan, Even HaEzer 119:27	Halakhah	v3/Arukh_HaShulchan,_Even_HaEzer.119	Aruch HaShulchan, Vilna 1923-29	Public Domain	ddc540042582d8b8626d09291d9da1ae532c38e9515d8e48290df6d9b26090c7

@@ -49,7 +49,7 @@ def analyze(key, case, review):
     return dict(case, nearest=nearest, split=bool(opposite))
 
 
-def review_answers(key, model, audit):
+def review_answers(key, model, audit, layer="audit"):
     """Apply only documented inferences to the previously open cells."""
     pending = {(j, i) for j, rule in enumerate(model["rules"]) for i, v in enumerate(rule[2]) if v == "?"}
     if not pending and audit is None:
@@ -78,21 +78,21 @@ def review_answers(key, model, audit):
             rules[j][2] = table[:i] + answer + table[i+1:]
     if pending:
         raise ValueError(f"Unreviewed answers at {key} {pending}")
-    return dict(model, rules=rules, audit=audit)
+    return dict(model, rules=rules, **{layer: audit})
 
 
-def review_lean(audit):
+def review_lean(audit, rules, theorem, title):
     """Keep the source of each inference and its exact checks in the download."""
-    lines = ["", "-- Follow-up on previously open answers. Inferences for study only."]
+    lines = ["", f"-- {title}. Checks use current answers. Inferences for study only."]
     checks = []
     for note in audit["notes"]:
         lines += ["-- " + note["en"], "-- " + note["he"]]
         for field, group, label in [("texts", "sources", "ref"), ("pages", "scans", "en")]:
             lines += ["-- " + audit[group][i][label] for i in note[field]]
-        answer = ANSWERS[note.get("answer", "?")]
         for j, i in note["cells"]:
+            answer = ANSWERS[rules[j][2][i]]
             checks.append(f"(run {i})[{j}]? = some {answer}")
-    lines += ["theorem reviewedAnswers :", "    " + " ∧\n    ".join(checks) + " := by decide"]
+    lines += [f"theorem {theorem} :", "    " + " ∧\n    ".join(checks) + " := by decide"]
     return lines
 
 
@@ -124,7 +124,9 @@ def lean_case(key, case, review):
             for row in zip(*(r[2] for r in case["rules"]))]
     lines += ["", "def run (mask : Nat) : List Answer :=", "  [" + ",\n   ".join(calls) + "]"]
     if "audit" in case:
-        lines += review_lean(case["audit"])
+        lines += review_lean(case["audit"], case["rules"], "reviewedAnswers", "First review")
+    if "deeper" in case:
+        lines += review_lean(case["deeper"], case["rules"], "furtherReview", "Further review")
     lines += ["", f"theorem checked : certificate {width} run", "    [" + ",\n     ".join(rows) + "]",
               f"    {str(case['split']).lower()} {case['nearest']} = true := by decide",
               "", f"end {ns}", ""]
@@ -159,13 +161,15 @@ def export(survey, traces, out):
     if selected.keys() != models.keys() or extras.keys() != missing:
         raise ValueError(f"Check models {selected.keys() ^ models.keys()} or responsa {missing ^ extras.keys()}")
     audits = check_beyond_sources.load_answers()
-    if audits.keys() - models.keys():
+    deeper = check_beyond_sources.load_answers(name="deeper")
+    if audits.keys() - models.keys() or deeper.keys() - audits.keys():
         raise ValueError("Orphaned open-answer review")
     pins = read("evidence")
     core = (MODELS / "Engine.lean").read_text()
     payload, proofs = {}, {}
     for key, review in selected.items():
         model = review_answers(key, models[key], audits.get(key))
+        model = review_answers(key, model, deeper.get(key), "deeper")
         case = analyze(key, model, review)
         extra = extras.get(key)
         if pins.get(key) != evidence_hash(model, review, extra):

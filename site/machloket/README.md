@@ -32,7 +32,7 @@ The [bilingual review](../beyond-rechecks.json) and [source ledger](../beyond-re
 [Start with the ordinary case](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/0). Lessons have begun. The parent knew the illness recurs and could have warned the teacher. The teacher was unfamiliar with the risk. There is no special payment clause and the teacher has no continuing class.
 
 - [Rosh, Bava Metzia 6:3](https://www.sefaria.org/Rosh_on_Bava_Metzia.6.3.1) reports R. Yoel awarding full pay because idleness harms Torah scholars. In Maharam, Berlin I §521, [p. 69](https://books.google.com/books?id=IKr9QJmD__wC&pg=PA69) gives R. Yechiel’s answer. [Page 70](https://books.google.com/books?id=IKr9QJmD__wC&pg=PA70) introduces a separate answer by Riva. Compare [Lemberg §470](https://www.sefaria.org/Teshuvot_Maharam%2C_Lemberg_Edition.470.1). We apply Riva’s warning clause to this recurring illness. He calls for assessing the wage as a פועל בטל. The two methods can yield the same sum.
-- [Change only the teacher’s preference](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/1). Rema makes the individual preference relevant. The Taz quotes Rashba I §1190. We checked that attribution in the printed Taz. The [Warsaw 1883 parallel, 2a](https://books.google.com/books?id=fKXKWdZdwisC&pg=PA3), printed among responsa attributed to Ramban, concerns a group and a payment stipulation. It cannot serve as the printed witness for I §1190.
+- [Change only the teacher’s preference](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/1). Rema makes the individual preference relevant. The printed Taz cites Rashba I §1190. The [Vienna numbering](#further-review) differs. The [Warsaw 1883 parallel, 2a](https://books.google.com/books?id=fKXKWdZdwisC&pg=PA3), printed among responsa attributed to Ramban, concerns a group and a payment stipulation. It cannot serve as the printed witness for I §1190.
 - In [Chatam Sofer CM §176, Vienna 5622, 66a](https://iiif.nli.org.il/IIIFv21/FL83595902/full/max/0/default.jpg), the shochet knew the mohel’s particular eagerness. The teacher supplies an analogy. The later discussion of judicial valuation under CM 382 concerns the lost mitzvah. In [§161, 61b](https://iiif.nli.org.il/IIIFv21/FL83595893/full/max/0/default.jpg), the interruption of an annual teaching contract raises the separate question of income forgone.
 - [Chatam Sofer on Bava Metzia 77b:3](https://www.sefaria.org/Chidushei_Chatam_Sofer_on_Bava_Metzia.77b.3) discusses the workers of Mehoza on 77a. Compare [Rosh and the adjacent Hagahot Ashri, PDF 308](https://www.ybt.org/Sources_Misc/Shas/16-Baba_Metziah-SHAS-small.pdf#page=308). After challenging the gloss he distinguishes compensation for other work forgone (שכר ביטול) from the premise of the analogy. CM 333:1 asks how much a worker would give up to avoid exertion. We checked the Chiddushim digitally only. None of the Chatam Sofer passages reviewed specifies the rate for a teacher known to prefer rest.
 
@@ -46,7 +46,7 @@ Run `python3 site/check_beyond_sources.py --rechecks-only --online --scans` to r
 
 [English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/review) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/review) · [Review notes and scans](open.json) · [Digital source ledger](open.tsv)
 
-An answer is one position at one combination of facts. We followed up all 56 previously open answers in 20 cases. The 21 new answers are conditional inferences. A further 35 answers remain open in 16 cases. A question can still have opposing answers on one combination and incomplete evidence on another.
+An answer is one position at one combination of facts. We followed up all 56 previously open answers in 20 cases. The 21 new answers are conditional inferences. At that stage 35 answers remained open in 16 cases. The table preserves that result before the [further review](#further-review). A question can still have opposing answers on one combination and incomplete evidence on another.
 
 | Case | Reviewed | Inferred | Still open | Scope of the reading |
 | --- | ---: | ---: | ---: | --- |
@@ -80,11 +80,51 @@ In CM 333:4, the printed Shakh gives six dinars in the cited passage. The digita
 
 The 92 digital citations include 33 responsa citations. The 43 printed excerpts point to 31 distinct page links. Some pages are later printings or reproduce a quoted position. Only the passages listed with page references were inspected in facsimile. For Teshuvot LaShoel §9, 16b, we inspected the archived HebrewBooks scan and checked its embedded image digest. HebrewBooks rate-limited a fresh request.
 
-### Reproducing the review
+### Reproducing the first review
 
 The authored tables retain the original question marks. In each note, `cells` lists zero-based pairs of position index and fact mask. `texts` and `pages` index that case’s sources and scans. The compiler applies an optional `answer` only to these cells, rejects overlap or omissions, and preserves uncertainty otherwise. The evidence hashes include the review. The standalone `reviewedAnswers` theorems check every studied entry. The Node test independently compares all outputs against the previous tables and notes.
 
 Run `python3 site/check_beyond_sources.py --answers-only --online --scans` for the additional texts and scans. Add `--hebrewbooks-dir PATH` to reuse a local `474-38.pdf` if needed. Google Books links pin the returned image. Multiple excerpts can share a digest. The checks verify file identity and text matches. The attribution and the inference still require human judgment.
+
+## Further review
+
+[English](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/deeper) · [עברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/machloket/deeper) · [Bilingual findings and scan links](deeper.json) · [Source ledger](deeper.tsv)
+
+We checked all 35 remaining answers against additional commentaries and responsa. Each row links to a reviewed setting. Switch facts to see the other positions and their evidence. Five answers follow conditionally, leaving **30 open in 15 cases**. These inferences are for study.
+
+| Case | Reviewed | Inferred | Open | What the additional sources establish |
+| --- | ---: | ---: | ---: | --- |
+| [OC 587:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/oc-587-2/2) | 1 | 0 | 1 | Sha’ar HaTziyun §13 questions an instantaneous echo. Following the blower can allow a longer delay. |
+| [YD 84:12](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-84-12/3) | 1 | 1 | 0 | Shakh and Rashba support retaining the whole-object condition when the liquid changes to water. This removes one ground for doubt about fragments. |
+| [YD 87:3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-87-3/4) | 4 | 1 | 3 | Visible almonds inside the milk qualify for beef under R. Uziel’s reading of Rema. The reports of Maharshal and Taz leave placement in doubt. |
+| [YD 94:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-94-1/2) | 1 | 0 | 1 | Shakh discusses a knife handle with unknown depth. The spoon here has a known immersion depth. |
+| [YD 201:71](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-201-71/2) | 3 | 0 | 3 | Taz and Mishneh LaMelekh distinguish a recognizable source, the bather’s prior status and the status of objects touched afterward. |
+| [YD 331:89](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/yd-331-89/2) | 3 | 0 | 3 | Yachin distinguishes a landing from its ladder. Whether a fixed rung at canopy height forms a separate domain remains open. |
+| [EH 2:11](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-2-11/2) | 1 | 0 | 1 | Meiri emphasizes children and Rosh also fears abandonment. Beit Meir’s position when the second wife cannot conceive remains unclear. |
+| [EH 17:26](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-17-26/3) | 1 | 0 | 1 | Rivash and Chatam Sofer make the timing of exposure and freezing critical. Finding a body frozen in the morning leaves the initial interval uncertain. |
+| [EH 22:8](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-22-8/1) | 1 | 0 | 1 | Chokhmat Adam requires knowledge of her whereabouts. Radbaz discusses permission to work away. Which condition Tosafot requires is unclear. |
+| [EH 64:3](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-64-3/3) | 1 | 0 | 1 | The students discuss a ready feast in Ketubot 3a. Their discussion of Saturday night on 5a leaves the exception unstated. |
+| [EH 119:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/eh-119-7/3) | 1 | 0 | 1 | Terumat HaDeshen discusses a disregarded warning. A rumor alone leaves the case of residence unsettled. |
+| [CM 67:20](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-67-20/2) | 4 | 0 | 4 | Penei Moshe reads the Rome passage as allowing written transfer. That leaves the earlier positions on writing in person and at a distance distinct. |
+| [CM 209:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-209-2/0) | 1 | 0 | 1 | B’Mareh HaBazak recommends three appraisers prospectively. Be’er Yitzchak deals with a completed sale. |
+| [CM 312:7](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-312-7/1) | 1 | 0 | 1 | Arukh HaShulchan suggests that death may explain the rule for prepaid rent. Extending it to a living tenant remains disputed. |
+| [CM 321:1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-321-1/0) | 1 | 0 | 1 | Pitchei Teshuva prints both §38 and §58 for Ra’anach. The argument turns on need for water and leaves an alternative canal untested. |
+| [CM 334:4](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/4) | 10 | 3 | 7 | Rashba’s continuing class supports two full-rate answers. Prisha’s exception supports an assessment for a teacher who prefers and receives rest. Seven settings by position remain open. |
+| **Total** | **35** | **5** | **30** | |
+
+### Checking the printed references
+
+The [printed Taz on CM 334:4](https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=433) gives אלף ק״צ. In Rashba I, Vienna 1812, [§1190](https://books.google.com/books?id=mqusNKmryn0C&pg=PT134) concerns a different question. [§1157](https://books.google.com/books?id=mqusNKmryn0C&pg=PT120) matches the teacher passage. Compare [§643](https://books.google.com/books?id=mqusNKmryn0C&pg=PT31) on preference and [§1042](https://books.google.com/books?id=mqusNKmryn0C&pg=PT98) on a teacher still teaching. The last text distinguishes continuing work from actual idleness. We apply that distinction when the same class continues at full effort and no replacement payment offsets the fee.
+
+At [setting 1](https://matanpaul.github.io/lean-shulchan-aruch/#en/machloket/cm-334-4/1) we read R. Yoel’s reported rule through [Prisha on the Tur](https://www.sefaria.org/Prisha%2C_Choshen_Mishpat.334.6.1). Prisha explicitly excepts a teacher who prefers idleness. This is a later interpretation of the report. Chatam Sofer’s answer at this setting remains open.
+
+For CM 321:1 the two citations to Ra’anach occur in [Pitchei Teshuva on 18b](https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=416) and [the continuation on 19a](https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=417). We preserve both numbers pending comparison with Ra’anach’s own edition.
+
+The ledger covers 80 digital citations, including 25 responsa citations. The 34 print excerpts link to 28 distinct pages. These are scans of the indicated printed witnesses, including later editions and reports of earlier texts. A print check applies only to the passage identified on that page.
+
+### Reproducing the further review
+
+Run `python3 site/check_beyond_sources.py --deeper-only --online --scans` for this round. The compiler applies `deeper.json` after `open.json` and requires exactly one review for each answer still open at that point. In the standalone downloads, `reviewedAnswers` checks the current results for the original 56 entries and `furtherReview` checks the 35 revisited here. Lean checks the encoded answers. Evaluating the readings requires source review.
 
 ## Verification
 

@@ -31,8 +31,9 @@ SCAN = "https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-fi
 HB_PAGE = re.compile(r"https://beta\.hebrewbooks\.org/pagefeed/hebrewbooks_org_[0-9]+_[0-9]+\.pdf")
 
 
-BOOK_PAGES = re.compile(r"https://books\.google\.com/books\?id=([A-Za-z0-9_-]+)&pg=(P[AP]\d+)")
-PRINTS = {"IKr9QJmD__wC": {"PA69", "PA70"}, "fKXKWdZdwisC": {"PA3"}, "EDZnAAAAcAAJ": {"PP149"}}
+BOOK_PAGES = re.compile(r"https://books\.google\.com/books\?id=([A-Za-z0-9_-]+)&pg=(P[APT]\d+)")
+PRINTS = {"mqusNKmryn0C": {"PT31", "PT98", "PT120", "PT134"},
+          "IKr9QJmD__wC": {"PA69", "PA70"}, "fKXKWdZdwisC": {"PA3"}, "EDZnAAAAcAAJ": {"PP149"}}
 
 
 def book_page(url):
@@ -203,10 +204,10 @@ def verify_focus(entries, online=False, scans=False, pool_pdf=None):
     return verify(entries, {}, online, "beyond-focus-sources.tsv", types)
 
 
-def load_answers(online=False, scans=False, hebrewbooks_dir=None):
-    answers = json.loads((HERE / "machloket/open.json").read_text())
+def load_answers(online=False, scans=False, hebrewbooks_dir=None, name="open"):
+    answers = json.loads((HERE / f"machloket/{name}.json").read_text())
     check_scans([s for item in answers.values() for s in item["scans"]], scans, hebrewbooks_dir)
-    verify(answers, {}, online, "machloket/open.tsv", print_types={})
+    verify(answers, {}, online, f"machloket/{name}.tsv", print_types={})
     return answers
 
 
@@ -215,7 +216,9 @@ if __name__ == "__main__":
     parser.add_argument("--online", action="store_true")
     parser.add_argument("--rechecks-only", action="store_true",
                         help="only the three Machloket follow-ups (pdfimages for online scans)")
-    parser.add_argument("--answers-only", action="store_true", help="only the Machloket open-answer review")
+    review = parser.add_mutually_exclusive_group()
+    review.add_argument("--deeper-only", action="store_true", help="only the second Machloket answer review")
+    review.add_argument("--answers-only", action="store_true", help="only the Machloket open-answer review")
     parser.add_argument("--hebrewbooks-dir", type=Path,
                         help="optional cached BOOK-PAGE.pdf files for the open-answer scan checks")
     parser.add_argument("--teacher-only", action="store_true", help="only the CM 334:4 review")
@@ -228,12 +231,15 @@ if __name__ == "__main__":
     def load(name):
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
-    if args.answers_only or not (args.rechecks_only or args.teacher_only):
-        answers = load_answers(args.online, args.scans, args.hebrewbooks_dir)
-        print(len(answers), "Machloket cases,",
-              sum(len(x["sources"]) for x in answers.values()), "digital citations,",
-              sum(len(x["scans"]) for x in answers.values()), "print references")
-        if args.answers_only:
+    if args.answers_only or args.deeper_only or not (args.rechecks_only or args.teacher_only):
+        for name in ("open", "deeper"):
+            if (args.answers_only and name == "deeper") or (args.deeper_only and name == "open"):
+                continue
+            answers = load_answers(args.online, args.scans, args.hebrewbooks_dir, name)
+            print(name, len(answers), "Machloket cases,",
+                  sum(len(x["sources"]) for x in answers.values()), "digital citations,",
+                  sum(len(x["scans"]) for x in answers.values()), "print references")
+        if args.answers_only or args.deeper_only:
             sys.exit(0)
 
     rechecks = load("rechecks")
