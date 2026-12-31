@@ -244,7 +244,7 @@ const traceTime=(()=>{
   const count=n=>t(n+' studies',n+' עיונים')
   const evidence=(q,i)=>`<div class="ti-excerpt">
     <a href="${href(url(q.id,i))}" data-other="${q.id}" data-index="${i}">${topic(q)} · ${esc(tr(q.sources[i].ref))} ${icon('arrow',13)}</a>
-    <blockquote dir="rtl" lang="he">${esc(q.sources[i].quote)}</blockquote>
+    <blockquote dir="rtl" lang="he">${esc(q.sources[i].quote)}</blockquote>${traceOrigins.credit(q,'sources',i)}
     <p>${esc(tr(q.sources[i].note))}</p></div>`
   function sharedPanel(){
    const name=tr(names[shared.k])
@@ -341,7 +341,7 @@ const traceTime=(()=>{
    const button=root.querySelector('.tt-toggle')
    button.setAttribute('aria-expanded',full)
    button.textContent=full?t('Show one path','למסלול יחיד'):t('Show flow graph','הצגת תרשים הזרימה')
-   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · 18 questions','תרשים זרימה · 18 שאלות'):t('Source timeline','ציר הזמן של המקורות')
+   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · '+studies.length+' questions','תרשים זרימה · '+studies.length+' שאלות'):t('Source timeline','ציר הזמן של המקורות')
   }
   function render(focus){
    const x=root.querySelector('.tt-pan')?.scrollLeft||0
@@ -372,7 +372,7 @@ const traceTime=(()=>{
       `<select aria-label="${t('Follow a question','בעקבות שאלה')}">${studies.map(q=>`<option value="${q.id}" ${q===d?'selected':''}>${esc(tr(q.title))}</option>`).join('')}</select>`}
     <div class="tt-voice" aria-live="polite" aria-atomic="true"><b>${origin?esc(tr(origin.ref)):s.kind==='gemara'?esc(tr(s.ref).split(' ·')[0]):tr(names[current])}</b>${origin?'<bdi dir="rtl" lang="he">'+esc(origin.quote)+'</bdi>':esc(tr(changes[d.id][index]))}</div>
     ${controls}</div>
-    <div class="ti-legend"><button class="ti-shared" data-panel="shared">${t('Studies per source','מספר עיונים למקור')}</button><button class="ti-citation" data-panel="citation">${t('Earlier voice → later writer','דעה מוקדמת ← כותב מאוחר')}</button><button class="ti-principle" data-panel="principle">${t('Questions compared in Lean','שאלות שהשווינו ב־Lean')}</button></div>
+    <div class="ti-legend"><button class="ti-shared" data-panel="shared">${t('Studies per source','מספר עיונים למקור')}</button><button class="ti-citation" data-panel="citation">${t('Earlier voice → later writer','דעה מוקדמת ← כותב מאוחר')}</button>${principle?`<button class="ti-principle" data-panel="principle">${t('Questions compared in Lean','שאלות שהשווינו ב־Lean')}</button>`:''}</div>
     ${d.id==='cm-7-11'?jethroStudy.invite():''}
     <div class="tt-mode"><span class="tt-mode-title"></span><button class="tt-toggle" aria-controls="tt-pan"></button></div>
     <div class="tt-pan" id="tt-pan">${diagram(net,d,s,origin,principle)}</div>
@@ -387,7 +387,7 @@ const traceTime=(()=>{
     <div class="ti-bar">${ribbon(info,origin?'':panel)}</div>
     <div class="tt-read">
      <div aria-live="polite" aria-atomic="true">${passages(d,current,index)}<h3>${external(s.url,tr(s.ref))} ↗</h3>
-      <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote><p>${esc(tr(s.note))}</p>${citation}
+      <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote>${traceOrigins.credit(d,'sources',index)}<p>${esc(tr(s.note))}</p>${citation}
       ${last?`<div class="tt-today">
        <div class="micro">${t('Today · Our experiment','היום · הניסוי שלנו')}</div>
        <p>${esc(tr(d.predicate))}</p>

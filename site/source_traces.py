@@ -4,7 +4,10 @@ from pathlib import Path
 import re
 import subprocess
 import unicodedata
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
+
+from book_review import table
+import research_sources
 
 HERE = Path(__file__).resolve().parent
 TRACES = HERE / "traces"
@@ -43,6 +46,35 @@ def origin(key):
         if url.scheme != "https" or not url.hostname or not re.search("[א-ת]", s["quote"]):
             raise ValueError(f"Check biblical or early source for {key}")
     return data
+
+
+def credits(key, case, roots):
+    """Edition and license of each excerpt, from the ledger that pins its passage.
+
+    Only a study with a ledger carries them. An entry is the pinned passage on
+    Sefaria, its edition and its license. None marks the local edition of the
+    Shulchan Aruch. A link to another site stays a separate reading link.
+    """
+    if key not in research_sources.MODULES:
+        return {}
+    research_sources.check(key)
+    rows = {r["name"]: r for r in table(research_sources.ledger(key), research_sources.fields(key))}
+
+    def entry(name, source):
+        if urlsplit(source["url"]).hostname not in ("www.sefaria.org", "he.wikisource.org"):
+            raise ValueError(f"Name the site of the reading link for {name} in {key}")
+        if source["kind"] == "code":
+            return None
+        row = rows[name]
+        title, place = row["ref"].rsplit(" ", 1)
+        if row["license"] not in ("CC-BY-NC", "CC-BY-SA", "Public Domain"):
+            raise ValueError(f"Add the license of {name} in {key} to the page credits")
+        return ["https://www.sefaria.org/" + quote(title.replace(" ", "_")) + "."
+                + place.replace(":", ".") + "?lang=he", row["edition"], row["license"]]
+
+    return dict(credits={group: [entry(f"{label}{n}", s) for n, s in enumerate(sources, 1)]
+                         for group, label, sources in (("sources", "trace", case["sources"]),
+                                                       ("origin", "origin", roots["sources"]))})
 
 
 def passage_text(books, address):
@@ -106,7 +138,8 @@ def compile_case(key, books):
     results = [[a == "true", b == "true"] for a, b in re.findall(pair, output)]
     if len(results) != len(case["scenarios"]) or not any(a != b for a, b in results):
         raise ValueError(f"Missing comparison or separating case for {key}")
-    return dict(case, results=results, lean=code, origin=origin(key), **extra)
+    roots = origin(key)
+    return dict(case, results=results, lean=code, origin=roots, **credits(key, case, roots), **extra)
 
 
 GROUPS = {

@@ -27,8 +27,31 @@ const expected={
 }
 assert.deepEqual(Array.from(library.meta.traces),Object.keys(expected))
 assert.deepEqual(Array.from(studies,d=>d.id),Object.keys(expected))
+// Only a study with a ledger carries credits. Each excerpt outside the local
+// Shulchan Aruch edition must show the edition and license of its ledger row.
+const ledgers={'oc-47-2':5}
+const ledger=id=>read('../rules/research/'+id+'.tsv').trim().split('\n').map(line=>line.split('\t'))
 for(const d of studies){
- const {id,results,lean,origin,choices,variants,trials,...editorial}=JSON.parse(JSON.stringify(d))
+ const {id,results,lean,origin,choices,variants,trials,credits,...editorial}=JSON.parse(JSON.stringify(d))
+ assert.equal(Boolean(credits),id in ledgers,id)
+ if(credits){
+  const [head,...rows]=ledger(id)
+  const pinned=new Map(rows.map(r=>[r[0],Object.fromEntries(head.map((k,i)=>[k,r[i]]))]))
+  const shown=[['trace','sources',d.sources],['origin','origin',origin.sources]].flatMap(([label,group,list])=>{
+   assert.equal(credits[group].length,list.length)
+   return list.map((s,i)=>[label+(i+1),s,credits[group][i]])
+  })
+  assert.deepEqual(shown.filter(([,s])=>s.kind!=='code').map(([name])=>name),[...pinned.keys()])
+  for(const [name,s,credit] of shown){
+   assert.ok(['www.sefaria.org','he.wikisource.org'].includes(new URL(s.url).hostname),name)
+   if(s.kind==='code'){assert.equal(credit,null);continue}
+   const row=pinned.get(name)
+   assert.equal(s.ref[0],row.cited)
+   assert.deepEqual(credit.slice(1),[row.edition,row.license])
+   assert.equal(decodeURIComponent(new URL(credit[0]).pathname.slice(1)).replace(/[_.]/g,' '),row.ref.replace(/[:.]/g,' '))
+  }
+  assert.equal(shown.filter(([,,c])=>c?.[2]==='CC-BY-NC').length,ledgers[id])
+ }
  assert.deepEqual({id,...editorial},JSON.parse(read('traces/'+id+'.json')))
  assert.equal(lean,read('traces/'+id+'.lean'))
  assert.deepEqual(origin,JSON.parse(read('origins/'+id+'.json')))
