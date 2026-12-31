@@ -79,7 +79,7 @@ for(const d of studies){
  }
 }
 assert.equal(graph.bible.length,9)
-assert.equal(studies.flatMap(d=>d.origin.sources).length,79)
+assert.equal(studies.flatMap(d=>d.origin.sources).length,81)
 for(const d of studies){
  const refs=d.origin.sources.filter(s=>s.kind==='torah'||s.kind==='tanakh')
  for(const s of refs)assert.ok(graph.bible.find(b=>b.book===s.book)?.paths.includes(d))
