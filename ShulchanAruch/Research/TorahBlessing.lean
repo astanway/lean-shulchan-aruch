@@ -18,9 +18,12 @@ command to heed them. Both steps are our inference and no source read here
 states them.
 
 Hebrew excerpts were read on Sefaria on 2026-12-30, with vowels and most
-punctuation removed. Each `Source` names the work, the place, the words and
-whether the claim is direct, reported or an inference. The edition import
-and the generated rows stay as they are. No practical ruling follows.
+punctuation removed. Each `Source` names the passage quoted, by the title and
+the place of its Sefaria reference, with the words and whether the claim is
+direct, reported or an inference. A reported view names the person credited
+apart from the passage that reports it. The ledger pins each passage, its
+edition and the claim. The edition import and the generated rows stay as
+they are. No practical ruling follows.
 Run: lake env lean ShulchanAruch/Research/TorahBlessing.lean
 -/
 namespace ShulchanAruch.Research.TorahBlessing
@@ -31,11 +34,13 @@ inductive Answer where
   deriving DecidableEq, Repr
 
 inductive Claim where
-  | direct      -- the named work says it in the quoted words
-  | reported    -- another work says it in the name of the named one
+  | direct      -- the quoted work says it in its own name
+  | reported (credited : String)    -- the quoted work says it in the name of `credited`
   | inference   -- a step the quoted work marks as its own
   deriving DecidableEq, Repr
 
+/-- `work` and `place` are the passage the words are quoted from. Joined by a
+    space they give its Sefaria reference. -/
 structure Source where
   work : String
   place : String
@@ -43,29 +48,29 @@ structure Source where
   claim : Claim
 
 namespace Src
-def bavli : Source := ⟨"Berakhot, William Davidson edition on Sefaria", "11b",
+def bavli : Source := ⟨"Berakhot", "11b",
   "אמר רב הונא למקרא צריך לברך ולמדרש אינו צריך לברך ורבי אלעזר אמר למקרא ולמדרש צריך לברך למשנה אינו צריך לברך ורבי יוחנן אמר אף למשנה נמי צריך לברך [אבל לתלמוד אינו צריך לברך] ורבא אמר אף לתלמוד צריך", .direct⟩
-def rif : Source := ⟨"Rif, Berakhot", "5b",
+def rif : Source := ⟨"Rif Berakhot", "5b:4",
   "אמר רב הונא למקרא צריך לברך למשנה ולתלמוד אינו צריך לברך ורבי יוחנן אמר למשנה צריך לברך לתלמוד א\"צ לברך ור\"א אמר אפי' לתלמוד צריך לברך למדרש א\"צ לברך ורב אמר אפילו למדרש נמי צריך לברך", .direct⟩
-def rashi : Source := ⟨"Rashi, Berakhot", "11b, מדרש",
+def rashi : Source := ⟨"Rashi on Berakhot", "11b:11",
   "הוא קרוב למקרא כגון מכילתא וספרא וספרי שהם מדרשי מקראות", .direct⟩
-def yonah : Source := ⟨"Rabbeinu Yonah on Berakhot", "5b in the Rif",
+def yonah : Source := ⟨"Rabbeinu Yonah on Berakhot", "5b:2",
   "רבי יוחנן אומר למשנה צריך לברך שבמשנה ג\"כ מפרש הפסוקים ומשם לומד טעמי המצות אבל לתלמוד שהוא פירוש המשנה לא דאין צריך לברך על הפירוש ורבי אלעזר אומר דאפי' לתלמוד צריך לברך שבתלמוד ג\"כ מפרש עיקרי הפסוקים ומסקנא דאפי' למדרש צריך לברך שבמדרש ג\"כ לומד מהפסוקים מק\"ו ומג\"ש ומהמדות שהתורה נדרשת בהם", .direct⟩
 def harav : Source := ⟨"Shulchan Arukh HaRav, Orach Chayim", "47:2",
   "צריך לברך בין למקרא לבד בין למשנה לבדה בין לתלמוד לבדו בין למדרש לבדו שהכל תורה היא ונתנה למשה מסיני", .direct⟩
-def levush : Source := ⟨"Levush", "cited in Arukh HaShulchan OC 47:8",
-  "או משום דכולהו תורה מקרי (לבוש)", .reported⟩
-def ahsYonah : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:8",
+def levush : Source := ⟨"Arukh HaShulchan, Orach Chaim", "47:8",
+  "או משום דכולהו תורה מקרי (לבוש)", .reported "Levush"⟩
+def ahsYonah : Source := ⟨"Arukh HaShulchan, Orach Chaim", "47:8",
   "ולפי זה משמע שאין החיוב רק בדברים שמפרשים דיני התורה אבל דברי אגדה או קבלה שאין עיקרם לדינים והלכות אינם צריכים ברכה", .inference⟩
-def ahsOthers : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:8",
+def ahsOthers : Source := ⟨"Arukh HaShulchan, Orach Chaim", "47:8",
   "אבל אם נאמר הטעם משום שהכל ניתנה למשה מסיני (הגר\"ז) או משום דכולהו תורה מקרי (לבוש) פשיטא שגם אגדה וקבלה ניתנה למשה מסיני ומקרו תורה", .direct⟩
-def ahsOpen : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:8",
+def ahsOpen : Source := ⟨"Arukh HaShulchan, Orach Chaim", "47:8",
   "אבל מלשון תלמידי רבינו יונה לא משמע כן וצריך עיון לדינא", .direct⟩
 def mbMidrash : Source := ⟨"Mishnah Berurah", "47:3",
   "והמחבר ג\"כ מודה בזה אלא דס\"ל דהוא בכלל מקרא", .direct⟩
-def megillah : Source := ⟨"Megillah", "19b",
+def megillah : Source := ⟨"Megillah", "19b:5",
   "מלמד שהראהו הקדוש ברוך הוא למשה דקדוקי תורה ודקדוקי סופרים ומה שהסופרים עתידין לחדש", .direct⟩
-def berakhot5a : Source := ⟨"Berakhot", "5a",
+def berakhot5a : Source := ⟨"Berakhot", "5a:3",
   "מלמד שכולם נתנו למשה מסיני", .direct⟩
 def haravManner : Source := ⟨"Shulchan Arukh HaRav, Orach Chayim", "47:2",
   "שיכול לפסק דין בלא נתינת טעם לדבריו שזהו גם כן אינו אלא הרהור", .direct⟩
@@ -77,19 +82,19 @@ def mbThought : Source := ⟨"Mishnah Berurah", "47:5",
   "דהרהור לאו כדיבור דמי ולפ\"ז יש ליזהר לאותן הלומדים בעיון מתוך הספר שיזהרו להוציא קצת ד\"ת בפה אחר הברכה", .direct⟩
 def mbReason : Source := ⟨"Mishnah Berurah", "47:7",
   "שהטעם שהוא עיקר הדין אינו אלא מהרהר בלבו", .direct⟩
-def mbGra : Source := ⟨"Beur HaGra", "cited in Mishnah Berurah 47:7",
-  "והגר\"א בביאורו חולק ע\"ז וס\"ל דלא גרע זה מהקורא מקרא בלבד דצריך לברך ואפי' בהרהור לבד מחמיר שלא להרהר כ\"ז שלא בירך בה\"ת", .reported⟩
-def gra : Source := ⟨"Beur HaGra, Orach Chayim", "47:4",
+def mbGra : Source := ⟨"Mishnah Berurah", "47:7",
+  "והגר\"א בביאורו חולק ע\"ז וס\"ל דלא גרע זה מהקורא מקרא בלבד דצריך לברך ואפי' בהרהור לבד מחמיר שלא להרהר כ\"ז שלא בירך בה\"ת", .reported "Beur HaGra"⟩
+def gra : Source := ⟨"Beur HaGra on Shulchan Arukh, Orach Chayim", "47:4:2",
   "אבל כ\"ז צריך עיון דכאן מברך על המצוה וכי ליכא מצוה בהרהור והלא נאמר והגית בו כו' ר\"ל בלב כמ\"ש והגיון לבי וכ\"ש לפסוק דין כו' והלא למקרא צריך לברך", .direct⟩
-def ahsWriting : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:10",
+def ahsWriting : Source := ⟨"Arukh HaShulchan, Orach Chaim", "47:10",
   "ולכן כיון שבעת הכתיבה מהרהר בלבו ומוציאה לחוץ על ידי כתיבה הוי כדיבור וחייב לברך וכן נראה לעניות דעתי עיקר לדינא", .direct⟩
-def ahsThought : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:10",
+def ahsThought : Source := ⟨"Arukh HaShulchan, Orach Chaim", "47:10",
   "ולכן לא נתקנה ברכת התורה על הרהור תורה רק על לימוד בפה", .direct⟩
-def ahsRuling : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:11",
+def ahsRuling : Source := ⟨"Arukh HaShulchan, Orach Chaim", "47:11",
   "וכן כשמשיב על שאלה אסור מותר כשר פסול כיון שאינו מפרש הטעם הוי כהרהור ולא יברך אף על גב שמצוה גדולה היא וכן המנהג", .direct⟩
-def shabbat23a : Source := ⟨"Shabbat", "23a",
+def shabbat23a : Source := ⟨"Shabbat", "23a:7",
   "והיכן צונו רב אויא אמר מלא תסור רב נחמיה אמר שאל אביך ויגדך זקניך ויאמרו לך", .direct⟩
-def rambamBlessings : Source := ⟨"Rambam, Mishneh Torah, Blessings", "11:3",
+def rambamBlessings : Source := ⟨"Mishneh Torah, Blessings", "11:3",
   "אשר קדשנו במצותיו שצוה בהן לשמע מאלו שצונו להדליק נר של חנכה או לקרות את המגלה", .direct⟩
 def deutCommand : Source := ⟨"Deuteronomy", "17:11",
   "על פי התורה אשר יורוך ועל המשפט אשר יאמרו לך תעשה לא תסור מן הדבר אשר יגידו לך ימין ושמאל", .direct⟩
@@ -290,8 +295,12 @@ claim to be first.
 
 `heeded` is the premise that the speaker is among those the verse says to
 heed. `Src.deutPlace` speaks of the court in "that place". Whom that includes
-today is left open here. `Scope` holds two readings of our own step. The
-passage and Rambam speak only of what the sages command. -/
+today is left open here. `commands` records whether the words instruct us to
+act. It is kept apart from `Teaching.law`. A teacher can explain a law of the
+Torah and command nothing, and the model also admits a command that explains
+no law. Whether the lamp of Shabbat 23a is such a command is left open here.
+`Scope` holds two readings of our own step. The passage and Rambam speak
+only of what the sages command. -/
 
 inductive Scope where
   | commands   -- what they instruct us to do, the case in Shabbat 23a
@@ -300,6 +309,7 @@ inductive Scope where
 
 structure Said where
   teaching : Teaching
+  commands : Bool
   heeded : Option Bool
 
 def delegated (scope : Scope) (said : Said) : Answer :=
@@ -308,39 +318,58 @@ def delegated (scope : Scope) (said : Said) : Answer :=
   | some false => .no
   | some true => match scope with
     | .teachings => .yes
-    | .commands => if said.teaching.law then .yes else .no
+    | .commands => if said.commands then .yes else .no
 
 /-- This route never consults the premise about Sinai. -/
-theorem delegationIgnoresOrigin (scope : Scope) (law : Bool) (s s' heeded : Option Bool) :
-    delegated scope ⟨⟨law, s⟩, heeded⟩ = delegated scope ⟨⟨law, s'⟩, heeded⟩ := rfl
+theorem delegationIgnoresOrigin (scope : Scope) (law commands : Bool) (s s' heeded : Option Bool) :
+    delegated scope ⟨⟨law, s⟩, commands, heeded⟩ = delegated scope ⟨⟨law, s'⟩, commands, heeded⟩ := rfl
 
-/-- A legal teaching held to be new, from one who is to be heeded. The
-    Sinai reason says no. This route says yes under either scope. -/
+/-- Kept to commands, it does not consult what the teaching explains either. -/
+theorem commandsIgnoreLaw (t t' : Teaching) (commands : Bool) (heeded : Option Bool) :
+    delegated .commands ⟨t, commands, heeded⟩ = delegated .commands ⟨t', commands, heeded⟩ := rfl
+
+/-- A legal teaching held to be new, commanded by one who is to be heeded.
+    The Sinai reason says no. This route says yes under either scope. -/
 theorem delegationWithoutSinai (scope : Scope) :
     extend .sinai ⟨true, some false⟩ = .no ∧
-    delegated scope ⟨⟨true, some false⟩, some true⟩ = .yes := by
+    delegated scope ⟨⟨true, some false⟩, true, some true⟩ = .yes := by
   cases scope <;> decide
 
-/-- Kept to commands, this route never requires a blessing that Arukh
-    HaShulchan's reading of Rabbeinu Yonah omits. -/
-theorem commandsWithinLaw (law : Bool) (s heeded : Option Bool)
-    (h : delegated .commands ⟨⟨law, s⟩, heeded⟩ = .yes) : extend .explainsLaw ⟨law, s⟩ = .yes := by
-  cases law
-  · match heeded with
-    | none | some true | some false => simp [delegated] at h
-  · rfl
+/-- The teacher explains a law and commands nothing. Kept to commands the
+    route says no, where Arukh HaShulchan's reading of Rabbeinu Yonah says
+    yes. Read over all that the sages teach it says yes. -/
+theorem explanationWithoutCommand (s : Option Bool) :
+    delegated .commands ⟨⟨true, s⟩, false, some true⟩ = .no ∧
+    extend .explainsLaw ⟨true, s⟩ = .yes ∧
+    delegated .teachings ⟨⟨true, s⟩, false, some true⟩ = .yes := ⟨rfl, rfl, rfl⟩
 
-/-- A teaching held to be new that explains no law. Of the routes tested,
-    only this one read over all that the sages teach says yes. Nothing we
-    read chooses that scope. -/
+/-- Suppose every command explains a law of the Torah. The premise is ours
+    and no source read here states it. Then, kept to commands, this route
+    never requires a blessing that Arukh HaShulchan's reading of Rabbeinu
+    Yonah omits. -/
+theorem commandsWithinLaw (said : Said)
+    (commandsExplainLaw : said.commands = true → said.teaching.law = true)
+    (h : delegated .commands said = .yes) : extend .explainsLaw said.teaching = .yes := by
+  obtain ⟨⟨law, s⟩, commands, heeded⟩ := said
+  rcases heeded with _ | _ | _ <;> cases commands <;> simp_all [delegated, extend]
+
+/-- The premise is needed. A command that explains no law gets yes from
+    this route and no from his reading. -/
+theorem commandBeyondLaw (s : Option Bool) :
+    delegated .commands ⟨⟨false, s⟩, true, some true⟩ = .yes ∧
+    extend .explainsLaw ⟨false, s⟩ = .no := ⟨rfl, rfl⟩
+
+/-- A teaching held to be new that explains no law and commands nothing. Of
+    the routes tested, only this one read over all that the sages teach says
+    yes. Nothing we read chooses that scope. -/
 theorem onlyWideScopeReaches :
     extend .explainsLaw ⟨false, some false⟩ = .no ∧ extend .sinai ⟨false, some false⟩ = .no ∧
-    delegated .commands ⟨⟨false, some false⟩, some true⟩ = .no ∧
-    delegated .teachings ⟨⟨false, some false⟩, some true⟩ = .yes := by decide
+    delegated .commands ⟨⟨false, some false⟩, false, some true⟩ = .no ∧
+    delegated .teachings ⟨⟨false, some false⟩, false, some true⟩ = .yes := by decide
 
 /-- The route gives no answer until one settles who is to be heeded. -/
-theorem standingNeeded (scope : Scope) (t : Teaching) :
-    delegated scope ⟨t, none⟩ = .unknown := rfl
+theorem standingNeeded (scope : Scope) (t : Teaching) (commands : Bool) :
+    delegated scope ⟨t, commands, none⟩ = .unknown := rfl
 
 /-! ### A fourth reason, ours
 
@@ -352,7 +381,8 @@ sages' authority. So their dispute did not rest on authority alone. The
 reading fits the last position and the ruling of 47:2. -/
 
 /-- With the speaker heeded, the wide scope says yes whatever the teaching. -/
-theorem wideScopeCoversAll (t : Teaching) : delegated .teachings ⟨t, some true⟩ = .yes := rfl
+theorem wideScopeCoversAll (t : Teaching) (commands : Bool) :
+    delegated .teachings ⟨t, commands, some true⟩ = .yes := rfl
 
 /-- In both witnesses each earlier speaker states an exemption for a genre
     that the seif or its gloss requires. -/
@@ -430,6 +460,10 @@ def sources := [Src.bavli, Src.rif, Src.rashi, Src.yonah, Src.harav, Src.levush,
   Src.shabbat23a, Src.rambamBlessings, Src.deutCommand, Src.deutPlace]
 
 #guard sources.all fun s => !s.work.isEmpty && !s.place.isEmpty && !s.words.isEmpty
-#guard (sources.filter (·.claim == .reported)).map (·.work) == ["Levush", "Beur HaGra"]
+-- Each reported view. The person credited stays apart from the passage that reports it.
+#guard sources.filterMap (fun s => match s.claim with
+    | .reported credited => some (credited, s.work, s.place)
+    | _ => none) ==
+  [("Levush", "Arukh HaShulchan, Orach Chaim", "47:8"), ("Beur HaGra", "Mishnah Berurah", "47:7")]
 
 end ShulchanAruch.Research.TorahBlessing
