@@ -32,6 +32,42 @@ theorem lawIndispensable :
   have impossible := (h false true).symm.trans (h true true)
   contradiction
 
+-- Addendum. Our inference. No source we read states it.
+-- Shabbat 23a grounds what the sages command in Deuteronomy 17:11 and 32:7.
+-- Suppose that this authority also makes all that they teach "His Torah".
+-- "heeded" says the teaching comes from those the verses say to heed.
+def byAuthority (heeded spoken : Bool) : Bool := heeded && spoken
+
+-- No genre then needs a reason of its own. For a heeded teacher the route
+-- gives the answers of the second test in every case, without the premise
+-- that the content was given at Sinai.
+theorem authorityMatchesBroad (l s : Bool) :
+    byAuthority true s = (comparison l s).2 := by
+  cases l <;> cases s <;> rfl
+
+-- It parts from the first test in the same single case, aggadah aloud.
+theorem authorityPartsAtAggadah (l s : Bool) :
+    byAuthority true s ≠ (comparison l s).1 ↔ l = false ∧ s = true := by
+  cases l <;> cases s <;> decide
+
+-- Berakhot 11b in the Bavli as read on Sefaria. A speaker either exempts a
+-- genre that the sages teach or exempts none. The Rif orders the speakers
+-- differently. There too only the last speaker exempts none.
+inductive Speaker where | huna | elazar | yochanan | rava
+inductive Genre where | midrash | mishnah | talmud
+def exempts : Speaker → Option Genre
+  | .huna => some .midrash
+  | .elazar => some .mishnah
+  | .yochanan => some .talmud   -- bracketed in that edition
+  | .rava => none
+
+-- The route never exempts a spoken teaching of the sages, so it fits Rava
+-- alone. The three earlier speakers each exempt a genre. Their dispute did
+-- not rest on authority alone.
+theorem authorityFitsOnlyRava (p : Speaker) :
+    (∀ g, exempts p = some g → byAuthority true true = false) ↔ p = .rava := by
+  cases p <;> simp [exempts, byAuthority]
+
 def results := [
   comparison true true,
   comparison false true,

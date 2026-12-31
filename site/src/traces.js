@@ -126,7 +126,9 @@ const sourceTraces=(()=>{
       <button class="tr-original jt-back">${t('Compare both judges above','להשוואת שני הדיינים למעלה')} ${icon('arrow',14)}</button>`:`<div class="tr-finding"><h3>${t('What Lean shows','מה מצאנו בעזרת Lean')}</h3>
       <p>${text(d.discovery)}</p></div>
      <h3>${t('Limits of the comparison','גבולות ההשוואה')}</h3>
-     <p>${text(d.limit)}</p>`}
+     <p>${text(d.limit)}</p>${d.addendum?`
+     <h3>${text(d.addendum.title)}</h3>
+     <p>${text(d.addendum.text)}</p>`:''}`}
      ${proof(d.lean,d.id)}
     </section>
    </div>${note()}</article>`

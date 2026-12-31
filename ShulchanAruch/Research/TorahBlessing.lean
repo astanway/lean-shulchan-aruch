@@ -342,6 +342,31 @@ theorem onlyWideScopeReaches :
 theorem standingNeeded (scope : Scope) (t : Teaching) :
     delegated scope ⟨t, none⟩ = .unknown := rfl
 
+/-! ### A fourth reason, ours
+
+Read over all that the sages teach, the route would make the sorting by
+genre unnecessary. Authority is what was given, and no genre needs a reason
+of its own. Berakhot 11b tests that reading. Every speaker before the last
+exempts a genre of the seif, and the passage raises no doubt about the
+sages' authority. So their dispute did not rest on authority alone. The
+reading fits the last position and the ruling of 47:2. -/
+
+/-- With the speaker heeded, the wide scope says yes whatever the teaching. -/
+theorem wideScopeCoversAll (t : Teaching) : delegated .teachings ⟨t, some true⟩ = .yes := rfl
+
+/-- In both witnesses each earlier speaker states an exemption for a genre
+    that the seif or its gloss requires. -/
+theorem earlierSpeakersExempt (w : Witness) (s : Speaker) (h : s ≠ .last) :
+    ∃ m, m.inSeif = true ∧ stated w s m = .no := by
+  match w, s with
+  | .bavli, .huna => exact ⟨.midrash, rfl, rfl⟩
+  | .bavli, .elazar => exact ⟨.mishnah, rfl, rfl⟩
+  | .bavli, .yochanan => exact ⟨.talmud, rfl, rfl⟩
+  | .rif, .huna => exact ⟨.mishnah, rfl, rfl⟩
+  | .rif, .elazar => exact ⟨.midrash, rfl, rfl⟩
+  | .rif, .yochanan => exact ⟨.talmud, rfl, rfl⟩
+  | _, .last => exact absurd rfl h
+
 /-! ## Manner of study in 47:3–4
 
 The same words of Torah, engaged in different ways. `unknown` means the

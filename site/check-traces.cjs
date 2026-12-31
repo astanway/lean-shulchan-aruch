@@ -36,7 +36,7 @@ for(const d of studies){
  const q=library.beyond.find(x=>x.id===id)
  if(studies.indexOf(d)<10)assert.ok(q.review)
  assert.equal(results.map(pair=>pair.map(Number).join('')).join(' '),expected[id],id)
- for(const pair of [...d.scenarios,...d.models,d.title,d.question,d.discovery,d.limit,d.predicate,
+ for(const pair of [...d.scenarios,...d.models,d.title,d.question,d.discovery,d.limit,d.predicate,...(d.addendum?[d.addendum.title,d.addendum.text]:[]),
                     origin.summary,...origin.sources.flatMap(s=>[s.ref,s.note]),...d.sources.flatMap(source=>[source.ref,source.note])]){
   assert.match(pair[0],/[a-z]/i)
   assert.match(pair[1],/[א-ת]/)

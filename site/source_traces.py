@@ -60,6 +60,9 @@ def compile_case(key, books):
         check_text(case[name], f"{key}.{name}")
     for pair in case["models"] + case["scenarios"]:
         check_text(pair, key)
+    if "addendum" in case:  # an optional labelled extension after the limits
+        for name in ("title", "text"):
+            check_text(case["addendum"][name], f"{key}.addendum")
     kinds = [s["kind"] for s in case["sources"]]
     if (not set(kinds) <= set(KINDS) or not {"gemara", "rishon", "code"} <= set(kinds)
             or not kinds.index("gemara") < kinds.index("rishon") < kinds.index("code")):
