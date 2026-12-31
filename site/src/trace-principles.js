@@ -73,16 +73,6 @@ const tracePrinciples=(()=>{
    columns:[['Case','מקרה'],['Automatic correction','תיקון אוטומטי'],['Terms or choice matter','לפי התנאי או הבחירה']],
    cases:[['98 of 100 · sold by count','98 מתוך 100 · לפי מניין'],['Now 7 · keep the goods','כעת 7 · הקונה משאיר את המקח'],['98 of 100 · this sack','98 מתוך 100 · שק זה'],['Now 7 · cancel requested','כעת 7 · התבקש ביטול'],['100 of 100 · full delivery','100 מתוך 100 · מסירה מלאה']]
   },
-  examples:{
-   title:['Do the stated examples reveal the reason?','האם הדוגמאות מגלות את הטעם?'],
-   result:['Nine and one join. Five and five do not. A text can state its cases and stay silent on why. Lean proves that in both passages two readings give the same answer in every case the text names. They part only on a case it omits, seven and three in the courtyards and aggadah in the blessings.',
-    'תשעה ואחד מצטרפים. חמישה וחמישה אינם מצטרפים. סעיף יכול למנות מקרים בלי לפרש את טעמם. Lean מוכיח שבשני הסעיפים שתי קריאות נותנות אותה תשובה בכל מקרה שנזכר בסעיף. הן נפרדות רק במקרה שלא נזכר, שבעה ושלושה בחצרות ואגדה בברכת התורה.'],
-   scope:['In the courtyards the narrow reading counts only nine in the larger court and the broad one counts any majority. In the blessings the narrow reading follows Arukh HaShulchan on Rabbeinu Yonah and the broad one follows Shulchan Arukh HaRav. In both models the narrow reading never accepts what the broad one rejects. The passages concern different laws. This compares two models and claims no link between the authors.',
-    'בחצרות הקריאה הצרה מצרפת רק תשעה בגדולה, והרחבה מצרפת כל רוב. בברכות הקריאה הצרה היא קריאת ערוך השולחן בדברי תלמידי רבינו יונה, והרחבה הולכת בעקבות שולחן ערוך הרב. בשני המודלים הקריאה הצרה לעולם אינה מקבלת מקרה שהרחבה דוחה. הסעיפים עוסקים בדינים שונים. זו השוואה בין שני מודלים, בלי טענה על קשר בין המחברים.'],
-   question:['Does the case pass each reading? The first two rows of each passage are named in its text.','האם המקרה עומד בכל קריאה? שתי השורות הראשונות בכל סעיף נזכרות בו.'],
-   columns:[['Case','מקרה'],['Narrow reading','קריאה צרה'],['Broad reading','קריאה רחבה']],
-   cases:[['Nine in the larger court · stated','תשעה בגדולה · נזכר'],['Five and five · stated','חמישה וחמישה · נזכר'],['Seven and three · omitted','שבעה ושלושה · לא נזכר'],['Mishnah aloud · stated','משנה בפה · נזכר'],['Mishnah in thought · stated','משנה בהרהור · נזכר'],['Aggadah aloud · omitted','אגדה בפה · לא נזכר']]
-  },
   information:{
    title:['What does a total hide?','מה מסתתר מאחורי הסכום?'],
    result:['Lean rules out every decision rule that sees only the summary in each example. Six lights can mark two different nights. Four handbreadths of empty space can leave one gap too large. A reachable market and a market offering a perutah may be different places.',

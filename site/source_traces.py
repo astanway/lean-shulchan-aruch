@@ -115,8 +115,9 @@ GROUPS = {
     "silence": {"SilentCase": "oc-55-6", "Court": "oc-55-16"},
     "distress": {"Hut": "oc-640-4", "Mourner": "yd-381-3"},
     "overlap": {"Bench": "cm-7-11", "Quorum": "oc-55-1", "Markets": "eh-31-3"},
-    "examples": {"Blessing": "oc-47-2", "Court": "oc-55-16"},
 }
+# A study that stands on its own. It joins the all-study table and no shared comparison.
+ALONE = {"Blessing": "oc-47-2"}
 
 
 def compose(studies, inputs, path):
@@ -164,9 +165,10 @@ def export(books, questions):
     studies = [compile_case(key, books) for key in ORDER]
     print(f"{len(studies)} source traces, {sum(len(c['results']) for c in studies)} Lean comparisons")
     principles = {name: compile_principle(studies, name) for name in GROUPS}
-    if {k for entry in principles.values() for k in entry["ids"]} != set(ORDER):
+    grouped = {k for entry in principles.values() for k in entry["ids"]}
+    if grouped & set(ALONE.values()) or grouped | set(ALONE.values()) != set(ORDER):
         raise ValueError("Check cross-study coverage")
-    aliases = {key: alias for group in GROUPS.values() for alias, key in group.items()}
+    aliases = {key: alias for group in [*GROUPS.values(), ALONE] for alias, key in group.items()}
     code, rows = compose(studies, {aliases[k]: k for k in ORDER},
                          TRACES / "principles/directions.lean")
     expected = [[[True, False] in d["results"], [False, True] in d["results"]] for d in studies]

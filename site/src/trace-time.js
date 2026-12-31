@@ -239,7 +239,7 @@ const traceTime=(()=>{
   const current=key(d,d.sources[index]), node=nodes.get(current)
   const hubs=[...nodes.values()].filter(n=>n.studies.length>1&&n.studies.includes(d))
   const shared=node.studies.length>1?node:hubs[0]
-  const ids=library.traces.principles[principle].ids
+  const ids=principle?library.traces.principles[principle].ids:[]
   const citation=citations[d.id]
   const count=n=>t(n+' studies',n+' עיונים')
   const evidence=(q,i)=>`<div class="ti-excerpt">
@@ -278,7 +278,8 @@ const traceTime=(()=>{
   const options=[
    ['shared',t('Shared author or work','מחבר או חיבור משותף'),tr(names[shared.k])+' · '+count(shared.studies.length),sharedPanel],
    ['citation',t('Explicit reference','אזכור מפורש'),citation?tr(citation.label):t('See examples in other studies','לדוגמאות מעיונים אחרים'),sourcePanel],
-   ['principle',t('Shared principle · Lean','עיקרון משותף · Lean'),tr(tracePrinciples.copy[principle].title),modelPanel]
+   // A study outside every shared comparison shows no third option.
+   ...(principle?[['principle',t('Shared principle · Lean','עיקרון משותף · Lean'),tr(tracePrinciples.copy[principle].title),modelPanel]]:[])
   ]
   return {options,shared,principle}
  }
@@ -305,9 +306,9 @@ const traceTime=(()=>{
  }
  function diagram(net,d,s,origin,principle){
   const current=key(d,s)
-  const ids=library.traces.principles[principle].ids
+  const ids=principle?library.traces.principles[principle].ids:[]
   const ys=net.columns[0].filter(n=>ids.includes(n.k)).map(n=>n.y)
-  const spine=`<path class="ti-spine" d="M10 ${ys[0]} V${ys.at(-1)}"/>${ys.map(y=>`<path class="ti-diamond" data-panel="principle" d="M10 ${y-5} l5 5 -5 5 -5 -5 Z"/>`).join('')}`
+  const spine=!ys.length?'':`<path class="ti-spine" d="M10 ${ys[0]} V${ys.at(-1)}"/>${ys.map(y=>`<path class="ti-diamond" data-panel="principle" d="M10 ${y-5} l5 5 -5 5 -5 -5 Z"/>`).join('')}`
   return `<div class="tt-network">
    <svg aria-hidden="true" viewBox="0 0 1190 400" preserveAspectRatio="none">${traceOrigins.lines(net.bible,net.columns[0],d,origin)}<g transform="translate(190 0)">${branches(net.edges,d)}${spine}</g></svg>
    ${traceOrigins.buttons(net.bible,d,origin)}<div class="or-later">
@@ -328,7 +329,7 @@ const traceTime=(()=>{
   const nodes=new Map(net.columns.flat().map(n=>[n.k,n]))
   let [panel,preferred,settings]=initial.slice(1).split('-')
   const suffix=(q,choice)=>{
-   if(!panel)return ''
+   if(!panel||(panel==='principle'&&!tracePrinciples.groups(q.id).length))return ''
    const extra=panel==='principle'&&tracePrinciples.group(q.id,choice)!==tracePrinciples.group(q.id)
    const state=panel==='principle'&&settings&&choice===preferred&&tracePrinciples.groups(q.id).includes(choice)
    return '/'+panel+(state?'-'+choice+'-'+settings:extra?'-'+choice:'')
@@ -355,6 +356,7 @@ const traceTime=(()=>{
    const example=d.results.findIndex(([a,b])=>a!==b)
    const peers=nodes.get(current).studies.filter(x=>x!==d)
    const principle=tracePrinciples.group(d.id,preferred)
+   if(!principle&&panel==='principle')panel=''
    const info=connectionInfo(studies,nodes,d,index,jump,principle)
    function jump(other,i,label=topic(other),choice=principle){
     const target=(detail?'trace/'+other.id+'/0/'+i:url(other.id,i))+(origin?'':suffix(other,choice))
@@ -398,13 +400,13 @@ const traceTime=(()=>{
      <aside>
       ${peers.length?`<div class="micro">${t('Also in these studies','גם בעיונים האלה')} · ${tr(names[current])}</div>
        <div class="tt-links">${peers.map(q=>jump(q,q.sources.findIndex(a=>key(q,a)===current))).join('')}</div>`:''}
-      <div class="micro">${t('Same principle · other questions','אותו עיקרון · שאלות נוספות')}</div>
+      ${info.principle?`<div class="micro">${t('Same principle · other questions','אותו עיקרון · שאלות נוספות')}</div>
       <p>${tr(tracePrinciples.copy[info.principle].title)}</p>
       <div class="tt-links">${library.traces.principles[info.principle].ids.filter(id=>id!==d.id).map(id=>jump(studies.find(q=>q.id===id),0)).join('')}</div>
-      <button class="ti-see" data-panel="principle">${t('See the proof and its limits','להוכחה ולגבולות ההשוואה')} ${icon('arrow',14)}</button>
+      <button class="ti-see" data-panel="principle">${t('See the proof and its limits','להוכחה ולגבולות ההשוואה')} ${icon('arrow',14)}</button>`:''}
      </aside>
     </div>`
-   traceCommunity.wire(root,preferred===principle?settings:'',bits=>{
+   traceCommunity.wire(root,principle&&preferred===principle?settings:'',bits=>{
     preferred=principle
     settings=bits
     save()

@@ -117,8 +117,7 @@ const cases={
  majority:['0000','1100','1110','1110'],
  context:['10','10','00','00'],
  remedy:['11','11','10','10','00'],
- information:['10','10','10'],
- examples:['11','00','01','11','00','01']
+ information:['10','10','10']
 }
 function checkModule(name,data,ids){
  for(const id of ids){
@@ -142,11 +141,12 @@ for(const [name,data] of Object.entries(principles)){
 }
 checkModule('directions',directions,Object.keys(expected))
 for(const [i,d] of studies.entries()){
- assert.ok(models.group(d.id))
+ // OC 47:2 stands outside the shared comparisons. Every other study joins one.
+ assert.equal(Boolean(models.group(d.id)),d.id!=='oc-47-2')
  assert.deepEqual(Array.from(directions.rows[i]),[expected[d.id].includes('10'),expected[d.id].includes('01')])
 }
 assert.deepEqual(Array.from(studies).filter((d,i)=>directions.rows[i].every(Boolean)).map(d=>d.id),['yd-286-6','cm-363-7'])
-console.log('Verified 8 named references, 9 shared comparisons and the all-study disagreement table.')
+console.log('Verified 8 named references, 8 shared comparisons and the all-study disagreement table.')
 
 assert.equal(graph.columns[2].find(n=>n.k==='Beit Yosef').studies.length,4)
 assert.equal(principles.silence.choices.length,9)
