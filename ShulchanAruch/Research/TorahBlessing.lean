@@ -12,8 +12,10 @@ for blessing over them does the seif test, and where do the reasons part?
 * Levush, as Arukh HaShulchan OC 47:8 reports him: all of it is called Torah.
 
 Arukh HaShulchan applies these to aggadah and kabbalah and leaves the law
-open. The last section extends his test to a teaching first said today.
-That extension is our inference and no source read here states it.
+open. One section extends his test to a teaching first said today. The next
+tries the answer of Shabbat 23a, where the sages' authority comes from a
+command to heed them. Both steps are our inference and no source read here
+states them.
 
 Hebrew excerpts were read on Sefaria on 2026-12-30, with vowels and most
 punctuation removed. Each `Source` names the work, the place, the words and
@@ -85,6 +87,14 @@ def ahsThought : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:10",
   "ולכן לא נתקנה ברכת התורה על הרהור תורה רק על לימוד בפה", .direct⟩
 def ahsRuling : Source := ⟨"Arukh HaShulchan, Orach Chayim", "47:11",
   "וכן כשמשיב על שאלה אסור מותר כשר פסול כיון שאינו מפרש הטעם הוי כהרהור ולא יברך אף על גב שמצוה גדולה היא וכן המנהג", .direct⟩
+def shabbat23a : Source := ⟨"Shabbat", "23a",
+  "והיכן צונו רב אויא אמר מלא תסור רב נחמיה אמר שאל אביך ויגדך זקניך ויאמרו לך", .direct⟩
+def rambamBlessings : Source := ⟨"Rambam, Mishneh Torah, Blessings", "11:3",
+  "אשר קדשנו במצותיו שצוה בהן לשמע מאלו שצונו להדליק נר של חנכה או לקרות את המגלה", .direct⟩
+def deutCommand : Source := ⟨"Deuteronomy", "17:11",
+  "על פי התורה אשר יורוך ועל המשפט אשר יאמרו לך תעשה לא תסור מן הדבר אשר יגידו לך ימין ושמאל", .direct⟩
+def deutPlace : Source := ⟨"Deuteronomy", "17:10",
+  "ועשית על פי הדבר אשר יגידו לך מן המקום ההוא", .direct⟩
 end Src
 
 /-! ## The generated rows -/
@@ -263,6 +273,75 @@ theorem partAtMixedCorners (law s : Bool) :
     extend .explainsLaw ⟨law, some s⟩ ≠ extend .sinai ⟨law, some s⟩ ↔ law ≠ s := by
   cases law <;> cases s <;> decide
 
+/-! ## Authority to be heeded, from Shabbat 23a
+
+The blessing over the Hanukkah lamp says God "commanded us", yet the sages
+enacted the lamp. `Src.shabbat23a` asks where He commanded it. Rav Avya
+answers from "do not turn aside" (`Src.deutCommand`) and Rav Nehemiah from
+"ask your father" (Deuteronomy 32:7). `Src.rambamBlessings` reads the
+blessing as a command to heed those who commanded the act. Both speak of
+"commanded us" over commandments of the sages. Neither speaks of study or
+of "His Torah". Carrying the answer to the Torah blessing is our inference.
+
+On 2026-12-30 we searched Sefaria and the web for a text that joins these
+verses to the Torah blessing and found none. The search was narrow and
+could not see a paraphrase or a work outside those collections. We make no
+claim to be first.
+
+`heeded` is the premise that the speaker is among those the verse says to
+heed. `Src.deutPlace` speaks of the court in "that place". Whom that includes
+today is left open here. `Scope` holds two readings of our own step. The
+passage and Rambam speak only of what the sages command. -/
+
+inductive Scope where
+  | commands   -- what they instruct us to do, the case in Shabbat 23a
+  | teachings  -- all that they teach
+  deriving DecidableEq, Repr
+
+structure Said where
+  teaching : Teaching
+  heeded : Option Bool
+
+def delegated (scope : Scope) (said : Said) : Answer :=
+  match said.heeded with
+  | none => .unknown
+  | some false => .no
+  | some true => match scope with
+    | .teachings => .yes
+    | .commands => if said.teaching.law then .yes else .no
+
+/-- This route never consults the premise about Sinai. -/
+theorem delegationIgnoresOrigin (scope : Scope) (law : Bool) (s s' heeded : Option Bool) :
+    delegated scope ⟨⟨law, s⟩, heeded⟩ = delegated scope ⟨⟨law, s'⟩, heeded⟩ := rfl
+
+/-- A legal teaching held to be new, from one who is to be heeded. The
+    Sinai reason says no. This route says yes under either scope. -/
+theorem delegationWithoutSinai (scope : Scope) :
+    extend .sinai ⟨true, some false⟩ = .no ∧
+    delegated scope ⟨⟨true, some false⟩, some true⟩ = .yes := by
+  cases scope <;> decide
+
+/-- Kept to commands, this route never requires a blessing that Arukh
+    HaShulchan's reading of Rabbeinu Yonah omits. -/
+theorem commandsWithinLaw (law : Bool) (s heeded : Option Bool)
+    (h : delegated .commands ⟨⟨law, s⟩, heeded⟩ = .yes) : extend .explainsLaw ⟨law, s⟩ = .yes := by
+  cases law
+  · match heeded with
+    | none | some true | some false => simp [delegated] at h
+  · rfl
+
+/-- A teaching held to be new that explains no law. Of the routes tested,
+    only this one read over all that the sages teach says yes. Nothing we
+    read chooses that scope. -/
+theorem onlyWideScopeReaches :
+    extend .explainsLaw ⟨false, some false⟩ = .no ∧ extend .sinai ⟨false, some false⟩ = .no ∧
+    delegated .commands ⟨⟨false, some false⟩, some true⟩ = .no ∧
+    delegated .teachings ⟨⟨false, some false⟩, some true⟩ = .yes := by decide
+
+/-- The route gives no answer until one settles who is to be heeded. -/
+theorem standingNeeded (scope : Scope) (t : Teaching) :
+    delegated scope ⟨t, none⟩ = .unknown := rfl
+
 /-! ## Manner of study in 47:3–4
 
 The same words of Torah, engaged in different ways. `unknown` means the
@@ -322,7 +401,8 @@ theorem bareRuling :
 def sources := [Src.bavli, Src.rif, Src.rashi, Src.yonah, Src.harav, Src.levush,
   Src.ahsYonah, Src.ahsOthers, Src.ahsOpen, Src.mbMidrash, Src.megillah,
   Src.berakhot5a, Src.haravManner, Src.haravWriting, Src.mbWriting, Src.mbThought,
-  Src.mbReason, Src.mbGra, Src.gra, Src.ahsWriting, Src.ahsThought, Src.ahsRuling]
+  Src.mbReason, Src.mbGra, Src.gra, Src.ahsWriting, Src.ahsThought, Src.ahsRuling,
+  Src.shabbat23a, Src.rambamBlessings, Src.deutCommand, Src.deutPlace]
 
 #guard sources.all fun s => !s.work.isEmpty && !s.place.isEmpty && !s.words.isEmpty
 #guard (sources.filter (·.claim == .reported)).map (·.work) == ["Levush", "Beur HaGra"]
