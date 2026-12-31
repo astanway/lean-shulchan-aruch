@@ -36,12 +36,12 @@ const sourceTraces=(()=>{
  function gallery({studies,comparison},addSix,d,j,panel){
   document.title=title()+' · '+t('Discoveries','תגליות')
   app.innerHTML=`<section class="tr-index gallery">
-   <div class="micro">${t('Discoveries · Seventeen studies','תגליות · שבעה עשר עיונים')}</div>
+   <div class="micro">${t('Discoveries · Eighteen studies','תגליות · שמונה עשר עיונים')}</div>
    <h1>${title()}</h1>
    <p class="tt-guide">${t('Start with a story, a book or a question. Follow the gold path. Open each passage to see what it contributes and what later readers added.','התחילו בסיפור, בספר או בשאלה. עקבו אחרי הקו הזהוב ופתחו את המקורות כדי לראות מה נלמד מכל אחד ומה הוסיפו הדורות הבאים.')}</p>
    ${traceCommunity.invites()}
    ${traceOrigins.features()}
-   <section class="tt tt-all" aria-label="${t('Timeline of seventeen questions','ציר הזמן של שבע עשרה השאלות')}"></section>
+   <section class="tt tt-all" aria-label="${t('Timeline of eighteen questions','ציר הזמן של שמונה עשרה השאלות')}"></section>
    <p class="tt-key">${t('The lines follow our reading order. A connection need not imply direct influence. Periods are approximate and spacing is schematic.','הקווים מציינים את סדר הקריאה שהצענו. חיבור בין מקורות אינו מעיד בהכרח על השפעה ישירה. התקופות משוערות והמרווחים אינם לפי קנה מידה.')}</p>
    ${traceTime.census(studies)}
    <section class="tr-feature">

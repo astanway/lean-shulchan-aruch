@@ -6,6 +6,7 @@ const traceTime=(()=>{
   'cm-190-7':['Abraham’s field','שדה אברהם'],
   'eh-31-3':['Kiddushin','קידושין'],
   'cm-7-11':['Jethro’s judges','דייני יתרו'],
+  'oc-47-2':['Torah blessings','ברכות התורה'],
   'oc-55-1':['Ten scouts','עשרת המרגלים'],
   'oc-55-6':['Silent in prayer','מי שאינם עונים'],
   'oc-55-16':['Two courtyards','שתי חצרות'],
@@ -31,6 +32,17 @@ const traceTime=(()=>{
    ['Can someone asleep still listen?','האם הישן יכול להקשיב?'],
    ['What if three or four cannot answer?','מה אם שלושה או ארבעה אינם עונים?'],
    ['One sleeper or up to four still praying.','ישן אחד או עד ארבעה שעוד מתפללים.']],
+  'oc-47-2':[
+   ['Which study needs the blessing?','איזה לימוד טעון ברכה?'],
+   ['Midrash stands close to Scripture.','המדרש קרוב למקרא.'],
+   ['Each genre expounds the verses.','כל סוג לימוד מפרש את הפסוקים.'],
+   ['Four genres, and a thought of Sinai.','ארבעה סוגי לימוד, וכוונה על מעמד הר סיני.'],
+   ['Three genres are named. No reason is given.','נמנים שלושה סוגים. הטעם אינו מפורש.'],
+   ['The gloss adds Midrash.','ההגהה מוסיפה מדרש.'],
+   ['What if the words stay in thought?','ומה אם הדברים נשארים בהרהור?'],
+   ['A reason is stated. All of it was given at Sinai.','הטעם מפורש. הכול ניתן מסיני.'],
+   ['Does the reason stop at law?','האם הטעם מוגבל לדינים?'],
+   ['Under the other reasons aggadah counts too.','לפי הטעמים האחרים גם אגדה בכלל.']],
   'oc-640-4':[
    ['What spoiled Rav Yosef’s meal?','מה קלקל לרב יוסף את הסעודה?'],
    ['Bits of roofing fell into the food.','פיסות סכך נפלו לתוך האוכל.'],
@@ -145,6 +157,7 @@ const traceTime=(()=>{
  const citations={
   'cm-7-11':{later:10,targets:[9],label:['Shakh challenges Sema','הש״ך חולק על הסמ״ע']},
   'oc-640-4':{later:4,targets:[2],label:['Rema cites the Tur','הרמ״א מביא את הטור']},
+  'oc-47-2':{later:9,targets:[7],label:['Arukh HaShulchan cites Shulchan Arukh HaRav','ערוך השולחן מביא את שולחן ערוך הרב']},
   'oc-671-2':{later:3,targets:[2],label:['Beit Yosef reads Rambam','בית יוסף מפרש את הרמב״ם']},
   'eh-31-3':{later:2,targets:[1],label:['Tur cites Rambam','הטור מביא את הרמב״ם']},
   'cm-363-7':{later:4,targets:[3],label:['Beit Yosef cites Rashba','בית יוסף מביא את הרשב״א']},
@@ -153,13 +166,15 @@ const traceTime=(()=>{
  const names={
   Tosafot:['Tosafot','תוספות'], Rashi:['Rashi','רש״י'], Rambam:['Rambam','רמב״ם'],
   Rashbam:['Rashbam','רשב״ם'], Rashba:['Rashba','רשב״א'],
+  'Rabbeinu Yonah':['Rabbeinu Yonah','רבינו יונה'],
   Tur:['Tur','טור'], 'Beit Yosef':['Beit Yosef','בית יוסף'],
   'Shulchan Aruch':['Shulchan Aruch','שולחן ערוך'], Rema:['Rema','רמ״א'],
   Taz:['Taz','ט״ז'], 'Magen Avraham':['Magen Avraham','מגן אברהם'],
   'Mishnah Berurah':['Mishnah Berurah','משנה ברורה'],
   'Arukh HaShulchan':['Arukh HaShulchan','ערוך השולחן'],
   'Machatzit HaShekel':['Machatzit HaShekel','מחצית השקל'],
-  'Beit Shmuel':['Beit Shmuel','בית שמואל'], Sema:['Sema','סמ״ע'], Shakh:['Shakh','ש״ך']
+  'Beit Shmuel':['Beit Shmuel','בית שמואל'], Sema:['Sema','סמ״ע'], Shakh:['Shakh','ש״ך'],
+  'Shulchan Arukh HaRav':['Shulchan Arukh HaRav','שולחן ערוך הרב']
  }
  const stages=['gemara','rishon','bridge','code','later']
  const periods=[
@@ -325,7 +340,7 @@ const traceTime=(()=>{
    const button=root.querySelector('.tt-toggle')
    button.setAttribute('aria-expanded',full)
    button.textContent=full?t('Show one path','למסלול יחיד'):t('Show flow graph','הצגת תרשים הזרימה')
-   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · 17 questions','תרשים זרימה · 17 שאלות'):t('Source timeline','ציר הזמן של המקורות')
+   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · 18 questions','תרשים זרימה · 18 שאלות'):t('Source timeline','ציר הזמן של המקורות')
   }
   function render(focus){
    const x=root.querySelector('.tt-pan')?.scrollLeft||0

@@ -1,0 +1,49 @@
+{
+  "id": "oc-47-2",
+  "summary": [
+    "Where does a blessing over study come from, and what counts as the Torah that was given? One verse grounds the blessing. Another is read as listing Mishnah and Talmud among what Moses received.",
+    "מהיכן נלמדת ברכה על הלימוד, ומה נכלל בתורה שניתנה? מפסוק אחד נלמדת הברכה. פסוק אחר נדרש כמונה גם משנה ותלמוד בין מה שקיבל משה."
+  ],
+  "sources": [
+    {
+      "kind": "torah", "book": "Deuteronomy", "chapter": 32, "relation": "foundation",
+      "ref": ["Deuteronomy 32:3", "דברים לב, ג"],
+      "url": "https://he.wikisource.org/wiki/דברים_לב_ג",
+      "quote": "הבו גדל לאלהינו",
+      "note": [
+        "Moses opens his song by calling on the listeners to give greatness to God when he proclaims the Name. The verse does not mention study or a blessing.",
+        "משה פותח את שירתו בקריאה לשומעים לתת גודל לאלוהים כשהוא קורא בשם ה׳. בפסוק לא נזכרים לימוד או ברכה."
+      ]
+    },
+    {
+      "kind": "gemara", "relation": "derivation",
+      "ref": ["Berakhot 21a", "ברכות כא ע״א"],
+      "url": "https://he.wikisource.org/wiki/ברכות_כא_א",
+      "quote": "מנין לברכת התורה לפניה מן התורה",
+      "note": [
+        "The Gemara derives the blessing before Torah from this verse. Which study counts as Torah for this purpose is a separate question.",
+        "הגמרא לומדת מן הפסוק הזה ברכה על התורה לפניה. השאלה איזה לימוד נחשב תורה לעניין זה היא שאלה נפרדת."
+      ]
+    },
+    {
+      "kind": "torah", "book": "Exodus", "chapter": 24, "relation": "derivation",
+      "ref": ["Exodus 24:12", "שמות כד, יב"],
+      "url": "https://he.wikisource.org/wiki/שמות_כד_יב",
+      "quote": "ואתנה לך את לחת האבן והתורה והמצוה אשר כתבתי להורתם",
+      "note": [
+        "God calls Moses up the mountain to receive the tablets, the Torah and the commandment. The verse names no later books.",
+        "ה׳ קורא למשה לעלות אל ההר ולקבל את הלוחות, התורה והמצווה. הפסוק אינו מזכיר חיבורים מאוחרים."
+      ]
+    },
+    {
+      "kind": "gemara", "relation": "discussion",
+      "ref": ["Berakhot 5a · Rabbi Shimon ben Lakish", "ברכות ה ע״א · רבי שמעון בן לקיש"],
+      "url": "https://he.wikisource.org/wiki/ברכות_ה_א",
+      "quote": "מלמד שכולם נתנו למשה מסיני",
+      "note": [
+        "The verse is read phrase by phrase as Scripture, Mishnah, Prophets and Writings, and Talmud. All were given to Moses at Sinai. Compare the reason in Shulchan Arukh HaRav.",
+        "הפסוק נדרש מילה במילה על מקרא, משנה, נביאים וכתובים ותלמוד. כולם ניתנו למשה מסיני. השוו לטעם שבשולחן ערוך הרב."
+      ]
+    }
+  ]
+}

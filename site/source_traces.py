@@ -11,7 +11,7 @@ TRACES = HERE / "traces"
 ORIGINAL = ("oc-55-16", "oc-197-2", "oc-671-2", "oc-630-9", "yd-110-3",
          "yd-286-6", "eh-31-3", "cm-232-1", "cm-227-12", "cm-363-7")
 ORDER = ORIGINAL + ("cm-7-11", "oc-55-1", "cm-276-2", "cm-190-7",
-                    "oc-55-6", "oc-640-4", "yd-381-3")
+                    "oc-55-6", "oc-640-4", "yd-381-3", "oc-47-2")
 KINDS = ("gemara", "rishon", "bridge", "code", "later")
 
 
@@ -115,6 +115,7 @@ GROUPS = {
     "silence": {"SilentCase": "oc-55-6", "Court": "oc-55-16"},
     "distress": {"Hut": "oc-640-4", "Mourner": "yd-381-3"},
     "overlap": {"Bench": "cm-7-11", "Quorum": "oc-55-1", "Markets": "eh-31-3"},
+    "examples": {"Blessing": "oc-47-2", "Court": "oc-55-16"},
 }
 
 
